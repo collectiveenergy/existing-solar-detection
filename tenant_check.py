@@ -27,7 +27,9 @@ MIN_CONF = 0.5       # Overture place confidence below this is left out
 HEALTH = re.compile(
     r"health|medic|clinic|doctor|physician|hospital|dent|orthodont|pharm|drug|pediatric|family_practice|"
     r"counsel|psych|mental|behavior|therap|rehab|chiropract|optomet|eye|vision|lab|radiol|imaging|urgent|"
-    r"women|obstet|gynec|nurs|wic|social_service|community_service|non_profit|nonprofit", re.I)
+    r"women|obstet|gynec|nurs|wic|social_service|community_service|non_profit|nonprofit|outpatient|surgery|surgeon|"
+    r"emergency|blood|dialysis|cancer|oncolog|cardio|hospice|home_health", re.I)
+CREDENTIAL = re.compile(r"\b(M\.?D|D\.?O|N\.?P|P\.?A(-C)?|DDS|DMD|RN|APRN|FNP|LCSW|LPC|PsyD|PhD|OD|DPM|PT|DPT)\.?$", re.I)
 t0 = time.time()
 
 
@@ -115,7 +117,7 @@ def main(sites_path, out_path):
                     continue
                 places.append((str(name or "").strip(), str(c or "")))
         places = sorted(set(places))
-        health = [p for p in places if HEALTH.search(p[1]) or HEALTH.search(p[0])]
+        health = [p for p in places if HEALTH.search(p[1]) or HEALTH.search(p[0]) or CREDENTIAL.search(p[0])]
         other = [p for p in places if p not in health]
         if not places:
             signal = "No listings found"
@@ -128,8 +130,8 @@ def main(sites_path, out_path):
         out.append({"site_id": r.site_id, "site_name": r.site_name, "building_rule": rule,
                     "building_sqft": round(loc_area * 10.764) if area else None, "places": len(places),
                     "health_places": len(health), "other_places": len(other), "tenant_signal": signal,
-                    "other_names": "; ".join(f"{n} ({c})" if c else n for n, c in other[:15]),
-                    "health_names": "; ".join(f"{n} ({c})" if c else n for n, c in health[:15])})
+                    "other_names": "; ".join(f"{n} ({c})" if c else n for n, c in other[:40]),
+                    "health_names": "; ".join(f"{n} ({c})" if c else n for n, c in health[:40])})
         if i % 25 == 0:
             log(f"{i + 1}/{len(sites)} {r.site_id}: {signal} ({len(places)} places)")
     pd.DataFrame(out).to_csv(out_path, index=False)
