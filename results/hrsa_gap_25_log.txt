@@ -1,0 +1,30 @@
+[     0s] 25 sites from sites/hrsa_gap_25.csv (part 1 of 1)
+[    47s] Overture release 2026-11-18.0: 512 building files
+[    52s] building outlines: 22 of 25
+[    55s] model ready (DeepLabV3, torch 2.5.1+cpu, torchvision 0.20.1+cpu)
+[    62s] [1/25] BPS-H80-040272: NAIP 2025-08-03 (0.60 m), roof 14954 sqft, roof panels 0.0/0.0 m2, nearby 58.0/62.3 m2, NAIP years 2011,2012,2014,2015,2017,2019,2021,2023,2025 -> has_solar=False
+[    65s] [2/25] BPS-H80-030284: NAIP 2025-07-23 (0.60 m), roof 7641 sqft, roof panels 0.0/11.2 m2, nearby 66.6/38.5 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=False
+[    68s] [3/25] BPS-H80-015320: NAIP 2025-06-03 (0.60 m), roof 5745 sqft, roof panels 0.0/0.0 m2, nearby 176.8/188.6 m2, NAIP years 2011,2013,2015,2017,2019,2021,2023,2025 -> has_solar=False
+[    71s] [4/25] BPS-H80-017631: NAIP 2022-10-21 (0.60 m), roof 7632 sqft, roof panels 0.0/0.0 m2, nearby 0.0/0.0 m2, NAIP years 2011,2014,2016,2018,2020,2022 -> has_solar=False
+[    73s] [5/25] BPS-H80-035549: NAIP 2025-07-23 (0.60 m), roof 9038 sqft, roof panels 0.0/0.0 m2, nearby 0.0/0.0 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=False
+[    76s] [6/25] BPS-LAL-041319: NAIP 2022-09-21 (0.60 m), roof 7527 sqft, roof panels 0.0/0.0 m2, nearby 0.0/0.0 m2, NAIP years 2011,2014,2016,2018,2020,2022 -> has_solar=False
+[    89s] [7/25] BPS-H80-031425: NAIP 2025-06-26 (0.30 m), roof 16717 sqft, roof panels 0.0/0.0 m2, nearby 0.0/49.9 m2, NAIP years 2011,2012,2014,2016,2018,2021,2023,2025 -> has_solar=False
+[   101s] [8/25] BPS-LAL-040611: NAIP 2025-07-23 (0.60 m), roof 140422 sqft, roof panels 776.9/183.6 m2, nearby 23.0/20.5 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=True
+[   104s] [9/25] BPS-H80-017813: NAIP 2025-06-03 (0.60 m), roof 15392 sqft, roof panels 0.0/0.0 m2, nearby 0.0/0.0 m2, NAIP years 2011,2013,2015,2017,2019,2021,2023,2025 -> has_solar=False
+[   115s] [10/25] BPS-H80-040910: NAIP 2025-08-10 (0.30 m), roof 11640 sqft, roof panels 1.9/2.2 m2, nearby 0.0/0.0 m2, NAIP years 2011,2012,2014,2016,2018,2021,2023,2025 -> has_solar=False
+[   120s] [11/25] BPS-H80-010640: NAIP 2025-09-01 (0.60 m), roof 33472 sqft, roof panels 0.0/27.4 m2, nearby 0.0/0.0 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=False
+[   124s] [12/25] BPS-H80-040037: NAIP 2025-06-03 (0.60 m), roof 14831 sqft, roof panels 221.8/341.6 m2, nearby 0.0/0.0 m2, NAIP years 2011,2013,2015,2017,2019,2021,2023,2025 -> has_solar=True
+[   126s] [13/25] BPS-H80-033487: NAIP 2024-08-22 (0.60 m), roof 1826 sqft, roof panels 0.0/15.5 m2, nearby 0.0/0.0 m2, NAIP years 2012,2014,2016,2018,2020,2022,2024 -> has_solar=True
+[   135s] [14/25] BPS-H80-042292: NAIP 2025-06-12 (0.30 m), roof 4080 sqft, roof panels 32.8/0.0 m2, nearby 0.0/0.0 m2, NAIP years 2011,2012,2014,2016,2018,2021,2023,2025 -> has_solar=True
+[   139s] [15/25] BPS-H80-042496: NAIP 2025-07-03 (0.60 m), roof 8756 sqft, roof panels 0.0/0.0 m2, nearby 0.0/0.0 m2, NAIP years 2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025 -> has_solar=False
+[   141s] [16/25] BPS-H80-039358: NAIP 2025-07-23 (0.60 m), roof 7641 sqft, roof panels 0.0/11.2 m2, nearby 66.6/38.5 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=False
+[   145s] [17/25] BPS-LAL-037011: NAIP 2025-07-23 (0.60 m), roof 17933 sqft, roof panels 0.0/0.0 m2, nearby 25.9/24.8 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=False
+[   156s] [18/25] BPS-LAL-041619: NAIP 2025-07-23 (0.60 m), roof 140422 sqft, roof panels 776.9/183.6 m2, nearby 23.0/20.5 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=True
+[   180s] [19/25] BPS-H80-040326: NAIP 2025-07-08 (0.30 m), roof 33188 sqft, roof panels 321.8/73.2 m2, nearby 125.1/357.8 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=True
+[   191s] [20/25] BPS-H80-007929: NAIP 2025-06-26 (0.30 m), roof 11795 sqft, roof panels 0.0/0.0 m2, nearby 0.0/0.0 m2, NAIP years 2011,2012,2014,2016,2018,2021,2023,2025 -> has_solar=False
+[   209s] [21/25] BPS-H80-035735: NAIP 2025-06-23 (0.60 m), roof 202853 sqft, roof panels 0.0/70.9 m2, nearby 0.0/0.0 m2, NAIP years 2011,2013,2015,2017,2019,2021,2023,2025 -> has_solar=False
+[   211s] [22/25] BPS-H80-039079: NAIP 2025-07-23 (0.60 m), roof 5958 sqft, roof panels 0.0/0.0 m2, nearby 0.0/28.1 m2, NAIP years 2012,2014,2016,2018,2020,2022,2025 -> has_solar=False
+[   217s] [23/25] BPS-H80-040155: NAIP 2025-08-03 (0.60 m), roof 49967 sqft, roof panels 0.0/200.5 m2, nearby 0.0/0.0 m2, NAIP years 2011,2012,2014,2015,2017,2019,2021,2023,2025 -> has_solar=True
+[   227s] [24/25] BPS-H80-031280: NAIP 2025-06-26 (0.30 m), roof 6714 sqft, roof panels 0.0/10.5 m2, nearby 0.0/26.1 m2, NAIP years 2011,2012,2014,2016,2018,2021,2023,2025 -> has_solar=False
+[   239s] [25/25] BPS-H80-036085: NAIP 2025-06-26 (0.30 m), roof 13871 sqft, roof panels 0.0/0.0 m2, nearby 31.8/44.6 m2, NAIP years 2011,2012,2014,2016,2018,2021,2023,2025 -> has_solar=False
+[   239s] wrote results/hrsa_gap_25_results.csv
