@@ -1,0 +1,37 @@
+# Owner of record for each site's parcel (parcel_owner.py), from free county and state parcel services.
+# Runs only with the "Run workflow" button, on the sites file chosen there. Saves results/<name>_parcel_owners.json.
+# Public repo: Actions minutes are free.
+name: Parcel owner lookup (county parcel data)
+on:
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: "Sites file (CSV in sites/)"
+        default: "sites/test_sites.csv"
+        required: true
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas requests
+      - name: Check
+        run: |
+          name=$(basename "${{ inputs.sites }}" .csv)
+          python -u parcel_owner.py "${{ inputs.sites }}" "results/${name}_parcel_owners.json"
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add results/
+          if ! git diff --cached --quiet; then
+            git commit -m "Parcel owners: $(basename '${{ inputs.sites }}' .csv)"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
