@@ -1,0 +1,414 @@
+site_id,site_name,building_rule,building_id,footprint_sqft,height_m,num_floors,num_floors_underground,footprint_source
+BPS-H80-019327,Aunt Martha's Rockford Community Health Center,contains the point,2cc01a80-7c31-4d0b-84a4-d4e64f62387d,272836.0,12.42558479309082,5.0,,OpenStreetMap
+BPS-H80-024806,HealthLinc Centennial,largest within 40 m,189e5f84-6f7c-4ed4-84b5-575718cb4611,237768.0,15.0,12.0,,OpenStreetMap
+BPS-H80-036829,"Quantum Healthcare Associates, Inc.",contains the point,f040ba0e-2ac6-4ced-8a32-ea5c79ae8d4e,234666.0,7.368101596832275,,,OpenStreetMap
+BPS-H80-014388,Hazel Crest Community Health Center,contains the point,df69045e-3c0f-4f9b-abe8-8f492b737882,242060.0,6.959414005279541,,,OpenStreetMap
+BPS-H80-008867,Neighborhood Health at the Casey Clinic,contains the point,20ee1a7b-70c3-48cc-9409-6f0452676e2a,134199.0,11.543004989624023,,,OpenStreetMap
+BPS-H80-013007,Erie Evanston/Skokie Health Center,contains the point,ea138941-f1cf-4904-9c1c-ec51024e2c1e,228923.0,7.6,,,OpenStreetMap
+BPS-H80-036002,Valley Health Pea Ridge,contains the point,ac406da9-d527-46a6-a753-b53382ca41a9,159015.0,5.684229850769043,,,OpenStreetMap
+BPS-LAL-039574,Alliance Health Centers-  Turnstone,contains the point,dbaa8fb1-9468-4d6b-a549-f96ebb7ea45b,176189.0,7.8063273429870605,,,OpenStreetMap
+BPS-H80-009084,Southeast Side Community Health Center,contains the point,adfbd45c-b5a4-43d4-b060-4b299cc95a6b,180675.0,8.1,1.0,,OpenStreetMap
+BPS-H80-002362,RIVERSIDE HEALTH CENTER,contains the point,91ab3ce1-47db-4be3-9123-abc077b546f8,132855.0,,,,OpenStreetMap
+BPS-H80-003262,"PrimaryOne Health 240 Parsons Avenue, Suite 233",contains the point,f4073192-cb36-4a36-a7ae-34494d117380,92509.0,13.1,,,OpenStreetMap
+BPS-H80-038177,"PrimaryOne Health 3480 Refugee Road, Columbus, OH 43232",contains the point,233f0a1d-6f4d-4c52-8de4-af7f76b2bdfe,90336.0,13.7,,,OpenStreetMap
+BPS-H80-013479,Rural Health Group at HRMC,contains the point,a9822399-4a56-4be3-9a90-19e89f87e54b,114384.0,7.583468914031982,,,OpenStreetMap
+BPS-H80-001459,EAST TENNESSEE STATE UNIVERSITY COLLEGE OF NURSING,largest within 40 m,86029ceb-3c68-4c32-b619-3335557b92a9,107608.0,8.122540473937988,,,OpenStreetMap
+BPS-H80-011742,135 Irving Park Road,contains the point,d595f6e7-f866-403b-89bb-6cf67ae607cc,133430.0,8.3,,,OpenStreetMap
+BPS-H80-037594,Muskingum Valley Health Center - Coshocton UC,contains the point,7ee3b63c-998f-402a-824f-2d3a6fc2a488,219525.0,,,,OpenStreetMap
+BPS-LAL-018712,Legacy Medical Care - Addison,largest within 40 m,de10c2b8-64b2-4ce4-80ca-246b841a8eaf,114714.0,5.5279364585876465,,,OpenStreetMap
+BPS-H80-027609,Pikeville Community Health Center,contains the point,0a03cc7e-a508-4905-ba4b-00811d569369,89301.0,6.582091808319092,,,OpenStreetMap
+BPS-H80-029501,My Community Health Center - Canton,largest within 40 m,9da2168d-6ab1-47b3-a99e-4cfb9b750676,102190.0,,,,OpenStreetMap
+BPS-H80-012782,Esperanza Little Village,contains the point,50c580d7-42b2-4fe1-aecb-89751b866938,105030.0,8.3,2.0,,OpenStreetMap
+BPS-H80-011924,HealthSource Hillsboro,largest within 40 m,0b3c10ac-dd78-4a5a-807e-408980096a7b,97246.0,6.266458988189697,,,OpenStreetMap
+BPS-H80-041741,Heart of Ohio Family Health at Whitehall Yearling,contains the point,4b72770d-2048-44e4-803d-14bf02edb1a8,64569.0,,,,OpenStreetMap
+BPS-H80-017419,HealthLinc IUSB Dental,contains the point,66d96b27-47d1-4877-aedc-53a4d669d8b9,65669.0,11.266195297241211,2.0,,OpenStreetMap
+BPS-LAL-018714,Legacy Medical Care - Hanover Park,contains the point,c6fd9e6e-d4e9-4a05-933f-117728414893,103280.0,5.8,,,OpenStreetMap
+BPS-H80-021578,Hopewell Health Centers - Jackson Burlington,contains the point,bc5648c4-66d3-4b01-acd1-6f1e4e7c9e08,90319.0,8.099546432495117,,,OpenStreetMap
+BPS-H80-036640,FamilyCare Health Centers - Pennsylvania Ave,contains the point,3636b7ff-fe59-4e30-a86c-59ae4839de10,80603.0,8.13003158569336,,,OpenStreetMap
+BPS-H80-005171,Friend Family Health Center - Cottage Grove,contains the point,5b51f428-aad7-4df5-81e3-13e930a43985,62889.0,11.7,3.0,,OpenStreetMap
+BPS-H80-027462,LCHC at Pacific Garden Mission,contains the point,632b4171-249a-4870-a1de-55f684b9e377,62888.0,12.9,,,OpenStreetMap
+BPS-H80-033776,"New Horizons Dental Care, Williamson",largest within 40 m,0525d798-c375-4859-a82f-cff71ac218c1,80552.0,6.507371425628662,,,OpenStreetMap
+BPS-H80-011987,PCC Melrose Park Family Health Center,largest within 40 m,cd0ca66d-56fb-4c5c-b4e4-b863b604e0ff,60518.0,22.4,,,OpenStreetMap
+BPS-H80-039616,New River Health Association -Lester Square,contains the point,0f8f4f74-d7b2-42ae-9b0a-d3b741e4a563,76275.0,6.138199329376221,,,OpenStreetMap
+BPS-H80-017326,Neighborhood Health at Arlington CSB,contains the point,471a0109-ead9-47c5-99ed-2fde452bc13e,49942.0,15.4,,,OpenStreetMap
+BPS-H80-028160,CVHS Downtown Petersburg,contains the point,12689014-2656-4782-95d2-28c4c33cb2b6,73068.0,5.633210182189941,,,OpenStreetMap
+BPS-H80-036995,OSU Total Health Care Center Outpatient Care East,contains the point,d120931f-eef5-4192-aeee-1c94dddb9e87,51182.0,14.0,,,OpenStreetMap
+BPS-H80-012953,2550 N Annie Glidden Rd,contains the point,4cb62df6-b740-4fa5-b5a1-eafaf5d381db,151483.0,,,,OpenStreetMap
+H80CS00324,University of Illinois,contains the point,0e76d3ec-0618-4941-be87-058ed7709337,49951.0,28.4,10.0,,OpenStreetMap
+BPS-H80-003572,COMMUNITY HEALTH PARTNERSHIP OF ILLINOIS,contains the point,503b03e2-a07a-46a9-9713-9e2305c68229,74373.0,5.774739742279053,,,OpenStreetMap
+BPS-H80-013152,9th Street Family Health Center,contains the point,c8b9a12c-70a4-4711-b889-1775fc5150be,68734.0,5.812469959259033,,,OpenStreetMap
+BPS-LAL-040122,Bowen Health- Washington Center Road,contains the point,2cafae57-4943-42a2-a05a-a08de92364b3,65697.0,5.8292975425720215,,,OpenStreetMap
+BPS-H80-008682,ROGERSVILLE MEDICAL COMPLEX,contains the point,06248ea8-b48f-4d59-8f86-eac47acd6534,54039.0,5.812540054321289,,,OpenStreetMap
+BPS-H80-018929,HCHC Elkton,contains the point,469963f7-3053-4dae-b243-f37aa099dd66,58054.0,6.600090980529785,,,OpenStreetMap
+BPS-H80-038429,New River Health Association - Welch,contains the point,654df551-6394-49c9-a85c-9f5ff5a6cfbf,56424.0,6.223730564117432,2.0,,OpenStreetMap
+BPS-H80-009404,Southern West Virginia Health System-Gilbert,contains the point,65ec9daa-f13b-48d2-ab6e-edde0d730ae2,55339.0,6.394599437713623,,,OpenStreetMap
+BPS-H80-010066,Neighborhood Health Arlington Sequoia,contains the point,f909dccf-8574-4ec3-a4c4-22e539a589db,36169.0,13.091806411743164,,,OpenStreetMap
+BPS-H80-036237,Park Place Family Health Center,contains the point,5f5804e1-106f-4c27-8852-c627d9847989,35410.0,9.425629615783691,,,OpenStreetMap
+BPS-H80-012053,VNA Health Center - Bolingbrook,contains the point,a2a64475-9ddb-4b44-9863-13d5281db3f6,41337.0,15.074382781982422,,,OpenStreetMap
+BPS-H80-027764,Neighborhood Health at South County Center,contains the point,22241ce0-78ef-42c6-9bf8-6a634bb5473e,34608.0,16.54317855834961,,,OpenStreetMap
+BPS-H80-040371,1515 Lee St Des Plaines,contains the point,fd5b705d-110e-4503-8cf0-8e6a31065daf,59387.0,6.4,3.0,,OpenStreetMap
+BPS-LAL-036925,Legacy Medical Care - Arlington Heights,contains the point,fed04953-e2ef-4aa2-aa10-7fea8d701146,39485.0,10.18838119506836,,,OpenStreetMap
+BPS-H80-041185,OHHC St. Clairsville,contains the point,47852249-76c5-45af-b8c4-a59b44e5bbfa,36838.0,,,,OpenStreetMap
+BPS-H80-039588,"VNA Health Care - Weston Avenue, Aurora",largest within 40 m,4701cbd4-4945-471f-b27d-34d4dd0abc2b,57990.0,7.020522594451904,,,OpenStreetMap
+BPS-H80-032691,New River Health Medical Mall,contains the point,3107fe63-c298-40a9-a149-736a3b04ee8a,97946.0,5.420257568359375,,,OpenStreetMap
+BPS-H80-003071,CVHS Westmoreland,contains the point,066d8d7b-7229-476c-8c48-0f186603d642,49229.0,5.800954818725586,,,OpenStreetMap
+BPS-H80-010237,ACCESS Kedzie Family Health Center,contains the point,838b939d-ba7e-4c52-9c69-686a9c1fb27d,57068.0,5.8,,,OpenStreetMap
+BPS-LAL-035591,Bowen Center- Fort Wayne,contains the point,bd488ee3-a98a-4fdd-958b-c1e7c8530da3,53939.0,6.210592269897461,,,OpenStreetMap
+BPS-H80-010759,"Southeast Inc., Long Street",contains the point,4bb3b24a-3768-4b8f-aac5-1cedeec1c087,35087.0,10.56282901763916,,,OpenStreetMap
+BPS-H80-041522,"Southeast, Inc. - Vista Village Health Center Site",contains the point,4bb3b24a-3768-4b8f-aac5-1cedeec1c087,35087.0,10.56282901763916,,,OpenStreetMap
+BPS-H80-012805,Erie Waukegan Health Center,contains the point,49138067-b862-4de9-9a9d-31b834998b24,56083.0,5.725930213928223,,,OpenStreetMap
+BPS-H80-041924,Heartland Alliance Health - Antonia,contains the point,0bfd488a-eaea-4227-9092-1a6d4061f8a9,36942.0,29.7,8.0,,OpenStreetMap
+BPS-H80-019141,HAMHDS Woodman Center,contains the point,39a31d0a-467a-4b2a-bd53-0ebd919beed8,47331.0,6.567693710327148,,,OpenStreetMap
+BPS-H80-008724,"UNIVERSITY OF ILLINOIS MEDICAL CENTER, MILE SQUARE HEALTH CENTER, CICERO",contains the point,8f35c67d-13d4-4609-9a16-a86068a69566,53599.0,7.7,,,OpenStreetMap
+BPS-H80-010089,Parking Garage,contains the point,dcbfac89-9e9d-468c-b355-68a244659a1e,33839.0,17.769262313842773,,,OpenStreetMap
+BPS-H80-035771,Juniper Health Administration #5,contains the point,d355716a-5555-49fd-a795-bf35e7bfdf19,41578.0,5.695372581481934,,,OpenStreetMap
+BPS-H80-013112,Lunera Health - Manassas,contains the point,9d9b60a3-57bc-4c88-995c-aaabc7eaf156,30083.0,15.09646224975586,,,OpenStreetMap
+BPS-H80-029413,PrimeCare Administration,contains the point,b6bbf0f6-dcfa-42f9-94c0-8dd3af70f35f,34218.0,9.32406234741211,4.0,,OpenStreetMap
+BPS-H80-017682,Franklin Community Health Center,contains the point,1f1c223b-34b1-49f9-9e57-31c2175f5464,86086.0,3.9572739601135254,,,OpenStreetMap
+BPS-H80-029551,Highland Health Providers,contains the point,9a5eaccf-f0c8-47d7-a33b-6f34dca712ba,90246.0,,1.0,,OpenStreetMap
+BPS-H80-034097,Lincolnwood,largest within 40 m,2fef213b-015b-4af0-803f-f0a80547cdf0,47109.0,7.6,,,OpenStreetMap
+BPS-H80-040284,Neighborhood Health Arlington Pediatric Center,contains the point,56f9f1f5-4d51-4711-92ac-3f9aaa7b3463,40190.0,8.6808443069458,7.0,,OpenStreetMap
+BPS-H80-036570,Neighborhood Health Mark Center Drive,contains the point,0e46b7e6-e3eb-427d-8575-a8529fa7c5ba,26769.0,26.24614143371582,9.0,,OpenStreetMap
+BPS-H80-032687,Esperanza Administrative Office,contains the point,118d31d7-1020-4bc8-b40b-02bcf51eab97,30387.0,9.2,2.0,,OpenStreetMap
+BPS-H80-040975,Lower Lights Health Northland,contains the point,3cf8495f-1f65-431e-8764-ba7808120cae,28206.0,29.0,,,OpenStreetMap
+BPS-H80-014538,LCHC at Garfield Park FamilyPlex,contains the point,e2920665-4801-4cec-92a7-5c8cb527d610,29977.0,10.8,,,OpenStreetMap
+BPS-H80-029696,LCHC at Salvation Army Freedom Center,contains the point,7fd90b99-bc69-4a86-96e4-90bcc5595b49,29975.0,9.8,,,OpenStreetMap
+BPS-LAL-031796,Equitas Health Columbus Administration Office,contains the point,c3f4f7cd-60b8-4fc9-b87c-791d74641dd6,27957.0,36.8,8.0,,OpenStreetMap
+BPS-H80-027728,Neighborhood Health at Merrifield Center,contains the point,f2c49a55-12d0-4894-bf70-632ed17bcc89,38308.0,6.668117046356201,,,OpenStreetMap
+BPS-H80-013784,Heart City Health Center SCENIC HEALTH,contains the point,990bdfa0-f6c9-4e47-8dfb-02d8382837de,85292.0,5.236106872558594,,,OpenStreetMap
+BPS-H80-021012,CNHC dba PrimaryOne Health,contains the point,da82fb7b-6915-46da-ac29-75f51793b81e,27875.0,19.4,,,OpenStreetMap
+BPS-H80-041792,Tiffin Admin Outreach Office,contains the point,59c2cf91-a91d-4568-9cad-ceb595722c5b,41789.0,5.92302942276001,,,OpenStreetMap
+BPS-H80-012501,Loudoun Community Health Center dba HealthWorks for Northern Virginia (Herndon),contains the point,42d0b47f-ee44-4645-b4a1-f0aca6c9a1eb,37879.0,6.476393699645996,,,OpenStreetMap
+BPS-H80-035635,Loudoun Community Health Center dba HealthWorks for Northern Virginia - Sully,contains the point,0b489fed-5334-49ed-bc3f-0d7ac810bcb7,37805.0,5.984151363372803,,,OpenStreetMap
+BPS-H80-000718,PrimaryOne Health 3433 Agler Road,contains the point,ebea7035-24fe-4e05-b8ad-ee584f3b540b,27391.0,12.0,,,Esri Community Maps
+BPS-H80-041786,PCC Collaborative Bridges Health Center,contains the point,d313a131-8551-45e3-8273-2abf1633058c,29217.0,11.324904441833496,4.0,,OpenStreetMap
+BPS-H80-034175,"10225 Grand Avenue, Franklin Park, IL 60131",contains the point,7a35eee7-6ee4-499b-87ad-dcd9e4d1d77d,43409.0,6.4,2.0,,OpenStreetMap
+BPS-H80-032694,FamilyCare Health Center - Lee Street,contains the point,b3590704-3b8c-4718-986b-c6cce63b2a9c,35996.0,7.837710380554199,,,OpenStreetMap
+BPS-H80-034341,Neighborhood Health at Martha Custis Drive,contains the point,61bc9c20-3cc9-430d-a372-7a07cdc61a82,23773.0,25.1724910736084,,,OpenStreetMap
+BPS-H80-018009,PrimeCare Wicker Park,contains the point,e9ce0ce7-b150-4242-a85a-bc019f09bd86,27475.0,10.332634925842285,,,OpenStreetMap
+BPS-H80-014424,Franklin Station Health Center,contains the point,aac4b796-0ddb-42b2-b590-59eeaabcccf4,37771.0,8.131205558776855,,,OpenStreetMap
+BPS-H80-013573,University of Illinois Mile Square Health Center - IMD,contains the point,bd5a0bfa-a2ff-44d7-9f1e-d02af45d23b9,26737.0,9.579061508178711,6.0,,OpenStreetMap
+BPS-H80-039727,VALLEY HEALTH - HARMONY HOUSE,contains the point,504db8b7-c18d-44e0-ae2f-b87fa068bc8b,22402.0,,,,OpenStreetMap
+BPS-H80-017527,ACCESS Hawthorne Family Health Center,contains the point,5f9ab328-160d-4ec3-a14d-b41e656740a5,39711.0,5.882762432098389,,,OpenStreetMap
+BPS-H80-038193,Neighborhood Health Family Medicine Center,contains the point,51d670f9-8939-479e-a677-6281492a4a05,24948.0,,,,OpenStreetMap
+BPS-H80-011914,Association for Individual Development - Bowes Road,contains the point,3c9e5dc8-a031-43c2-a7b2-7befd8c4ef9e,39298.0,6.488430976867676,,,OpenStreetMap
+BPS-H80-035305,VNA Health Center - Bensenville,contains the point,ab86a47b-0724-4bda-a57d-b8d366ca7190,39174.0,7.9,,,OpenStreetMap
+BPS-H80-012851,CVHS Children's Dental,largest within 40 m,d98444a9-e426-4866-aa94-fe71460fdefd,33401.0,5.619799613952637,,,OpenStreetMap
+BPS-H80-039680,Access Community Health Network,contains the point,ec955469-c0a9-4013-95ad-c3c5a62709f4,25935.0,37.5,9.0,,OpenStreetMap
+BPS-H80-001496,Whitesburg Medical/Dental Clinic,contains the point,95006c28-f8dd-4209-a161-7c0272c833a1,59179.0,5.267392635345459,,,OpenStreetMap
+BPS-H80-012700,CommuniCare Family Health Center,contains the point,bca6be56-f0bd-47d7-9fea-bf81835aa9ef,31705.0,6.46094274520874,,,OpenStreetMap
+BPS-H80-012353,Ahoskie Comprehensive Care,contains the point,147223b0-21df-4b06-bceb-67b7944a18e3,30408.0,5.501694202423096,,,Microsoft ML Buildings
+H80CS00476,Will County Community Health Center,contains the point,110c24a3-fdee-4104-9091-70685f8ecc58,36699.0,7.781985759735107,,,OpenStreetMap
+BPS-H80-041258,LCHC at 3401,contains the point,996ee5ae-6b2a-4693-a47f-47b2b3e91b46,72548.0,5.021424293518066,,,OpenStreetMap
+BPS-H80-003389,LCHC at Homan Square,contains the point,996ee5ae-6b2a-4693-a47f-47b2b3e91b46,72548.0,5.021424293518066,,,OpenStreetMap
+BPS-H80-013786,IHC at Oaklawn,contains the point,87d2f822-bb3a-4793-8898-b281562f0c58,22509.0,9.894376754760742,,,OpenStreetMap
+BPS-H80-021615,Sterling,contains the point,500597cb-7778-4e4a-82af-7146d49322f8,29995.0,7.213206768035889,,,OpenStreetMap
+BPS-H80-027934,Southeastern Virginia Health System @ Four Oaks Day Service Center,largest within 40 m,440f800a-bdb8-4caf-b5ff-2346ace68338,29840.0,6.8,,,OpenStreetMap
+BPS-H80-010106,"Kuumba Community Health and Wellness Center, Inc. d/b/a New Horizons Healthcare",contains the point,c37dfb96-6ca1-4a07-99c4-88ce141f6ea7,19453.0,9.061741828918457,,,OpenStreetMap
+BPS-LAL-036758,Haymarket Center,contains the point,9f5656b0-bede-4405-8120-46fdeb0b0b87,22463.0,27.8,6.0,,OpenStreetMap
+BPS-H80-033081,"3150 W. Higgins Road, Suites 125 and 130, Hoffman Estates, IL 60169",contains the point,5cb25a46-70e7-4862-9ab9-a784bf579a19,33652.0,5.9,,,OpenStreetMap
+BPS-H80-013911,"Gateway Community Health Centers, Inc.",contains the point,08e145ba-c863-41fb-9b9c-215b51054d21,27693.0,5.606321334838867,,,OpenStreetMap
+BPS-H80-027885,Howard Brown Health 55th Street,contains the point,95d7cabd-862b-45e5-96df-0d803d21f9ca,22266.0,10.6,3.0,,OpenStreetMap
+BPS-H80-019428,Howard Brown Health 55th Street,contains the point,95d7cabd-862b-45e5-96df-0d803d21f9ca,22266.0,10.6,3.0,,OpenStreetMap
+BPS-H80-036711,PrimaryOne Health 1751 Alum Creek Drive,largest within 40 m,6930259c-ec35-4029-b547-8694818eb239,30786.0,6.2,,,OpenStreetMap
+BPS-H80-018872,MeridianMD Convenience Care,contains the point,9103e573-debb-4ef2-83bd-720e2893d060,62423.0,2.966355562210083,,,OpenStreetMap
+BPS-H80-004362,FamilyCare Health Center - Patrick Street,contains the point,045b80c1-b582-4c32-9498-17ba505cfd37,54979.0,,,,OpenStreetMap
+BPS-H80-014879,Lunera Health - Dumfries,contains the point,8cd3b457-4adc-4f52-8c8f-9658f81fbe73,18502.0,9.38427734375,,,OpenStreetMap
+BPS-H80-041242,HomePlace Eye Care,largest within 40 m,51e5e90c-04cf-4d2d-8ae0-e43b6687bfa9,50527.0,4.837786674499512,,,Microsoft ML Buildings
+BPS-H80-040904,Bluestone Pinnacle Pharmacy,largest within 40 m,bff99755-6b9f-46c7-8248-6f7ca6379225,53728.0,5.125656604766846,,,Microsoft ML Buildings
+BPS-H80-008673,PrimaryOne Health 2300 West Broad Street,contains the point,a09894dc-2eb0-4469-bb8c-4c473bef3e11,19706.0,8.974034309387207,,,OpenStreetMap
+BPS-H80-013596,Meridian Health Services Corp,contains the point,029f4c2d-4060-400a-b5a6-5265aafcef18,60043.0,5.305774211883545,,,OpenStreetMap
+BPS-H80-012281,FamilyCare Health Center - St. Albans,contains the point,8ef3d21d-1cb2-4d7d-b469-5431daf8d145,26590.0,5.872568130493164,,,OpenStreetMap
+BPS-LAL-031330,Equitas Health Pharmacy King Lincoln,contains the point,a2c2978d-f07f-425d-93eb-f44d516cdf76,19273.0,15.6,,,OpenStreetMap
+BPS-H80-036569,AHS Family Health Center,contains the point,084edb32-ca14-45a5-82b3-78d377d0dd81,20465.0,14.1,,,OpenStreetMap
+BPS-H80-027158,IHC Michigan Street,contains the point,57ae7e2b-7542-40bc-9822-4b2577c10974,29212.0,6.689244270324707,,,OpenStreetMap
+BPS-H80-004979,Chicago Family Health Center - Roseland,contains the point,40f428a9-2b12-474e-ae1a-f83401750561,19992.0,9.8,,,OpenStreetMap
+BPS-H80-017071,Hopewell Health Centers - Logan,contains the point,491afa05-f4aa-4990-9d0d-00f6dbd991fc,18441.0,9.314154624938965,,,OpenStreetMap
+BPS-H80-043240,FH - Back of the Yards,largest within 40 m,07408c59-54bb-4fc4-b580-e1c70c8dada3,29637.0,8.456904411315918,5.0,,OpenStreetMap
+BPS-LAL-040000,Bowen Health South Bend,contains the point,034c7d49-eb6a-4be5-9475-a67ad83b5065,18704.0,,,,OpenStreetMap
+BPS-H80-038896,HomePlace Clinic - Louisa,largest within 40 m,6c69bd62-cf2b-4c37-8b57-a86cef83a3c2,22910.0,5.64214563369751,,,OpenStreetMap
+BPS-H80-021954,One Stop Family Medical Center,contains the point,3385fdc5-8eea-4b82-91ea-2dc09ae2fcef,27102.0,7.721837997436523,,,OpenStreetMap
+BPS-H80-040275,LCHC at DuSable Best Western,contains the point,4fdb06e2-922c-42b7-8a55-a042836e7079,28739.0,7.659714698791504,,,OpenStreetMap
+BPS-H80-031495,Family Christian Health Center MCHC,contains the point,2b39392c-7ae2-4153-b76c-6b504910c187,28710.0,6.0,,,OpenStreetMap
+H80CS00840,East Tennessee State University,contains the point,6d40e28e-5d48-419f-a5d9-ab700af91a13,22444.0,,,,OpenStreetMap
+BPS-H80-038109,Valley Health SCP Charleston 108,contains the point,970240bf-345f-42c6-b712-4fec7bf2eac2,15968.0,13.399438858032227,,,OpenStreetMap
+BPS-H80-031298,Open Door Pediatrics and Family Medicine,contains the point,3bfe8ede-eba7-4650-971a-99f046b668fe,53423.0,,,,OpenStreetMap
+BPS-H80-039644,OSU Total Health Care Center Rardin,contains the point,2dfe7bdb-9ff4-468d-bbc4-e4d969b1586e,17448.0,16.9,,,OpenStreetMap
+BPS-H80-012688,Ocean View Medical and Dental Center,contains the point,76592076-4659-4b87-9794-7eacc23660e8,47925.0,2.4070441722869873,,,OpenStreetMap
+BPS-H80-001232,IHC at South Bend,contains the point,68d5cb0b-1f87-499d-ba14-7c244a989b16,26625.0,6.609443187713623,,,OpenStreetMap
+BPS-H80-041453,9400 South Cicero,contains the point,148f91f9-303c-47e6-8541-8f775b2c7413,27880.0,8.419960975646973,,,OpenStreetMap
+BPS-H80-021329,Association for Individual Development  - New Indian Trail Court,contains the point,e9a8e9db-8a07-4626-bd24-18bcc0ec857c,55707.0,,,,OpenStreetMap
+BPS-H80-004669,Neighborhood Health - Calhoun Site,contains the point,5b6c91e7-6d15-406b-9509-1c0104b46328,17624.0,,,,OpenStreetMap
+BPS-H80-005834,THE HEALING PLACE,contains the point,d7f326af-96c8-4181-b8df-404141d5d35b,23376.0,7.417079448699951,,,OpenStreetMap
+BPS-H80-011055,Clendenin Health Center,contains the point,3deb083e-9ee4-4314-855f-062853145d43,22965.0,8.173606872558594,3.0,,OpenStreetMap
+BPS-H80-019175,LCHC at 3910,contains the point,dd3e95cd-5673-4de3-ab8f-fa6009199902,27170.0,8.3,2.0,,OpenStreetMap
+BPS-H80-002087,PRIMECARE WEST TOWN,contains the point,4c2cfd9b-0851-4d63-8eca-26c1292a6cd3,18110.0,23.2,6.0,,OpenStreetMap
+BPS-H80-042164,James River Dental Clinic,largest within 40 m,f0f4cdc1-6c4a-442a-a859-d2516158d15a,23156.0,,,,OpenStreetMap
+BPS-H80-015264,LCHC at Habilitative Systems,contains the point,17d3cf1b-5f9f-42f1-947f-e040695e33c2,18035.0,11.0,2.0,,OpenStreetMap
+BPS-H80-001454,Erie Humboldt Park Health Center,contains the point,b8c675d5-b1d3-4bf7-ba9c-232299d85905,27034.0,7.967880725860596,2.0,,OpenStreetMap
+BPS-H80-035170,North Fork Valley Community Health Center,contains the point,2c525c1f-8f2a-4cc2-bcb6-6f8e302a4bb0,14072.0,21.28790855407715,,,OpenStreetMap
+BPS-H80-002767,PrimaryOne Health 1180 East Main Street,contains the point,35f0c334-5308-45c4-ab78-d0d470360680,16760.0,12.3,,,OpenStreetMap
+BPS-H80-000626,Crusader Clinic on West State Street,contains the point,8328f7ee-47fb-4526-bc3f-bec4b55b2bbf,26371.0,6.94490385055542,,,OpenStreetMap
+BPS-H80-040271,LCHC at Phoenix House,contains the point,b536f37e-c894-4b2f-aaac-59ef6ee83729,26254.0,6.626596450805664,4.0,,OpenStreetMap
+BPS-H80-013829,Neighborhood Health at the Gartlan Mental Health Center,contains the point,271de95d-97cc-4a88-b4ac-e0f8df3579ff,44660.0,5.258467674255371,,,OpenStreetMap
+BPS-H80-008113,LCHC Health & Fitness - 3750,contains the point,e4597d99-3e8b-4c24-88d1-da6b9a9ac432,17334.0,11.188879013061523,,,OpenStreetMap
+BPS-H80-014829,Southeastern Virginia Health System @ Hampton Newport News Community Services Board,contains the point,3cae5bec-04a2-4a9f-85af-4b1c304e67f3,22203.0,6.16866397857666,,,OpenStreetMap
+BPS-H80-010143,Loudoun Community Health Center dba HealthWorks for Northern Virginia,largest within 40 m,eb14a70e-c85c-429f-b5d3-2878a09e914c,22071.0,5.62093448638916,,,OpenStreetMap
+BPS-H80-025005,AHS Family Health Center Niles,contains the point,aeccf5c3-d4bc-4c97-b867-8d617b0097df,25664.0,8.6,,,OpenStreetMap
+BPS-H80-004134,Lawndale Christian Health Center Main Clinic,contains the point,5d196e93-018f-4922-a85b-28b838c604b1,25014.0,7.8,,,OpenStreetMap
+BPS-H80-001993,ACCESS Madison Family Health Center,contains the point,80071b61-470c-49aa-94d6-9a81a16c07ff,16665.0,29.066041946411133,14.0,,OpenStreetMap
+BPS-H80-005187,Erie West Town Health Center,contains the point,a664c6ff-f47c-4738-a062-c283a03eb4cd,16622.0,11.29731273651123,3.0,,OpenStreetMap
+BPS-H80-038666,Amherst County Community Health Center,contains the point,8b78d95e-5641-41ee-8566-cb7671d9d6fd,21254.0,,,,OpenStreetMap
+BPS-H80-011604,Esperanza California,contains the point,1dd72130-2bb7-443d-951d-6ec11e2fd2c5,16318.0,15.8,3.0,,OpenStreetMap
+BPS-H80-036655,Friend Health - 6250,contains the point,41e548f3-ee52-4034-8432-387c539c89e3,23863.0,6.260910511016846,2.0,,OpenStreetMap
+BPS-H80-007610,Rural Health Group at Scotland Neck,contains the point,a53b5d07-337c-4c7d-ae64-2685e5aa662e,39905.0,5.226970195770264,,,Microsoft ML Buildings
+BPS-H80-009435,Chicago Family Health Center- Chicago Lawn,contains the point,0429e688-f79e-41c1-a9ab-c485c8afcb83,24152.0,8.110687255859375,5.0,,OpenStreetMap
+BPS-H80-001280,Belvidere Medical Building,contains the point,adb3e359-2bfb-47a0-b266-4bb310e9becb,23972.0,6.7898359298706055,4.0,,OpenStreetMap
+BPS-H80-033871,Howard Brown Health Halsted,contains the point,cb9b5dfb-cee8-4deb-9ad2-f7d0b4822991,15942.0,20.0,5.0,,OpenStreetMap
+BPS-LAL-037210,Alliance Health Centers- Washington Blvd,contains the point,d267e399-8ce3-4f35-b940-8cf71d2f26f6,44711.0,2.7123613357543945,,,OpenStreetMap
+BPS-H80-001709,VNA Health Center - Elgin Wing,contains the point,1936d040-ce52-4fc7-bc8e-bb3551bab4a7,23416.0,5.748455047607422,,,OpenStreetMap
+BPS-H80-033017,Neighborhood Health at Annandale Medical,contains the point,91973796-63e3-4e18-83bb-766cfcea08f7,19946.0,8.742963790893555,4.0,,OpenStreetMap
+BPS-H80-018674,Tapestry 360 Health -Thresholds,contains the point,59c02140-63ab-4dd5-a184-2eee8ae94407,15520.0,10.7,3.0,,OpenStreetMap
+BPS-H80-018774,Aunt Martha's Aurora Community Health Center,contains the point,feaaf423-ea61-4f9d-85ca-4844d63a1e95,15450.0,15.5,,,OpenStreetMap
+BPS-H80-042337,5th Street Community Health Center,contains the point,9bdf3fbd-e9b4-4216-bcca-29c213882f2b,19611.0,6.188933372497559,,,OpenStreetMap
+BPS-H80-033876,Westside Health Center,contains the point,be8fd344-1aed-40d2-a65d-aa343e26c6d1,19262.0,6.161391258239746,,,OpenStreetMap
+BPS-H80-027580,Hopewell Health Centers - Nelsonville,contains the point,048f7361-2cb0-4d27-badf-f3a04b83d6e4,21156.0,6.415798664093018,,,OpenStreetMap
+BPS-H80-012684,PrimaryOne Health 1905 Parsons Avenue,contains the point,0755d134-7a16-44ce-8d56-ade94e6c91b7,21067.0,8.0,,,OpenStreetMap
+BPS-H80-005641,Komed Holman Health Center,contains the point,a4fdb0dd-37bd-4d86-ab95-1eff5f05346c,15006.0,12.6,,,OpenStreetMap
+BPS-H80-027780,Reston,contains the point,39cee67c-a31a-4a98-9453-71b550e7d71c,12737.0,9.80333137512207,,,OpenStreetMap
+BPS-H80-032530,LCHC at Primo Center for Women and Children,contains the point,896dac19-6b73-49f6-94d0-cbe1a6741bc1,22140.0,8.6,,,OpenStreetMap
+BPS-H80-013054,Rockbridge Area Health Center,contains the point,af35a2bf-7b6c-49de-aba6-59a3d6c37272,18654.0,7.379830360412598,,,OpenStreetMap
+BPS-H80-028158,WHWC SUD Clinic,largest within 40 m,f46db684-9b7a-4ba7-a05a-f019515ea1c4,12213.0,9.623425483703613,,,OpenStreetMap
+BPS-LAL-035951,Bowen Center- Goshen Road,contains the point,a1a2b615-73d5-482a-b910-2295b6ee802d,41137.0,4.560661315917969,,,OpenStreetMap
+BPS-H80-021633,373 Summit St,contains the point,16d32bf1-f432-4864-be77-5ad97ff1134d,21414.0,5.929572582244873,,,OpenStreetMap
+BPS-H80-009324,South Side Medical Center,contains the point,8279c35a-2623-4da3-bb36-274f0a42372b,12176.0,10.947446823120117,,,OpenStreetMap
+BPS-H80-027985,VNA Health Center- DuPage County Health Department,contains the point,bc9c2d9c-3e0a-475e-b390-7b2d915401ce,21196.0,7.294787406921387,,,OpenStreetMap
+BPS-H80-004377,ACCESS Pilsen Family Health Center,contains the point,23cb639b-f788-494b-b0a3-17d03e042e77,21105.0,7.5,,,OpenStreetMap
+BPS-H80-021022,Hopewell Health Centers - Nelsonville REACH,contains the point,0bb19644-14d0-410c-96e8-d302f1b2a5ca,39341.0,3.871171474456787,,,Microsoft ML Buildings
+BPS-H80-029879,Little Creek Family Health Center,contains the point,f7c5c8cf-637f-400b-893a-936c1fa5e73c,17978.0,7.313474655151367,,,OpenStreetMap
+BPS-H80-040016,Neighborhood Health Oxford,contains the point,2a66724f-2f5a-4aa2-9ace-752d738c5b44,20014.0,7.213575839996338,2.0,,OpenStreetMap
+BPS-H80-001154,ALIVIO MEDICAL CENTER,contains the point,f18021e9-a2f3-45b0-94fe-d7b1febcdeeb,13963.0,10.0,,,OpenStreetMap
+BPS-H80-003653,ACCESS West Chicago Family Health Center,contains the point,69d23874-14ef-4c1f-93bc-8df994a76678,41763.0,5.349202632904053,,,OpenStreetMap
+BPS-H80-036654,Rosecrance Ware Center,contains the point,398498dc-5b78-4216-964d-f318d0de5294,41551.0,3.9524993896484375,,,OpenStreetMap
+BPS-H80-021163,Muskingum Valley Health Centers,contains the point,ace4ae1e-09ac-4f77-baa8-dbd2230e63bc,38380.0,5.098803997039795,1.0,,OpenStreetMap
+BPS-H80-001399,PrimaryOne Health 1500 East 17th Avenue,largest within 40 m,6ba33624-efbb-4b9e-a1a9-7db916d54343,18999.0,7.8,,,Esri Community Maps
+BPS-H80-032476,LCHC at Franciscan Harrison,largest within 40 m,b71f10a9-3ed2-42b0-951e-8e60dd81ea96,20290.0,7.6,,,OpenStreetMap
+BPS-H80-005196,COMMUNITY HEALTH PARTNERSHIP OF ILLINOIS,contains the point,ed91feeb-98e2-4fc1-9cc6-a5ade79e97f4,13524.0,73.2,23.0,,OpenStreetMap
+BPS-H80-035991,Barbara L. Willis Wellness Center,largest within 40 m,47ea6b33-a5dc-4713-a950-483457efc287,17335.0,6.321325302124023,,,OpenStreetMap
+BPS-H80-041016,LCHC at Roseland Christian Ministries,contains the point,b9507c13-f38d-4b5c-8603-a273f7abee4f,13469.0,12.5,,,OpenStreetMap
+BPS-H80-002949,UNIVERSITY OF ILLINOIS MEDICAL CENTER - MILE SQUARE HEALTH CENTER AT BACK OF THE YARDS,contains the point,32fbbfb3-1e55-46b9-87a7-ffedd21e2f9b,19927.0,5.6,1.0,,OpenStreetMap
+BPS-H80-032422,3100 W. Higgins Road,contains the point,2d659379-6578-4b75-b024-ad46829b3c49,19865.0,6.8,,,OpenStreetMap
+BPS-H80-036323,Pillars Community Health Countryside,contains the point,01f42268-fddc-4c25-8bdb-ac207c9b7355,19818.0,7.4,,,OpenStreetMap
+BPS-H80-003889,MUSKINGUM VALLEY HEALTH CENTERS,contains the point,0b11e429-ff42-4d59-97a2-495ab81891bb,18429.0,7.740972518920898,2.0,,OpenStreetMap
+BPS-H80-003541,Tapestry 360 Health - Wilson,contains the point,d9f12752-0535-4399-a0c7-7fc0bbf6b2e9,13122.0,10.0,2.0,,OpenStreetMap
+BPS-H80-001557,WILL COUNTY COMMUNITY HEALTH CENTER,contains the point,8a1c0023-84cf-448e-9cf1-8c6d88b778c6,19568.0,6.281957149505615,,,OpenStreetMap
+BPS-H80-018300,Tri-Area Community Health Center at Ferrum,contains the point,560dc00e-711f-4ab0-9c36-1848747f4c1f,16696.0,5.926989555358887,,,Microsoft ML Buildings
+BPS-H80-010705,The Nursing Center for Family Health,contains the point,beb0887e-f3f9-418a-8124-71af8b5ca25d,12133.0,15.782661437988281,,,OpenStreetMap
+BPS-H80-017333,ACCESS Austin Family Health Center,contains the point,8039ad65-08e5-47e5-86a8-0713773a2a98,12908.0,27.8,,,OpenStreetMap
+BPS-H80-003332,Winfield Moody Health Center,contains the point,32fb5662-2d33-445b-b0c6-212c1133062d,12883.0,10.8,2.0,,OpenStreetMap
+BPS-H80-029721,New River Health - Smithers,contains the point,79de7d85-0dc8-497a-a88e-90411e31acb8,32548.0,5.0311503410339355,,,OpenStreetMap
+BPS-H80-042599,Aunt Martha's Health Center Aurora Outreach,contains the point,b5aa98c8-4b0a-4fa6-8fc3-9e4ad799d85e,38333.0,5.235448837280273,,,OpenStreetMap
+BPS-H80-039987,Hamdard Health Skokie,contains the point,5cd8a1bc-d602-4f07-b5fe-da23e01c2669,37942.0,5.0,,,OpenStreetMap
+BPS-H80-024820,Tapestry 360 Health - Skokie,contains the point,5cd8a1bc-d602-4f07-b5fe-da23e01c2669,37942.0,5.0,,,OpenStreetMap
+BPS-H80-027148,Muskingum Valley Health Centers,no building within 40 m,,,,,,
+BPS-H80-015423,LCHC at Breakthrough Men's Shelter,contains the point,f41eb3a5-ee32-49b9-8e5b-c9c2d869f3b9,18566.0,6.8,2.0,,OpenStreetMap
+BPS-H80-002407,"CHICAGO FAMILY HEALTH CENTER, INC.",contains the point,bd5598c3-a455-4e6c-9df3-3cd8db0d0224,12351.0,9.3,,,OpenStreetMap
+BPS-H80-040218,LCHC at Salvation Army Clybourn,contains the point,74172f84-d4fb-420b-86bb-c4b26a39e789,18436.0,6.083535194396973,,,OpenStreetMap
+BPS-H80-027911,Henrico Area Mental Health and Developmental Services East End Center,contains the point,a8c9072a-9c85-44c6-95a8-5f3b9ee80cf8,31491.0,,,,OpenStreetMap
+BPS-H80-036788,FCHC South,contains the point,dabb2f6b-d76b-4600-a4d2-94d9d5965ec0,16982.0,5.938112258911133,,,OpenStreetMap
+BPS-H80-040109,LCHC at Olive Branch Mission,contains the point,ec8134a6-d798-4420-8a3b-7f953d2e3ca8,12096.0,20.8,5.0,,OpenStreetMap
+BPS-H80-042499,Portsmouth Clinic,contains the point,b527454a-176a-4adc-8bcf-7c4928ce6c44,16927.0,,,,OpenStreetMap
+BPS-H80-024729,HomePlace Clinic - Paintsville,contains the point,f0173c7f-b05d-4e2f-874d-c10d61f95b45,28314.0,,,,OpenStreetMap
+BPS-H80-030137,Juniper Health Breathitt County,contains the point,8a6eac87-94bd-4d5d-9454-594932c198e7,28462.0,4.883337497711182,,,OpenStreetMap
+BPS-H80-042290,Clay Street,contains the point,658edc09-b4ed-4d6f-a51d-2d53b3816fab,15409.0,5.858248233795166,,,OpenStreetMap
+BPS-H80-014720,1515 E Lake St,contains the point,50316d84-16f7-4832-8242-5161c53790ba,17977.0,5.75602912902832,,,OpenStreetMap
+BPS-H80-033469,PCC Austin Family Health Center,largest within 40 m,e685eea4-b32c-4dd3-a919-8ddc5c67245a,17963.0,5.67358922958374,,,OpenStreetMap
+BPS-H80-042875,Columbus Admin Outreach Office,contains the point,119dc1b6-ffe8-4353-814d-b3d2b053a45e,33395.0,191.72,41.0,,OpenStreetMap
+BPS-H80-036427,Lunera Health - Woodbridge,contains the point,17cd5af1-a4a3-451b-964f-2eb93b4f7462,10168.0,10.028164863586426,,,OpenStreetMap
+BPS-H80-040372,Near North Health Family Health Center at Oakwood Shores,contains the point,04ec3c6a-2c42-4724-8652-5c037f95b7e8,17593.0,6.158606052398682,6.0,,OpenStreetMap
+BPS-H80-003231,"BLUE RIDGE MEDICAL CENTER, INC.",contains the point,9b2dc4da-6c32-40bb-8ffb-c9fbe09d43f9,14929.0,6.074990272521973,,,OpenStreetMap
+BPS-H80-040273,LCHC at SPARC,contains the point,4a64fd69-fa69-4969-9e3e-4755cefddb0c,11590.0,13.664026260375977,1.0,,OpenStreetMap
+BPS-H80-036124,Neighborhood Health Joseph Willard Dental,contains the point,176c9b31-4fcd-4d27-b520-425b1cfbc9c3,29530.0,4.615035057067871,,,OpenStreetMap
+BPS-H80-007741,Children's Reception Center,contains the point,321e48a9-e8c5-442d-ac1a-bf4f3db82bc2,11456.0,14.5,,,OpenStreetMap
+BPS-H80-012753,Chicago Family Health Center- Pullman,contains the point,13aef30c-8d73-4320-b573-82344c935b23,11422.0,10.9,,,OpenStreetMap
+BPS-H80-034114,"345 W. Northwest Highway, Palatine, IL 60067",contains the point,0e0f6e2c-5edb-4ed6-80b4-661e06e44d22,33867.0,4.686253070831299,,,OpenStreetMap
+H80CS33660,"OHIO STATE UNIVERSITY, THE",contains the point,fa2172bf-978f-4835-a1f7-09359a476529,10533.0,9.979692459106445,,,OpenStreetMap
+BPS-H80-009298,Erie Helping Hands Health Center,largest within 40 m,be5f4537-f3cb-45d8-94b1-9e4382f8f81e,11282.0,9.2,,,OpenStreetMap
+BPS-H80-002110,ACCESS Plaza Family Health Center,contains the point,ba501b5a-9e19-4b7c-a549-c702f1eb9e07,33659.0,2.7,,,OpenStreetMap
+BPS-H80-017280,Howard Brown Health Center-Clark,contains the point,75e05c2d-e54c-490f-a11c-d43fa7457847,11166.0,11.6,1.0,,OpenStreetMap
+BPS-H80-038199,Call Center,largest within 40 m,8370fde3-004e-4739-8155-76d42b3648be,8729.0,,,,OpenStreetMap
+BPS-H80-027215,Ashland Family Health Center,contains the point,b5349914-4ba4-47a8-9a99-2dfea894e4b9,13078.0,5.630167484283447,,,OpenStreetMap
+BPS-H80-030177,LCHC at 3745,contains the point,d2fc25b7-3b38-45e8-9395-1378bf6b8927,16696.0,7.7,,,OpenStreetMap
+BPS-H80-005295,ACCESS Blue Island Family Health Center,contains the point,5b38e5b1-837f-43e7-bcd9-fcc5c1f1394f,11005.0,10.1,,,OpenStreetMap
+BPS-H80-033882,UI Health Mile Square Health Center Primary and Immediate Care Center,contains the point,a164d87f-f6b5-4253-b8c8-b28022acc5db,10985.0,16.7,4.0,,OpenStreetMap
+BPS-H80-039219,Chillicothe Dental,largest within 40 m,da404165-5076-47ef-b255-4a189bafd511,30704.0,4.613630294799805,,,OpenStreetMap
+BPS-H80-030280,Galion Family Health,contains the point,147f9fc9-bdd1-4d97-a8db-fc6dc6ef2998,15251.0,5.96732759475708,,,OpenStreetMap
+BPS-H80-017972,Vansant  Respiratory Care Center,contains the point,64601838-8e08-4645-9544-5738b2c3d180,27794.0,5.385875701904297,,,Microsoft ML Buildings
+BPS-H80-008368,CVHS Caroline,contains the point,7f5e6a75-63c6-4b5b-969e-ed519ed4f2df,27657.0,5.46986722946167,,,OpenStreetMap
+BPS-H80-018597,Council Family Health Center,contains the point,610ae8a1-8692-4c83-9fe4-ea09f3823576,27509.0,3.411388874053955,,,Microsoft ML Buildings
+BPS-LAL-041011,New Canton,largest within 40 m,fa96b34d-6bd5-4466-9ab2-a75e2a5795eb,27372.0,5.009830951690674,,,OpenStreetMap
+BPS-H80-041441,SDHS Community Pharmacy,contains the point,fa96b34d-6bd5-4466-9ab2-a75e2a5795eb,27371.0,5.009830951690674,,,OpenStreetMap
+BPS-H80-037826,PATHS Community Medical Center - Martinsville,contains the point,8f26c8cd-7a9c-4079-b462-2f1da40bae99,13667.0,5.588510990142822,,,OpenStreetMap
+BPS-H80-010968,ACCESS Martin T. Russo Family Health Center,contains the point,1ce442a7-b9a8-4a99-b7d3-cc9d8c165a43,15977.0,6.295299053192139,,,OpenStreetMap
+BPS-H80-012065,Johnson City Community Health Center,contains the point,52501983-749a-4a4a-97df-f53d78792236,25152.0,,,,OpenStreetMap
+BPS-LAL-039531,Midwest Refuah Health Center- Behavioral Health,contains the point,cba43e45-715b-462b-bd8e-c15eb0720b66,10558.0,9.679256439208984,4.0,,OpenStreetMap
+BPS-H80-032336,PrimaryPlus - Grayson,contains the point,0760d9c4-5d9f-4210-8384-b9b181cab46e,12332.0,5.594715595245361,,,Microsoft ML Buildings
+BPS-H80-001848,"BLAND COUNTY MEDICAL CLINIC, INC.",contains the point,079402fc-ee04-4af4-ac36-5d15216df84c,13452.0,6.56506872177124,,,OpenStreetMap
+BPS-H80-040041,Meridian Health Services Corp,largest within 40 m,99f5060a-afa4-4f2b-bf72-3c1df6022b79,14932.0,6.193946838378906,,,OpenStreetMap
+BPS-H80-010462,"Clinch River Health Services, Inc.",contains the point,14461c6c-e2a2-4257-a4cb-3a6535bb000e,13305.0,,,,Microsoft ML Buildings
+BPS-H80-032314,Open Door Health Services Administration,contains the point,a3ead080-82bd-40b5-96b6-e1145a66134b,14739.0,6.8366827964782715,3.0,,OpenStreetMap
+BPS-H80-009318,Aunt Martha's Call Center,contains the point,62cd480f-8118-4836-a1f0-b9f86abd974a,10310.0,11.1,2.0,,OpenStreetMap
+BPS-H80-011298,Lower Lights Christian Health Center,contains the point,afb4bebf-77e7-41f4-b207-987b8210ffec,14354.0,,,,OpenStreetMap
+BPS-H80-018611,"Grace Community Health Center, Inc. - Hyden",contains the point,a31787b2-eb73-42b4-9b37-ceeaa0904642,23700.0,4.305261611938477,,,Microsoft ML Buildings
+BPS-H80-012914,Bedford  Community Dental Center,contains the point,94ff9e64-0e46-4419-8cec-a2f2153e904b,12867.0,6.201076030731201,,,OpenStreetMap
+BPS-H80-041925,Heartland Alliance Health - River North,contains the point,47f41a91-893e-4415-a71f-c1916edd8929,9985.0,27.7,5.0,,OpenStreetMap
+BPS-H80-001340,FamilyCare Health Center - Teays Valley,contains the point,58146006-d150-49cd-a338-2f4dd59ddcfa,25301.0,4.292810440063477,,,OpenStreetMap
+BPS-H80-000899,VNA Health Center - Aurora Highland,contains the point,b50e4b1e-0c87-407a-bdf2-4f791ad6500a,29591.0,5.254589557647705,,,OpenStreetMap
+BPS-H80-040217,LCHC at MWRD,contains the point,e9c4a869-d326-4fdd-b25e-b4bbb6c800fb,29569.0,4.7316083908081055,,,OpenStreetMap
+BPS-H80-013545,North/Kostner Health Center,contains the point,05793a09-ae63-470f-900d-cf153b1fd028,14771.0,6.889593124389648,,,OpenStreetMap
+BPS-H80-031244,Chillicothe Admin 2,contains the point,8090136e-f86e-43f3-8d63-260440389b8e,27438.0,5.4121174812316895,,,OpenStreetMap
+BPS-LAL-041177,Alliance Health Centers- Urban League,contains the point,f7e93f83-0547-4d50-8bc4-2c0130918172,13958.0,7.031383037567139,,,OpenStreetMap
+BPS-H80-040591,Meridian Health Services Corp,contains the point,c83e7b2c-d311-4c27-929e-e4cf16207357,27913.0,5.467843532562256,,,Microsoft ML Buildings
+BPS-H80-027022,Howard Brown Health at La Casa Norte,contains the point,a05fdb8c-f384-4407-8f84-5e7e80b7d295,9768.0,10.8,,,OpenStreetMap
+BPS-H80-042403,IWS Family Health Logan Square,largest within 40 m,067e4cde-6ccf-4259-be25-e5f037ef6383,20984.0,11.2,,,OpenStreetMap
+BPS-H80-039262,Roanoke River Orthopedics,contains the point,75860f7b-d9cc-435d-b401-1b9f79c26990,11976.0,5.705605506896973,,,OpenStreetMap
+BPS-H80-010516,Tapestry 360 Health - Trilogy,contains the point,821cf133-b9ff-4725-9858-983b79dc5661,9695.0,11.549506187438965,4.0,,OpenStreetMap
+BPS-H80-040215,LCHC at Cornerstone Community Outreach,contains the point,d133f4f3-6265-4049-bc36-dd7fb749a746,14485.0,7.9,2.0,,OpenStreetMap
+BPS-H80-001066,STONEYBROOK PHYSICIANS,contains the point,24fb230e-8769-4e4e-90b4-650a92d20522,24708.0,4.6583757400512695,,,OpenStreetMap
+BPS-H80-007792,48th Street Physicians,contains the point,a614bf71-cb1f-47f3-8ca6-0ddd9d41da51,12268.0,5.9,,,OpenStreetMap
+BPS-H80-041687,FamilyCare Health Centers KCHD,largest within 40 m,af2c5c00-6e85-4dc2-abd2-5e8fbfac3ce5,8083.0,9.507597923278809,,,OpenStreetMap
+BPS-H80-004665,HAWKINS MEDICAL CENTER,contains the point,0e1cfb88-db1f-41ec-bee3-67c5c19a5478,22628.0,5.194241046905518,,,Microsoft ML Buildings
+BPS-H80-031958,CARITAS,contains the point,22ed8e99-fbd2-4f43-b7b7-ac2dad18f786,12213.0,,,,OpenStreetMap
+BPS-H80-005925,Gateway Foundation,contains the point,8be9ef5f-4994-4162-b9d0-00983854afbb,28403.0,4.833723545074463,,,OpenStreetMap
+BPS-H80-036814,HomePlace Clinic - Martin,largest within 40 m,e2a9f6b8-1b33-4968-bc1f-665ca4b2101e,22191.0,4.908195972442627,,,OpenStreetMap
+BPS-H80-018259,Howard Brown Health 63rd Street,contains the point,3fe1fad5-3caf-42a2-bcaa-3df93d3d6543,28279.0,4.792559623718262,1.0,,OpenStreetMap
+BPS-H80-004608,ACCESS Melrose Park Family Health Center,contains the point,430fae59-a1f2-41e4-bf21-4ad915770ad1,14026.0,5.9,2.0,,OpenStreetMap
+BPS-H80-000661,COMMUNITY ACTION COMMITTEE,contains the point,4e494a42-6782-4735-9d8e-828e38eaab2e,26118.0,4.237826824188232,,,OpenStreetMap
+BPS-H80-042928,Tapestry 360 Health - Hiawatha,contains the point,efbde31e-638e-4462-a56c-c1e94c2c008c,9292.0,19.756269454956055,7.0,,OpenStreetMap
+BPS-H80-042482,Mountain Laurel Integrated Health-Admin,contains the point,ee789138-0598-40ed-8045-d3b845dc68e9,23534.0,4.955339431762695,,,OpenStreetMap
+BPS-H80-042488,Mountain Laurel Integrated Health-Logan,contains the point,ee789138-0598-40ed-8045-d3b845dc68e9,23534.0,4.955339431762695,,,OpenStreetMap
+BPS-H80-004213,VALLEY HEALTH - SOUTHSIDE,largest within 40 m,82e48043-112d-42ed-8549-f3b82a0f829d,23368.0,5.1357645988464355,1.0,,OpenStreetMap
+BPS-H80-041007,Valley Health Seventh Avenue,contains the point,82e48043-112d-42ed-8549-f3b82a0f829d,23368.0,5.1357645988464355,1.0,,OpenStreetMap
+BPS-H80-002976,COMMUNITY DENTAL SERVICES,contains the point,26fa51d9-11d9-4708-b3df-5c569d1d7ed4,11813.0,8.5,,,OpenStreetMap
+BPS-H80-038619,East Cary Health Center,contains the point,57578bff-c907-4699-810d-332aa07fb27b,7856.0,14.44715404510498,,,OpenStreetMap
+BPS-H80-003497,Tri-Area Community Health Center at Laurel Fork,largest within 40 m,ece56fa2-d756-4b17-b081-1c34f1933808,11775.0,,,,OpenStreetMap
+BPS-H80-035456,MHC Coalition Admin,contains the point,e70fd76a-5425-4a51-b89b-7e832ed5625e,11710.0,7.606750965118408,,,OpenStreetMap
+BPS-H80-039686,Valley Health Louisa,largest within 40 m,73bf4e13-e3dc-4335-b340-753cd311a5d3,21378.0,4.1839094161987305,,,OpenStreetMap
+BPS-H80-031060,Bluestone Primary Care,contains the point,4a938ef0-3541-4eb9-9b0a-509ae0a2a236,11503.0,6.161427974700928,,,OpenStreetMap
+BPS-H80-018211,Hopewell Health Centers - Logan Behavioral Health,contains the point,cbf79a7f-4a5d-4828-8101-fec6987b8b4b,12643.0,6.721435546875,2.0,,OpenStreetMap
+BPS-H80-005743,WAYSIDE CROSS MINISTRIES,contains the point,e4080111-eb97-4498-85b0-5dfd6b21fdb1,9003.0,,,,OpenStreetMap
+BPS-H80-009461,ACCESS at Gary Comer Youth Center,largest within 40 m,317b872b-a2d7-4d53-aa2b-886cb4645d8a,18621.0,4.7030720710754395,,,OpenStreetMap
+BPS-H80-013325,Meridian Health Services,contains the point,a1255d3f-2134-42d1-b78f-1b4be4129953,25677.0,3.97727632522583,,,OpenStreetMap
+BPS-H80-040547,Erie Sankofa Village Health Center,largest within 40 m,6acdb1e4-6d24-4388-9e76-fa7c1267aacc,26822.0,,3.0,,OpenStreetMap
+BPS-H80-027306,Esperanza Brighton Park,contains the point,a96feb14-39c8-430e-a0c6-221691907e5a,13326.0,,,,OpenStreetMap
+BPS-H80-021402,CVHS Peterson,contains the point,87a800aa-00cb-4360-b741-bf6b86ba7642,11308.0,6.052213668823242,,,OpenStreetMap
+BPS-H80-017561,Howard Brown Sheridan,contains the point,869cfd43-93dd-4d65-9e18-4aa1e602b280,13231.0,5.629222869873047,1.0,,OpenStreetMap
+BPS-H80-014926,Hopewell Health Centers - Athens,largest within 40 m,d684806b-7126-4999-ad99-f0caa393d3da,24397.0,4.442251682281494,,,OpenStreetMap
+BPS-H80-018415,Administrative Annex,contains the point,14e9f54f-a41e-48d4-b985-f113979e4aa1,8670.0,19.0,4.0,,OpenStreetMap
+BPS-H80-001571,450 Dundee Ave,contains the point,fc70f778-a500-47ed-8f64-e32926810f86,12899.0,6.194388389587402,,,OpenStreetMap
+BPS-LAL-040439,Alliance Health Centers- Charis House,contains the point,019d75fc-7ef4-4aaf-9178-79fb7f41df05,24471.0,5.005121231079102,,,OpenStreetMap
+BPS-H80-027459,PrimeCare Belmont Cragin,contains the point,411ce24d-79e0-4d03-9b31-0ba9567f87ce,8436.0,9.2,2.0,,OpenStreetMap
+BPS-H80-010615,Southern West Virginia Health System-Logan,contains the point,34ca9cca-b337-45dc-a920-1c461dba32f9,21200.0,4.82086706161499,,,OpenStreetMap
+H80CS00834,ACCESS COMMUNITY HEALTH NETWORK,contains the point,ec955469-c0a9-4013-95ad-c3c5a62709f4,25935.0,37.5,9.0,,OpenStreetMap
+H80CS00116,"ALIVIO MEDICAL CENTER, INC",contains the point,f18021e9-a2f3-45b0-94fe-d7b1febcdeeb,13963.0,10.0,,,OpenStreetMap
+H80CS00331,"BLAND COUNTY MEDICAL CLINIC, INC.",contains the point,079402fc-ee04-4af4-ac36-5d15216df84c,13452.0,6.56506872177124,,,OpenStreetMap
+H80CS00175,BLUE RIDGE HEALTH CENTER INC.,contains the point,9b2dc4da-6c32-40bb-8ffb-c9fbe09d43f9,14929.0,6.074990272521973,,,OpenStreetMap
+BPS-H80-027619,Blue Ridge Dental Center,contains the point,9b2dc4da-6c32-40bb-8ffb-c9fbe09d43f9,14929.0,6.074990272521973,,,OpenStreetMap
+BPS-H80-039834,Bluestone Administration,contains the point,4a938ef0-3541-4eb9-9b0a-509ae0a2a236,11503.0,6.161427974700928,,,OpenStreetMap
+H80CS00514,CHICAGO FAMILY HEALTH CENTER INC,contains the point,bd5598c3-a455-4e6c-9df3-3cd8db0d0224,12351.0,9.3,,,OpenStreetMap
+H80CS00118,"COLUMBUS NEIGHBORHOOD HEALTH CENTER, INC.",contains the point,da82fb7b-6915-46da-ac29-75f51793b81e,27875.0,19.4,,,OpenStreetMap
+LALCS31106,COMMUNITY ACCESS NETWORK INC,contains the point,9bdf3fbd-e9b4-4216-bcca-29c213882f2b,19611.0,6.188933372497559,,,OpenStreetMap
+H80CS00399,COMMUNITY ACTION COMMITTEE OF PIKE COUNTY,contains the point,4e494a42-6782-4735-9d8e-828e38eaab2e,26118.0,4.237826824188232,,,OpenStreetMap
+H80CS00748,COMMUNITY HEALTH PARTNERSHIP OF ILLINOIS,contains the point,ed91feeb-98e2-4fc1-9cc6-a5ade79e97f4,13524.0,73.2,23.0,,OpenStreetMap
+H80CS00113,CRUSADERS CENTRAL CLINIC ASSOCIATION,contains the point,8328f7ee-47fb-4526-bc3f-bec4b55b2bbf,26371.0,6.94490385055542,,,OpenStreetMap
+BPS-H80-003436,EAST END PHYSICIANS,contains the point,26fa51d9-11d9-4708-b3df-5c569d1d7ed4,11813.0,8.5,,,OpenStreetMap
+LALCS31539,EQUITAS HEALTH INC,contains the point,c3f4f7cd-60b8-4fc9-b87c-791d74641dd6,27957.0,36.8,8.0,,OpenStreetMap
+H80CS00115,ERIE FAMILY HEALTH CENTER,contains the point,a664c6ff-f47c-4738-a062-c283a03eb4cd,16622.0,11.29731273651123,3.0,,OpenStreetMap
+H80CS24103,ESPERANZA HEALTH CENTERS,contains the point,118d31d7-1020-4bc8-b40b-02bcf51eab97,30387.0,9.2,2.0,,OpenStreetMap
+BPS-H80-007798,East End Physicians,contains the point,26fa51d9-11d9-4708-b3df-5c569d1d7ed4,11813.0,8.5,,,OpenStreetMap
+BPS-LAL-038568,Equitas Health King Lincoln,largest within 40 m,a2c2978d-f07f-425d-93eb-f44d516cdf76,19273.0,15.6,,,OpenStreetMap
+BPS-H80-012208,"Esperanza California, Suite 101",contains the point,1dd72130-2bb7-443d-951d-6ec11e2fd2c5,16318.0,15.8,3.0,,OpenStreetMap
+H80CS19595,FAIRFIELD COMMUNITY HEALTH CENTER,contains the point,dabb2f6b-d76b-4600-a4d2-94d9d5965ec0,16982.0,5.938112258911133,,,OpenStreetMap
+H80CS00120,"Friend Family Health Center, Inc.",contains the point,5b51f428-aad7-4df5-81e3-13e930a43985,62889.0,11.7,3.0,,OpenStreetMap
+H80CS00288,GREATER FAMILY HEALTH,contains the point,5cb25a46-70e7-4862-9ab9-a784bf579a19,33652.0,5.9,,,OpenStreetMap
+H80CS12871,"Greater Prince William Area Community Health Center, Inc.",contains the point,17cd5af1-a4a3-451b-964f-2eb93b4f7462,10168.0,10.028164863586426,,,OpenStreetMap
+H80CS33657,HIGHLAND HEALTH PROVIDERS CORP,contains the point,9a5eaccf-f0c8-47d7-a33b-6f34dca712ba,90246.0,,1.0,,OpenStreetMap
+H80CS29004,HOWARD BROWN HEALTH CENTER,contains the point,869cfd43-93dd-4d65-9e18-4aa1e602b280,13231.0,5.629222869873047,1.0,,OpenStreetMap
+BPS-H80-042416,Haymarket Center,contains the point,9f5656b0-bede-4405-8120-46fdeb0b0b87,22463.0,27.8,6.0,,OpenStreetMap
+BPS-H80-042436,Haymarket Center,contains the point,9f5656b0-bede-4405-8120-46fdeb0b0b87,22463.0,27.8,6.0,,OpenStreetMap
+BPS-H80-008536,Hazel Crest Women's Health Center,contains the point,df69045e-3c0f-4f9b-abe8-8f492b737882,242060.0,6.959414005279541,,,OpenStreetMap
+BPS-H80-034809,Herndon Dental,contains the point,42d0b47f-ee44-4645-b4a1-f0aca6c9a1eb,37879.0,6.476393699645996,,,OpenStreetMap
+BPS-H80-040350,Howard Brown Health 55th Street,contains the point,95d7cabd-862b-45e5-96df-0d803d21f9ca,22266.0,10.6,3.0,,OpenStreetMap
+BPS-H80-019725,"Howard Brown Health 63rd Street, Oral Health Services",contains the point,3fe1fad5-3caf-42a2-bcaa-3df93d3d6543,28279.0,4.792559623718262,1.0,,OpenStreetMap
+BPS-H80-040170,IHC at the Centers for the Homeless,contains the point,57ae7e2b-7542-40bc-9822-4b2577c10974,29212.0,6.689244270324707,,,OpenStreetMap
+H80CS00608,"Kuumba Community Health & Wellness Center, Inc.",contains the point,c37dfb96-6ca1-4a07-99c4-88ce141f6ea7,19453.0,9.061741828918457,,,OpenStreetMap
+H80CS00725,LAWNDALE CHRISTIAN HEALTH CENTER,contains the point,5d196e93-018f-4922-a85b-28b838c604b1,25014.0,7.8,,,OpenStreetMap
+LALCS00174,LEGACY MEDICAL CARE,contains the point,fed04953-e2ef-4aa2-aa10-7fea8d701146,39485.0,10.18838119506836,,,OpenStreetMap
+H80CS12862,LOUDOUN COMMUNITY HEALTH CENTER,largest within 40 m,eb14a70e-c85c-429f-b5d3-2878a09e914c,22071.0,5.62093448638916,,,OpenStreetMap
+H80CS30717,LUTHERAN SOCIAL SERVICES OF CENTRAL OHIO,contains the point,c3f4f7cd-60b8-4fc9-b87c-791d74641dd6,27957.0,36.8,8.0,,OpenStreetMap
+H80CS12886,"Lower Lights Christian Health Center, INC.",contains the point,afb4bebf-77e7-41f4-b207-987b8210ffec,14354.0,,,,OpenStreetMap
+H80CS08749,MARTINSVILLE HENRY COUNTY COALITION FOR HEALTH AND WELLNESS,contains the point,e70fd76a-5425-4a51-b89b-7e832ed5625e,11710.0,7.606750965118408,,,OpenStreetMap
+LALCS49249,MC DERMOTT CENTER INC,contains the point,9f5656b0-bede-4405-8120-46fdeb0b0b87,22463.0,27.8,6.0,,OpenStreetMap
+H80CS26567,MERIDIAN HEALTH SERVICES CORP.,contains the point,a1255d3f-2134-42d1-b78f-1b4be4129953,25677.0,3.97727632522583,,,OpenStreetMap
+LALCS54728,MIDWEST REFUAH HEALTH CENTER,contains the point,cba43e45-715b-462b-bd8e-c15eb0720b66,10558.0,9.679256439208984,4.0,,OpenStreetMap
+H80CS33659,MY COMMUNITY HEALTH CENTER,largest within 40 m,9da2168d-6ab1-47b3-a99e-4cfb9b750676,102190.0,,,,OpenStreetMap
+BPS-H80-018449,Michael Michelini Center for Health,contains the point,4c2cfd9b-0851-4d63-8eca-26c1292a6cd3,18110.0,23.2,6.0,,OpenStreetMap
+BPS-LAL-039532,Midwest Refuah Health Center - Admin/Medical,contains the point,cba43e45-715b-462b-bd8e-c15eb0720b66,10558.0,9.679256439208984,4.0,,OpenStreetMap
+BPS-LAL-041165,Midwest Refuah Health Center - Dental,contains the point,cba43e45-715b-462b-bd8e-c15eb0720b66,10558.0,9.679256439208984,4.0,,OpenStreetMap
+H80CS00548,NEIGHBORHOOD HEALTH CLINICS INC,contains the point,5b6c91e7-6d15-406b-9509-1c0104b46328,17624.0,,,,OpenStreetMap
+H80CS00075,NEW RIVER HEALTH ASSOCIATION INC,contains the point,3107fe63-c298-40a9-a149-736a3b04ee8a,97946.0,5.420257568359375,,,OpenStreetMap
+BPS-H80-008731,Neighborhood Health - Calhoun Site,contains the point,5b6c91e7-6d15-406b-9509-1c0104b46328,17624.0,,,,OpenStreetMap
+BPS-H80-010034,Neighborhood Health - Calhoun Site,contains the point,5b6c91e7-6d15-406b-9509-1c0104b46328,17624.0,,,,OpenStreetMap
+BPS-H80-038472,Neighborhood Health Family Medicine Center Administration,contains the point,51d670f9-8939-479e-a677-6281492a4a05,24948.0,,,,OpenStreetMap
+BPS-H80-036123,Neighborhood Health South County Dental,contains the point,22241ce0-78ef-42c6-9bf8-6a634bb5473e,34608.0,16.54317855834961,,,OpenStreetMap
+BPS-H80-019194,Neighborhood Health at Merrifield Center Lower Level,contains the point,f2c49a55-12d0-4894-bf70-632ed17bcc89,38308.0,6.668117046356201,,,OpenStreetMap
+H80CS00073,"PENINSULA INSTITUTE FOR COMMUNITY HEALTH, INC",contains the point,a614bf71-cb1f-47f3-8ca6-0ddd9d41da51,12268.0,5.9,,,OpenStreetMap
+H80CS24131,PILLARS COMMUNITY HEALTH,contains the point,01f42268-fddc-4c25-8bdb-ac207c9b7355,19818.0,7.4,,,OpenStreetMap
+H80CS00729,"PORTSMOUTH COMMUNITY HEALTH CENTER, INC.",largest within 40 m,47ea6b33-a5dc-4713-a950-483457efc287,17335.0,6.321325302124023,,,OpenStreetMap
+H80CS00341,PRIMECARE COMMUNITY HEALTH INC,contains the point,b6bbf0f6-dcfa-42f9-94c0-8dd3af70f35f,34218.0,9.32406234741211,4.0,,OpenStreetMap
+BPS-H80-040333,PresciptionCare - St. Albans,contains the point,8ef3d21d-1cb2-4d7d-b469-5431daf8d145,26590.0,5.872568130493164,,,OpenStreetMap
+BPS-H80-039866,"PrimaryOne Health Pharmacy 3433 Agler Rd, Suite 1150, Columbus, OH 43219",contains the point,ebea7035-24fe-4e05-b8ad-ee584f3b540b,27391.0,12.0,,,Esri Community Maps
+BPS-H80-036204,PrimeCare Young Family Health Center,contains the point,4c2cfd9b-0851-4d63-8eca-26c1292a6cd3,18110.0,23.2,6.0,,OpenStreetMap
+H80CS08737,"ROANOKE CHOWAN COMMUNITY HEALTH CENTERS, INC.",contains the point,147223b0-21df-4b06-bceb-67b7944a18e3,30408.0,5.501694202423096,,,Microsoft ML Buildings
+BPS-H80-003368,ROANOKE-CHOWAN COMMUNITY HLTH CT,contains the point,147223b0-21df-4b06-bceb-67b7944a18e3,30408.0,5.501694202423096,,,Microsoft ML Buildings
+H80CS26636,ROCKBRIDGE AREA FREE CLINIC,contains the point,af35a2bf-7b6c-49de-aba6-59a3d6c37272,18654.0,7.379830360412598,,,OpenStreetMap
+H80CS00421,"RURAL HEALTH SERVICES CONSORTIUM, INC",contains the point,0e1cfb88-db1f-41ec-bee3-67c5c19a5478,22628.0,5.194241046905518,,,Microsoft ML Buildings
+H80CS22681,SOUTHEAST INC,contains the point,4bb3b24a-3768-4b8f-aac5-1cedeec1c087,35087.0,10.56282901763916,,,OpenStreetMap
+BPS-H80-011443,"Southeast Inc., Long Street Admin",contains the point,4bb3b24a-3768-4b8f-aac5-1cedeec1c087,35087.0,10.56282901763916,,,OpenStreetMap
+BPS-H80-043151,Southeastern Virginia Health System Community Pharmacy,contains the point,fa96b34d-6bd5-4466-9ab2-a75e2a5795eb,27371.0,5.009830951690674,,,OpenStreetMap
+H80CS00194,THE NEAR NORTH HEALTH SERVICE CORPORATION,contains the point,32fb5662-2d33-445b-b0c6-212c1133062d,12883.0,10.8,2.0,,OpenStreetMap
+H80CS00446,TRI-AREA COMMUNITY HEALTH,largest within 40 m,ece56fa2-d756-4b17-b081-1c34f1933808,11775.0,,,,OpenStreetMap
+BPS-H80-033773,UI Health Mile Square Health Center Back of the Yards Dental,largest within 40 m,32fbbfb3-1e55-46b9-87a7-ffedd21e2f9b,19927.0,5.6,1.0,,OpenStreetMap
+BPS-H80-011981,UNIVERSITY OF ILLINOIS - MILE SQUARE HEALTH CENTER ENGLEWOOD,contains the point,3fe1fad5-3caf-42a2-bcaa-3df93d3d6543,28279.0,4.792559623718262,1.0,,OpenStreetMap
+H80CS00614,VALLEY HEALTH SYSTEMS INC,contains the point,ac406da9-d527-46a6-a753-b53382ca41a9,159015.0,5.684229850769043,,,OpenStreetMap
+H80CS03983,"VNA HEALTH CARE, AN ILLINOIS NOT-FOR-PROFIT CORPORATION",contains the point,b50e4b1e-0c87-407a-bdf2-4f791ad6500a,29591.0,5.254589557647705,,,OpenStreetMap
+BPS-H80-038137,Valley Health SCP Charleston 110,contains the point,970240bf-345f-42c6-b712-4fec7bf2eac2,15968.0,13.399438858032227,,,OpenStreetMap
+BPS-H80-038138,Valley Health SCP Charleston 305,contains the point,970240bf-345f-42c6-b712-4fec7bf2eac2,15968.0,13.399438858032227,,,OpenStreetMap
+BPS-H80-041423,Valley Health Seventh Avenue,contains the point,82e48043-112d-42ed-8549-f3b82a0f829d,23368.0,5.1357645988464355,1.0,,OpenStreetMap
+BPS-H80-041577,Valley Health Seventh Avenue,contains the point,82e48043-112d-42ed-8549-f3b82a0f829d,23368.0,5.1357645988464355,1.0,,OpenStreetMap
+H80CS00827,"WOMENCARE, INC",contains the point,58146006-d150-49cd-a338-2f4dd59ddcfa,25301.0,4.292810440063477,,,OpenStreetMap
+BPS-H80-040272,Young Women's Leadership Academy,contains the point,75bda4d2-503a-48b6-95f5-6957ad5bf6bb,14871.0,7.585445404052734,,,OpenStreetMap
+BPS-H80-030284,Meridian Health Services Corp,no building within 40 m,,,,,,
+BPS-H80-015320,204 Bellevue St.,contains the point,f4aea6aa-0f12-4e83-8b1e-9dde735c0bc3,5716.0,,,,Microsoft ML Buildings
+BPS-H80-017631,AccessHealth Northern Greenbrier Clinic,no building within 40 m,,,,,,
+BPS-H80-035549,Meridian Health Services Corp,contains the point,5ebff385-b22a-47d4-9f9e-c60b62e7a2f7,8986.0,5.941047191619873,,,Microsoft ML Buildings
+BPS-LAL-041319,Coalfield Health Center - Main Street,contains the point,a2e0f179-2c2d-4e96-a327-6188ceac77af,7491.0,,,,OpenStreetMap
+BPS-H80-031425,PATHS Community Dental Center - Danville,largest within 40 m,79c34024-9280-4cb3-8c6e-c84e188826e8,16637.0,5.755246162414551,,,Microsoft ML Buildings
+BPS-LAL-040611,Alliance Health Centers on 7th Street,contains the point,bd197163-f6e1-4e56-a83d-38df5718a2a6,139578.0,,,,OpenStreetMap
+BPS-H80-017813,Administration - 201 Hospital Drive,contains the point,bbc01329-e02d-47bb-a813-06b562ba67d5,15312.0,4.494699954986572,,,Microsoft ML Buildings
+BPS-H80-040910,Lunera Health - SERVE Shelter,largest within 40 m,d4cfa098-09f3-4dbd-b8e5-9c68c239ae8a,11571.0,,,,OpenStreetMap
+BPS-H80-010640,HealthLinc Mishawaka,contains the point,d531b934-e278-4e54-9fa2-aaccc34f50dc,33287.0,4.483881950378418,,,OpenStreetMap
+BPS-H80-040037,Oxford St.,contains the point,8a07c4f8-2a40-482d-a98d-af89091d8dc2,14754.0,3.845672369003296,,,Microsoft ML Buildings
+BPS-H80-033487,Juniper Health Morgan County,largest within 40 m,369cb834-11ee-4110-b95b-7295c07c747b,1816.0,,,,Microsoft ML Buildings
+BPS-H80-042292,Florida Avenue,contains the point,6e933e49-df0e-4c85-9dde-5a14fd5086e0,4060.0,3.5028069019317627,,,OpenStreetMap
+BPS-H80-042496,Shawnee Hisle Clinic,contains the point,234eb7d9-5f39-41fa-8f55-160e1b4f328b,8708.0,6.708219528198242,,,Microsoft ML Buildings
+BPS-H80-039358,Meridian Health Services Corp,no building within 40 m,,,,,,
+BPS-LAL-037011,Bowen Center Auburn,contains the point,5cc03d4c-1517-4221-8308-d47b689c1ae4,17826.0,3.770726203918457,,,Microsoft ML Buildings
+BPS-LAL-041619,Alliance Health Centers- Dekalb Suite 101,contains the point,bd197163-f6e1-4e56-a83d-38df5718a2a6,139579.0,,,,OpenStreetMap
+BPS-H80-040326,"Gateway Community Health Centers, Inc. Elizabeth City Site",contains the point,716f4f65-a613-4a4a-bde3-409c216e4740,33039.0,,,,Esri Community Maps
+BPS-H80-007929,PATHS Community Medical Center - Danville,contains the point,c988e1d6-5e43-4261-97e5-8d7108a831f5,11739.0,12.0,3.0,,OpenStreetMap
+BPS-H80-035735,Heart of Ohio Family Health OB-GYN at St. Ann's,contains the point,0c74584a-2aee-4cc7-b561-c88cc01224a7,201689.0,10.855663299560547,,,OpenStreetMap
+BPS-H80-039079,Meridian Health Services Corp,contains the point,936dd2b8-1014-48a3-a826-a0d96eb4386b,5923.0,4.760499477386475,,,Microsoft ML Buildings
+BPS-H80-040155,LCHC at American Islamic College-KLEO,contains the point,fbfcc5c3-4875-4202-a133-a75c1e62f786,49690.0,21.7,4.0,,OpenStreetMap
+BPS-H80-031280,PATHS Community Pharmacy - Danville,contains the point,0bb135b7-361f-4d1d-b31a-8a3040f5df10,6682.0,7.0,2.0,,OpenStreetMap
+BPS-H80-036085,PATHS Community Medical Center  -  Danville Riverside,contains the point,19501974-49d8-419d-aab1-8bce90a07a13,13805.0,5.225854873657227,,,OpenStreetMap
