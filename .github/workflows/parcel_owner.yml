@@ -1,5 +1,5 @@
 # Owner of record for each site's parcel (parcel_owner.py), from free county and state parcel services.
-# Runs only with the "Run workflow" button, on the sites file chosen there. Saves results/<name>_parcel_owners.json.
+# Runs only with the "Run workflow" button, on the sites file chosen there. Saves results/<name>_parcel_owners.csv.
 # Public repo: Actions minutes are free.
 name: Parcel owner lookup (county parcel data)
 on:
@@ -14,7 +14,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,7 +24,7 @@ jobs:
       - name: Check
         run: |
           name=$(basename "${{ inputs.sites }}" .csv)
-          python -u parcel_owner.py "${{ inputs.sites }}" "results/${name}_parcel_owners.json"
+          python -u parcel_owner.py "${{ inputs.sites }}" "results/${name}_parcel_owners.csv"
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"

@@ -1,105 +1,85 @@
-"""Owner of record for each site's parcel, from free county / state parcel services.
+"""Owner of record for each site, from free county parcel data.
 
-    python parcel_owner.py sites/<name>.csv results/<name>_parcel_owners.json
+    python parcel_owner.py sites/<name>.csv results/<name>_parcel_owners.csv
 
-Looks up the parcel under each site's point and keeps every attribute the service returns (owner names, PIN,
-address), so the owner fields can be read afterward. Covered: Cook County IL (county GIS + Assessor open data),
-Kane County IL, Franklin County OH, and all of Indiana (state parcel layer). Sites elsewhere are skipped.
+Cook County IL: Assessor open data (Parcel Addresses, datacatalog.cookcountyil.gov 3723-97qp), matched by street
+address and city, latest tax year. Franklin County OH: Auditor parcel layer (Parcel_Features), parcel under the
+site point. Other counties are not covered (the Indiana state parcel layer has no owner names; Kane County has no
+public parcel service we could reach). Results are saved every 25 sites.
 """
-import json
-import sys
-import time
+import re, sys, time
+import pandas as pd, requests
 
-import pandas as pd
-import requests
-
-S = requests.Session()
-S.headers["User-Agent"] = "collective-energy-parcel-check"
-COOK_GIS = "https://gis.cookcountyil.gov/hosting/rest/services/Hosted/Parcel/FeatureServer/0"
-COOK_NAMES = "https://datacatalog.cookcountyil.gov/resource/3723-97qp.json"
-FRANKLIN = "https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/TaxParcel_EDP/FeatureServer/0"
-INDIANA = "https://gisdata.in.gov/server/rest/services/Hosted/Parcel_Boundaries_of_Indiana_Current/FeatureServer/0"
-KANE_ROOT = "https://gistech.countyofkane.org/arcgis/rest/services"
+S = requests.Session(); S.headers["User-Agent"] = "collective-energy-parcel-check"
+COOK = "https://datacatalog.cookcountyil.gov/resource/3723-97qp.json"
+FRANKLIN = "https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0/query"
+ABBR = {"AVENUE": "AVE", "STREET": "ST", "ROAD": "RD", "DRIVE": "DR", "BOULEVARD": "BLVD", "PLACE": "PL",
+        "COURT": "CT", "LANE": "LN", "PARKWAY": "PKWY", "HIGHWAY": "HWY", "NORTH": "N", "SOUTH": "S", "EAST": "E", "WEST": "W"}
 
 
-def get(url, **params):
-    for attempt in range(3):
+def get(url, params, tries=2):
+    for a in range(tries):
         try:
-            r = S.get(url, params=params, timeout=25)
-            r.raise_for_status()
+            r = S.get(url, params=params, timeout=20)
             return r.json()
         except Exception as e:
-            err = e
-            time.sleep(2 + 3 * attempt)
-    return {"error": str(err)}
+            err = str(e)
+            time.sleep(2)
+    return {"error": err}
 
 
-def point_query(layer, lon, lat):
-    j = get(layer + "/query", geometry=f"{lon},{lat}", geometryType="esriGeometryPoint", inSR=4326,
-            spatialRel="esriSpatialRelIntersects", outFields="*", returnGeometry="false", f="json")
-    if "features" in j:
-        return [f["attributes"] for f in j["features"]]
-    return j
+def street(addr):
+    s = addr.split(",")[0].upper()
+    s = re.sub(r"\b(SUITE|STE|UNIT|#|FLOOR|FL|ROOM|RM)\b.*", "", s)
+    s = re.sub(r"[.]", "", s)
+    return " ".join(ABBR.get(w, w) for w in s.split())
 
 
-def kane_layers():
-    """Find polygon layers with an owner-like field in Kane County's ArcGIS services (stops after 3 minutes)."""
-    found, t0 = [], time.time()
-    root = get(KANE_ROOT, f="json")
-    services = [s["name"] + "/" + s["type"] for s in root.get("services", [])]
-    for folder in root.get("folders", []):
-        sub = get(f"{KANE_ROOT}/{folder}", f="json")
-        services += [s["name"] + "/" + s["type"] for s in sub.get("services", [])]
-    for svc in services:
-        if time.time() - t0 > 180:
-            break
-        if "parcel" not in svc.lower() and "pin" not in svc.lower():
-            continue
-        info = get(f"{KANE_ROOT}/{svc}/layers", f="json")
-        for lyr in info.get("layers", []):
-            names = [f["name"] for f in lyr.get("fields") or []]
-            if lyr.get("geometryType") == "esriGeometryPolygon" and any(
-                    k in n.lower() for n in names for k in ("own", "name", "taxpayer", "bill")):
-                found.append({"url": f"{KANE_ROOT}/{svc}/{lyr['id']}", "fields": names})
-    return found
+def cook(addr):
+    parts = [p.strip() for p in addr.split(",")]
+    city = parts[-2].upper()
+    st = street(addr)
+    j = get(COOK, {"$where": f"prop_address_full='{st}' AND prop_address_city_name='{city}'",
+                   "$order": "year DESC", "$limit": 5})
+    if isinstance(j, list) and j:
+        y = j[0]["year"]
+        rows = [r for r in j if r["year"] == y]
+        names = sorted({r.get("owner_address_name") or r.get("mail_address_name") or "" for r in rows} - {""})
+        return {"owner": "; ".join(names), "parcel": "; ".join(r["pin"] for r in rows), "tax_year": y,
+                "source": "Cook County Assessor (address match)"}
+    return {"owner": "", "source": "Cook County Assessor: no address match" if isinstance(j, list) else f"Cook error: {j}"}
 
 
-def main(sites_path, out_path):
-    sites = pd.read_csv(sites_path, dtype={"site_id": str})
-    st = sites.address.str.extract(r",\s*([A-Z]{2})$")[0]
-    kane = None
-    out = {}
-    for i, r in sites.iterrows():
-        lat, lon, addr = float(r.lat), float(r.lon), r.address
-        rec = {"site_name": r.site_name, "address": addr}
-        if st[i] == "IN":
-            rec["source"] = "Indiana state parcels"
-            rec["parcels"] = point_query(INDIANA, lon, lat)
-        elif st[i] == "OH":
-            rec["source"] = "Franklin County Auditor"
-            rec["parcels"] = point_query(FRANKLIN, lon, lat)
-        elif st[i] == "IL":
-            rec["source"] = "Cook County"
-            rec["parcels"] = point_query(COOK_GIS, lon, lat)
-            if isinstance(rec["parcels"], list) and rec["parcels"]:
-                for p in rec["parcels"]:
-                    pin = next((str(v) for k, v in p.items() if k.lower() in ("pin10", "pin14", "pin", "name") and v), None)
-                    if pin:
-                        pin14 = pin.replace("-", "").ljust(14, "0")
-                        p["_assessor"] = get(COOK_NAMES, pin=pin14, **{"$order": "year DESC", "$limit": 1})
-            else:
-                if kane is None:
-                    kane = kane_layers()
-                    out["_kane_layers"] = kane
-                rec["source"] = "Kane County"
-                rec["parcels"] = [{"layer": k["url"], "hits": point_query(k["url"], lon, lat)} for k in kane[:4]]
-        else:
-            continue
-        out[r.site_id] = rec
-        if len(out) % 20 == 0:
-            print(f"{len(out)} sites done", flush=True)
-    json.dump(out, open(out_path, "w"), indent=1, default=str)
-    print(f"saved {out_path}: {len(out)} sites")
+def franklin(lon, lat):
+    j = get(FRANKLIN, dict(geometry=f"{lon},{lat}", geometryType="esriGeometryPoint", inSR=4326,
+                           spatialRel="esriSpatialRelIntersects", outFields="PARCELID,OWNERNME1,OWNERNME2,SITEADDRESS,CLASSDSCRP,OWNEROCCUPIED",
+                           returnGeometry="false", f="json"))
+    f = j.get("features") if isinstance(j, dict) else None
+    if f:
+        a = f[0]["attributes"]
+        return {"owner": "; ".join(x for x in [a.get("OWNERNME1"), a.get("OWNERNME2")] if x), "parcel": a.get("PARCELID"),
+                "land_use": a.get("CLASSDSCRP"), "owner_occupied": a.get("OWNEROCCUPIED"),
+                "source": "Franklin County Auditor (parcel under the point)"}
+    return None
+
+
+def main(src, out):
+    sites = pd.read_csv(src, dtype={"site_id": str})
+    rows = []
+    for i, r in enumerate(sites.itertuples()):
+        st = r.address.strip()[-2:]
+        rec = None
+        if st == "IL":
+            rec = cook(r.address)
+        elif st == "OH":
+            rec = franklin(r.lon, r.lat)
+        if rec:
+            rows.append({"site_id": r.site_id, "site_name": r.site_name, "address": r.address, **rec})
+        if i % 25 == 0:
+            pd.DataFrame(rows).to_csv(out, index=False)
+            print(f"{i + 1}/{len(sites)}", flush=True)
+    pd.DataFrame(rows).to_csv(out, index=False)
+    print(f"saved {out}: {len(rows)} sites")
 
 
 if __name__ == "__main__":
