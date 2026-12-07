@@ -1,0 +1,368 @@
+site_id,site_name,address,lat,lon
+BPS-H80-019327,Aunt Martha's Rockford Community Health Center,"1401 E State St, Rockford, IL",42.265648,-89.074206
+BPS-H80-024806,HealthLinc Centennial,"621 Memorial Dr, Suite 402, South Bend, IN",41.684282,-86.253124
+BPS-H80-036829,"Quantum Healthcare Associates, Inc.","210 Black Gold Blvd, Hazard, KY",37.252046,-83.201289
+BPS-H80-014388,Hazel Crest Community Health Center,"17850 Kedzie Ave, Suite 1150, Hazel Crest, IL",41.565482,-87.696859
+BPS-H80-008867,Neighborhood Health at the Casey Clinic,"1200 N Howard St, Alexandria, VA",38.821832,-77.105458
+BPS-H80-013007,Erie Evanston/Skokie Health Center,"1285 Hartrey Ave, Evanston, IL",42.040504,-87.703258
+BPS-H80-036002,Valley Health Pea Ridge,"4270 US Route 60, Huntington, WV",38.409381,-82.324332
+BPS-LAL-039574,Alliance Health Centers-  Turnstone,"3320 N Clinton St, Fort Wayne, IN",41.106265,-85.135311
+BPS-H80-009084,Southeast Side Community Health Center,"3528 E 118th St, Chicago, IL",41.682148,-87.537639
+BPS-H80-002362,RIVERSIDE HEALTH CENTER,"1 Warrior Way, Suite 103, Belle, WV",38.207306,-81.512938
+BPS-H80-003262,"PrimaryOne Health 240 Parsons Avenue, Suite 233","240 Parsons Ave, Columbus, OH",39.959325,-82.98107
+BPS-H80-038177,"PrimaryOne Health 3480 Refugee Road, Columbus, OH 43232","3480 Refugee Rd, Columbus, OH",39.918927,-82.908284
+BPS-H80-013479,Rural Health Group at HRMC,"250 Smith Church Rd, Roanoke Rapids, NC",36.432252,-77.646272
+BPS-H80-011742,135 Irving Park Road,"135 Irving Park Rd, Streamwood, IL",42.011396,-88.179099
+BPS-H80-037594,Muskingum Valley Health Center - Coshocton UC,"450 Downtowner Plz, Coshocton, OH",40.269782,-81.873227
+BPS-LAL-018712,Legacy Medical Care - Addison,"2055 W Army Trail Rd, Ste 104, Addison, IL",41.932356,-88.039856
+BPS-H80-027609,Pikeville Community Health Center,"50 Weddington Branch Rd, Suite B, Pikeville, KY",37.524013,-82.570935
+BPS-H80-029501,My Community Health Center - Canton,"2600 7th St SW, Canton, OH",40.795218,-81.403921
+BPS-H80-012782,Esperanza Little Village,"3059 W 26th St, Chicago, IL",41.844073,-87.701943
+BPS-H80-011924,HealthSource Hillsboro,"1108 Northview Dr, Hillsboro, OH",39.219746,-83.606643
+BPS-H80-041741,Heart of Ohio Family Health at Whitehall Yearling,"561 S Yearling Rd, Columbus, OH",39.96038,-82.886824
+BPS-H80-017419,HealthLinc IUSB Dental,"1002 S Esther St, South Bend, IN",41.66374,-86.222043
+BPS-LAL-018714,Legacy Medical Care - Hanover Park,"6620 Barrington Rd, Hanover Park, IL",41.992702,-88.145932
+BPS-H80-021578,Hopewell Health Centers - Jackson Burlington,"500 Burlington Rd, Jackson, OH",39.032535,-82.640663
+BPS-H80-036640,FamilyCare Health Centers - Pennsylvania Ave,"830 Pennsylvania Ave, Suite 402, Charleston, WV",38.359152,-81.63736
+BPS-H80-005171,Friend Family Health Center - Cottage Grove,"800 E 55th St, Chicago, IL",41.795328,-87.605274
+BPS-H80-027462,LCHC at Pacific Garden Mission,"1458 S Canal St, #2, Chicago, IL",41.86176,-87.640162
+BPS-H80-033776,"New Horizons Dental Care, Williamson","1502 Williamson Rd NE, Ste 1000, Roanoke, VA",37.285318,-79.933632
+BPS-H80-011987,PCC Melrose Park Family Health Center,"1111 Superior St, Suite 101, Melrose Park, IL",41.892779,-87.847733
+BPS-H80-039616,New River Health Association -Lester Square,"821 Robert C Byrd Dr, Sophia, WV",37.727883,-81.244808
+BPS-H80-017326,Neighborhood Health at Arlington CSB,"2120 Washington Blvd, Arlington, VA",38.873553,-77.084246
+BPS-H80-028160,CVHS Downtown Petersburg,"25 S Union St, Petersburg, VA",37.227282,-77.404577
+BPS-H80-036995,OSU Total Health Care Center Outpatient Care East,"543 Taylor Ave FL 2, Columbus, OH",39.978699,-82.963094
+BPS-H80-012953,2550 N Annie Glidden Rd,"2550 N Annie Glidden Rd, Dekalb, IL",41.957025,-88.770516
+H80CS00324,University of Illinois,"809 S Marshfield Ave, Chicago, IL",41.871153,-87.667175
+BPS-H80-003572,COMMUNITY HEALTH PARTNERSHIP OF ILLINOIS,"202 N Schuyler Ave, Suite 206, Kankakee, IL",41.122046,-87.862451
+BPS-H80-013152,9th Street Family Health Center,"408 9th St SW, Canton, OH",40.791552,-81.380287
+BPS-LAL-040122,Bowen Health- Washington Center Road,"1313 W Washington Center Rd, Fort Wayne, IN",41.131664,-85.156009
+BPS-H80-008682,ROGERSVILLE MEDICAL COMPLEX,"4307 Highway 66 S, Rogersville, TN",36.396415,-83.015918
+BPS-H80-018929,HCHC Elkton,"800 Shenandoah Ave, Elkton, VA",38.417068,-78.622256
+BPS-H80-038429,New River Health Association - Welch,"454 McDowell St, Welch, WV",37.439216,-81.58766
+BPS-H80-009404,Southern West Virginia Health System-Gilbert,"621 Larry Joe Harless Dr, Gilbert, WV",37.611569,-81.863848
+BPS-H80-010066,Neighborhood Health Arlington Sequoia,"2100 Washington Blvd, Arlington, VA",38.873469,-77.083236
+BPS-H80-036237,Park Place Family Health Center,"155 Kingsley Ln, Suite 320, Norfolk, VA",36.898038,-76.282445
+BPS-H80-012053,VNA Health Center - Bolingbrook,"396 Remington Blvd, Suite 230, Bolingbrook, IL",41.68132,-88.083435
+BPS-H80-027764,Neighborhood Health at South County Center,"8350 Richmond Hwy, Suite 301, Alexandria, VA",38.731444,-77.104496
+BPS-H80-040371,1515 Lee St Des Plaines,"1515 Lee St, Des Plaines, IL",42.024357,-87.891447
+BPS-LAL-036925,Legacy Medical Care - Arlington Heights,"3030 W Salt Creek Ln STE 200, Arlington Heights, IL",42.090098,-88.019386
+BPS-H80-041185,OHHC St. Clairsville,"68332 Bannock Rd, Saint Clairsville, OH",40.075023,-80.976408
+BPS-H80-039588,"VNA Health Care - Weston Avenue, Aurora","323 Weston Ave STE 100, Aurora, IL",41.746208,-88.317194
+BPS-H80-032691,New River Health Medical Mall,"497 Mall Rd, Oak Hill, WV",38.013399,-81.126625
+BPS-H80-003071,CVHS Westmoreland,"18849 Kings Hwy, Montross, VA",38.077581,-76.781723
+BPS-H80-010237,ACCESS Kedzie Family Health Center,"3243 W 47th Pl, Chicago, IL",41.805874,-87.705001
+BPS-LAL-035591,Bowen Center- Fort Wayne,"201 E Rudisill Blvd, Fort Wayne, IN",41.051006,-85.135233
+BPS-H80-010759,"Southeast Inc., Long Street","16 W Long St, Columbus, OH",39.965111,-83.001683
+BPS-H80-041522,"Southeast, Inc. - Vista Village Health Center Site","3869 Soldier St, Columbus, OH",39.965111,-83.001683
+BPS-H80-012805,Erie Waukegan Health Center,"2323 Grand Ave, Waukegan, IL",42.36952,-87.861363
+BPS-H80-041924,Heartland Alliance Health - Antonia,"4730 N Winthrop Ave, Chicago, IL",41.968947,-87.655393
+BPS-H80-019141,HAMHDS Woodman Center,"10299 Woodman Rd, Glen Allen, VA",37.653962,-77.493552
+BPS-H80-008724,"UNIVERSITY OF ILLINOIS MEDICAL CENTER, MILE SQUARE HEALTH CENTER, CICERO","4747 W Cermak Rd, Cicero, IL",41.84909,-87.741846
+BPS-H80-013112,Lunera Health - Manassas,"9705 Liberia Ave, Ste 201, Manassas, VA",38.745987,-77.448649
+BPS-H80-029413,PrimeCare Administration,"2211 N Elston Ave, Suite 301, Chicago, IL",41.922029,-87.672369
+BPS-H80-017682,Franklin Community Health Center,"1357 Armory Dr, Franklin, VA",36.667787,-76.948953
+BPS-H80-029551,Highland Health Providers,"1487 N High St, Ste 102, Hillsboro, OH",39.23209,-83.61188
+BPS-H80-040284,Neighborhood Health Arlington Pediatric Center,"2301 Columbia Pike, Apartment G, Arlington, VA",38.863846,-77.083174
+BPS-H80-036570,Neighborhood Health Mark Center Drive,"4850 Mark Center Dr, Alexandria, VA",38.829904,-77.119131
+BPS-H80-032687,Esperanza Administrative Office,"1940 S Western Ave, Chicago, IL",41.855053,-87.686097
+BPS-H80-040975,Lower Lights Health Northland,"3000 Corporate Exchange Dr, Columbus, OH",40.102936,-82.940641
+BPS-H80-014538,LCHC at Garfield Park FamilyPlex,"3219 W Carroll Ave, Chicago, IL",41.887146,-87.707178
+BPS-H80-029696,LCHC at Salvation Army Freedom Center,"825 N Christiana Ave, Chicago, IL",41.895829,-87.709284
+BPS-LAL-031796,Equitas Health Columbus Administration Office,"1105 Schrock Rd, Suite 400, Columbus, OH",40.101637,-82.98512
+BPS-H80-027728,Neighborhood Health at Merrifield Center,"8221 Willow Oaks Corporate Dr, Fairfax, VA",38.86369,-77.23386
+BPS-H80-021012,CNHC dba PrimaryOne Health,"2780 Airport Dr, Suite 100, Columbus, OH",39.998434,-82.934774
+BPS-H80-012501,Loudoun Community Health Center dba HealthWorks for Northern Virginia (Herndon),"1141 Elden St, Suite 300, Herndon, VA",38.964187,-77.396766
+BPS-H80-035635,Loudoun Community Health Center dba HealthWorks for Northern Virginia - Sully,"13800 Wall Rd, Herndon, VA",38.918443,-77.422931
+BPS-H80-000718,PrimaryOne Health 3433 Agler Road,"3433 Agler Rd, Suite 2800, Columbus, OH",40.019756,-82.91992
+BPS-H80-041786,PCC Collaborative Bridges Health Center,"4221 W Lake St, Chicago, IL",41.885478,-87.731874
+BPS-H80-034175,"10225 Grand Avenue, Franklin Park, IL 60131","10225 Grand Ave, Franklin Park, IL",41.928693,-87.882246
+BPS-H80-032694,FamilyCare Health Center - Lee Street,"1220 Lee St E, Ste 201, Charleston, WV",38.346973,-81.62792
+BPS-H80-034341,Neighborhood Health at Martha Custis Drive,"1225 Martha Custis Dr, Apartment C-1, Alexandria, VA",38.842508,-77.080153
+BPS-H80-018009,PrimeCare Wicker Park,"1127 N Oakley Blvd, Chicago, IL",41.901612,-87.684274
+BPS-H80-014424,Franklin Station Health Center,"524 W Broad St, Columbus, OH",39.960735,-83.014562
+BPS-H80-013573,University of Illinois Mile Square Health Center - IMD,"1220 S Wood St, Chicago, IL",41.86638,-87.672054
+BPS-H80-039727,VALLEY HEALTH - HARMONY HOUSE,"627 4th Ave, Huntington, WV",38.419862,-82.447671
+BPS-H80-017527,ACCESS Hawthorne Family Health Center,"3040 S Cicero Ave, Cicero, IL",41.837584,-87.744381
+BPS-H80-038193,Neighborhood Health Family Medicine Center,"750 Broadway, Suite 350, Fort Wayne, IN",41.077684,-85.148905
+BPS-H80-011914,Association for Individual Development - Bowes Road,"1135 Bowes Rd, Elgin, IL",42.007783,-88.304871
+BPS-H80-035305,VNA Health Center - Bensenville,"213 W Main St, Bensenville, IL",41.958043,-87.943169
+BPS-H80-012851,CVHS Children's Dental,"17202 Richmond Tpke, Milford, VA",38.024238,-77.340888
+BPS-H80-039680,Access Community Health Network,"600 W Fulton St, Chicago, IL",41.887096,-87.643232
+BPS-H80-001496,Whitesburg Medical/Dental Clinic,"226 Medical Plaza Ln, Whitesburg, KY",37.125443,-82.842101
+BPS-H80-012700,CommuniCare Family Health Center,"804 Whitaker Ln, Norfolk, VA",36.855948,-76.283307
+BPS-H80-012353,Ahoskie Comprehensive Care,"120 Health Center Dr, Ahoskie, NC",36.296118,-76.991935
+H80CS00476,Will County Community Health Center,"501 Ella Ave, Joliet, IL",41.505292,-88.06775
+BPS-H80-041258,LCHC at 3401,"3401 W Roosevelt Rd, Chicago, IL",41.869405,-87.713764
+BPS-H80-003389,LCHC at Homan Square,"3517 W Arthington St, Chicago, IL",41.869173,-87.71391
+BPS-H80-013786,IHC at Oaklawn,"415 E Madison St, South Bend, IN",41.681149,-86.24625
+BPS-H80-021615,Sterling,"21641 Ridgetop Cir, Sterling, VA",39.0255,-77.408027
+BPS-H80-027934,Southeastern Virginia Health System @ Four Oaks Day Service Center,"7401 Warwick Blvd, Newport News, VA",37.01342,-76.449479
+BPS-H80-010106,"Kuumba Community Health and Wellness Center, Inc. d/b/a New Horizons Healthcare","3716 Melrose Ave NW, Roanoke, VA",37.293937,-79.99806
+BPS-LAL-036758,Haymarket Center,"108 N Sangamon St, Chicago, IL",41.88339,-87.651202
+BPS-H80-033081,"3150 W. Higgins Road, Suites 125 and 130, Hoffman Estates, IL 60169","3150 W Higgins Rd, Ste 125, Hoffman Estates, IL",42.065526,-88.154063
+BPS-H80-013911,"Gateway Community Health Centers, Inc.","2869 Virginia Road, Tyner, NC",36.235048,-76.655516
+BPS-H80-027885,Howard Brown Health 55th Street,"5500 S Lake Park Ave, Chicago, IL",41.795075,-87.587781
+BPS-H80-019428,Howard Brown Health 55th Street,"1525 E 55th St, Ste 201, Chicago, IL",41.794974,-87.587966
+BPS-H80-036711,PrimaryOne Health 1751 Alum Creek Drive,"1751 Alum Creek Dr, Columbus, OH",39.93074,-82.942231
+BPS-H80-018872,MeridianMD Convenience Care,"500 W Votaw St, Portland, IN",40.441312,-84.984851
+BPS-H80-004362,FamilyCare Health Center - Patrick Street,"116 Hills Plz, Charleston, WV",38.36888,-81.671264
+BPS-H80-014879,Lunera Health - Dumfries,"17739 Main St, Dumfries, VA",38.567239,-77.326182
+BPS-H80-041242,HomePlace Eye Care,"550 Parkway Dr, Salyersville, KY",37.746434,-83.061433
+BPS-H80-008673,PrimaryOne Health 2300 West Broad Street,"2300 W Broad St, Columbus, OH",39.955705,-83.061303
+BPS-H80-013596,Meridian Health Services Corp,"3620 W White River Blvd, Muncie, IN",40.186907,-85.42857
+BPS-H80-012281,FamilyCare Health Center - St. Albans,"12 Kanawha Ter, Saint Albans, WV",38.385807,-81.838726
+BPS-LAL-031330,Equitas Health Pharmacy King Lincoln,"736 E Long St, Columbus, OH",39.96737,-82.981347
+BPS-H80-036569,AHS Family Health Center,"6301 N Western Ave, Chicago, IL",41.996017,-87.689499
+BPS-H80-027158,IHC Michigan Street,"765 S Michigan St, South Bend, IN",41.666214,-86.250517
+BPS-H80-004979,Chicago Family Health Center - Roseland,"120 W 111th St, Chicago, IL",41.692848,-87.626584
+BPS-H80-017071,Hopewell Health Centers - Logan,"30381 Chieftain Dr, Logan, OH",39.554434,-82.455115
+BPS-H80-043240,FH - Back of the Yards,"4706 S Ashland Ave, Chicago, IL",41.808466,-87.665134
+BPS-LAL-040000,Bowen Health South Bend,"405 E Dubail Ave, South Bend, IN",41.657231,-86.244918
+BPS-H80-038896,HomePlace Clinic - Louisa,"118 Blairs Way, Louisa, KY",38.101976,-82.622188
+BPS-H80-021954,One Stop Family Medical Center,"120 N 3rd St, Ironton, OH",38.535865,-82.686437
+BPS-H80-040275,LCHC at DuSable Best Western,"4900 S DuSable Lake Shore Dr  RM 202, Chicago, IL",41.805941,-87.58564
+BPS-H80-031495,Family Christian Health Center MCHC,"15620 Wood Avenue, Harvey, IL",41.605162,-87.6616
+H80CS00840,East Tennessee State University,"1276 Gilbreath Dr, Johnson City, TN",36.302395,-82.369853
+BPS-H80-038109,Valley Health SCP Charleston 108,"830 Pennsylvania Ave, Suite 108, Charleston, WV",38.359166,-81.636784
+BPS-H80-031298,Open Door Pediatrics and Family Medicine,"2600 W White River Blvd, Muncie, IN",40.187022,-85.417606
+BPS-H80-039644,OSU Total Health Care Center Rardin,"2231 N High St, Columbus, OH",40.007808,-83.010204
+BPS-H80-012688,Ocean View Medical and Dental Center,"9581 Shore Dr, Norfolk, VA",36.928341,-76.192252
+BPS-H80-001232,IHC at South Bend,"1901 W Western Ave, Suite B, South Bend, IN",41.673132,-86.277837
+BPS-H80-021329,Association for Individual Development  - New Indian Trail Court,"309 New Indian Trail Ct, Aurora, IL",41.783273,-88.322254
+BPS-H80-004669,Neighborhood Health - Calhoun Site,"1717 S Calhoun St, Fort Wayne, IN",41.069749,-85.13765
+BPS-H80-005834,THE HEALING PLACE,"700 Dinwiddie Ave, Richmond, VA",37.517046,-77.434248
+BPS-H80-011055,Clendenin Health Center,"107 Koontz Ave, Apartment 200, Clendenin, WV",38.489829,-81.346262
+BPS-H80-019175,LCHC at 3910,"3910 W Ogden Ave, Chicago, IL",41.852095,-87.723034
+BPS-H80-002087,PRIMECARE WEST TOWN,"1431 N Western Ave, #406, Chicago, IL",41.907545,-87.686397
+BPS-H80-042164,James River Dental Clinic,"239 Trojan Rd, Madison Heights, VA",37.456082,-79.112996
+BPS-H80-015264,LCHC at Habilitative Systems,"415 S Kilpatrick Ave, Chicago, IL",41.874666,-87.742263
+BPS-H80-001454,Erie Humboldt Park Health Center,"2750 W North Ave, Chicago, IL",41.910456,-87.69667
+BPS-H80-035170,North Fork Valley Community Health Center,"750 Morton Blvd, Hazard, KY",37.278224,-83.227387
+BPS-H80-002767,PrimaryOne Health 1180 East Main Street,"1180 E Main St, Columbus, OH",39.958143,-82.967714
+BPS-H80-000626,Crusader Clinic on West State Street,"1200 W State St, Rockford, IL",42.275312,-89.107518
+BPS-H80-040271,LCHC at Phoenix House,"5300 S Pulaski Rd, Chicago, IL",41.797192,-87.723711
+BPS-H80-013829,Neighborhood Health at the Gartlan Mental Health Center,"8119 Holland Rd, Alexandria, VA",38.737074,-77.078661
+BPS-H80-008113,LCHC Health & Fitness - 3750,"3750 W Ogden Ave, Chicago, IL",41.853349,-87.71932
+BPS-H80-014829,Southeastern Virginia Health System @ Hampton Newport News Community Services Board,"300 Medical Dr, Hampton, VA",37.05562,-76.387708
+BPS-H80-010143,Loudoun Community Health Center dba HealthWorks for Northern Virginia,"163 Fort Evans Rd NE, Leesburg, VA",39.10914,-77.541396
+BPS-H80-025005,AHS Family Health Center Niles,"8321 W Golf Rd, Niles, IL",42.053614,-87.833974
+BPS-H80-004134,Lawndale Christian Health Center Main Clinic,"3860 W Ogden Ave, Chicago, IL",41.852495,-87.721969
+BPS-H80-001993,ACCESS Madison Family Health Center,"3800 W Madison St, Chicago, IL",41.880986,-87.721048
+BPS-H80-005187,Erie West Town Health Center,"1701 W Superior St, Chicago, IL",41.894858,-87.670067
+BPS-H80-038666,Amherst County Community Health Center,"109 Clearview Rd, Madison Heights, VA",37.468471,-79.120198
+BPS-H80-011604,Esperanza California,"2001 S California Ave, Suite 100, Chicago, IL",41.854731,-87.695264
+BPS-H80-036655,Friend Health - 6250,"6250 S Cottage Grove Ave, Chicago, IL",41.780751,-87.606274
+BPS-H80-007610,Rural Health Group at Scotland Neck,"919 Jr High School Rd, Scotland Neck, NC",36.129209,-77.429722
+BPS-H80-009435,Chicago Family Health Center- Chicago Lawn,"3223 W 63rd St, Chicago, IL",41.778497,-87.70387
+BPS-H80-001280,Belvidere Medical Building,"2400 Belvidere Rd, Waukegan, IL",42.351645,-87.862486
+BPS-H80-033871,Howard Brown Health Halsted,"3501 N Halsted St, Chicago, IL",41.94558,-87.64919
+BPS-LAL-037210,Alliance Health Centers- Washington Blvd,"404 E Washington Blvd, Fort Wayne, IN",41.077795,-85.133725
+BPS-H80-033017,Neighborhood Health at Annandale Medical,"6715 Little River Tpke, Suite 201, Annandale, VA",38.825198,-77.175559
+BPS-H80-018674,Tapestry 360 Health -Thresholds,"4423 N Ravenswood Ave, Chicago, IL",41.962248,-87.673758
+BPS-H80-018774,Aunt Martha's Aurora Community Health Center,"2124 Ogden Ave, Suite 201, Aurora, IL",41.731788,-88.263532
+BPS-H80-042337,5th Street Community Health Center,"800 5th St, Lynchburg, VA",37.414595,-79.150814
+BPS-H80-033876,Westside Health Center,"303 Ohio Ave, Charleston, WV",38.360991,-81.645893
+BPS-H80-027580,Hopewell Health Centers - Nelsonville,"1950 Mount Saint Marys Dr # 39S, Nelsonville, OH",39.46326,-82.243128
+BPS-H80-012684,PrimaryOne Health 1905 Parsons Avenue,"1905 Parsons Ave, Columbus, OH",39.924206,-82.984862
+BPS-H80-005641,Komed Holman Health Center,"4259 S Berkeley Ave, Chicago, IL",41.81717,-87.600209
+BPS-H80-027780,Reston,"11484 Washington Plz W, Suite 300, Reston, VA",38.968527,-77.342565
+BPS-H80-032530,LCHC at Primo Center for Women and Children,"4952 W Madison St, Chicago, IL",41.880833,-87.74999
+BPS-H80-013054,Rockbridge Area Health Center,"25 Northridge Ln, Lexington, VA",37.803702,-79.405044
+BPS-H80-028158,WHWC SUD Clinic,"104 Logan St, Williamson, WV",37.672232,-82.278551
+BPS-LAL-035951,Bowen Center- Goshen Road,"2100 Goshen Rd, Fort Wayne, IN",41.108617,-85.169279
+BPS-H80-021633,373 Summit St,"373 Summit St, Elgin, IL",42.046053,-88.27767
+BPS-H80-009324,South Side Medical Center,"101 Cowardin Ave, Suite 102, Richmond, VA",37.519638,-77.449035
+BPS-H80-027985,VNA Health Center- DuPage County Health Department,"111 N County Farm Rd, Wheaton, IL",41.86548,-88.14178
+BPS-H80-004377,ACCESS Pilsen Family Health Center,"1817 S Loomis St, Chicago, IL",41.857331,-87.661002
+BPS-H80-021022,Hopewell Health Centers - Nelsonville REACH,"14455 Kimberley Rd, Nelsonville, OH",39.417581,-82.228079
+BPS-H80-029879,Little Creek Family Health Center,"7447 Central Business Park Dr, Norfolk, VA",36.911527,-76.249567
+BPS-H80-040016,Neighborhood Health Oxford,"3501 Warsaw St, Fort Wayne, IN",41.052643,-85.130025
+BPS-H80-001154,ALIVIO MEDICAL CENTER,"966 W 21st St, Chicago, IL",41.854219,-87.650945
+BPS-H80-003653,ACCESS West Chicago Family Health Center,"245 W Roosevelt Rd, West Chicago, IL",41.868282,-88.208368
+BPS-H80-036654,Rosecrance Ware Center,"2704 N Main St, Rockford, IL",42.301992,-89.078581
+BPS-H80-021163,Muskingum Valley Health Centers,"2725 Pinkerton Ln, Zanesville, OH",39.895051,-82.049652
+BPS-H80-001399,PrimaryOne Health 1500 East 17th Avenue,"1500 E 17th Ave, Columbus, OH",39.999829,-82.967631
+BPS-H80-032476,LCHC at Franciscan Harrison,"2715 W Harrison St, Chicago, IL",41.873502,-87.694148
+BPS-H80-005196,COMMUNITY HEALTH PARTNERSHIP OF ILLINOIS,"205 W Randolph St, Suite 2222, Chicago, IL",41.884112,-87.63418
+BPS-H80-035991,Barbara L. Willis Wellness Center,"1541 High St, Portsmouth, VA",36.834508,-76.317585
+BPS-H80-041016,LCHC at Roseland Christian Ministries,"10858 S Michigan Ave, Chicago, IL",41.696532,-87.620959
+BPS-H80-036323,Pillars Community Health Countryside,"5220 East Ave, Countryside, IL",41.795969,-87.85962
+BPS-H80-003889,MUSKINGUM VALLEY HEALTH CENTERS,"716 Adair Ave, Zanesville, OH",39.952981,-82.012698
+BPS-H80-003541,Tapestry 360 Health - Wilson,"845 W Wilson Ave, Chicago, IL",41.965211,-87.652022
+BPS-H80-001557,WILL COUNTY COMMUNITY HEALTH CENTER,"1106 Neal Ave, Joliet, IL",41.50409,-88.067981
+BPS-H80-018300,Tri-Area Community Health Center at Ferrum,"180 Ferrum Mountain Rd, Ferrum, VA",36.927015,-80.018062
+BPS-H80-010705,The Nursing Center for Family Health,"777 W State St, Ste 201, Columbus, OH",39.957576,-83.020831
+BPS-H80-017333,ACCESS Austin Family Health Center,"4909 W Division St, Suite 508, Chicago, IL",41.901965,-87.749228
+BPS-H80-003332,Winfield Moody Health Center,"1276 N Clybourn Ave, Chicago, IL",41.905252,-87.642272
+BPS-H80-029721,New River Health - Smithers,"2 Greyhound Ln, Smithers, WV",38.181673,-81.308909
+BPS-H80-042599,Aunt Martha's Health Center Aurora Outreach,"680 S River St, Aurora, IL",41.745552,-88.329135
+BPS-H80-039987,Hamdard Health Skokie,"4159 Main St, Skokie, IL",42.032211,-87.748145
+BPS-H80-024820,Tapestry 360 Health - Skokie,"8320 Skokie Blvd, Skokie, IL",42.032211,-87.748145
+BPS-H80-027148,Muskingum Valley Health Centers,"440 Browns Ln, Coshocton, OH",40.260023,-81.864543
+BPS-H80-015423,LCHC at Breakthrough Men's Shelter,"402 N Saint Louis Ave, Chicago, IL",41.888528,-87.713956
+BPS-H80-002407,"CHICAGO FAMILY HEALTH CENTER, INC.","9119 S Exchange Ave, Chicago, IL",41.729299,-87.552178
+BPS-H80-040218,LCHC at Salvation Army Clybourn,"2258 N Clybourn Ave, Chicago, IL",41.922957,-87.66671
+BPS-H80-027911,Henrico Area Mental Health and Developmental Services East End Center,"3908 Nine Mile Rd, Richmond, VA",37.54169,-77.380138
+BPS-H80-036788,FCHC South,"220 E Walnut St, Lancaster, OH",39.710703,-82.598066
+BPS-H80-040109,LCHC at Olive Branch Mission,"6310 S Claremont Ave, Chicago, IL",41.778843,-87.682515
+BPS-H80-042499,Portsmouth Clinic,"901 Washington St, Portsmouth, OH",38.737677,-82.998791
+BPS-H80-024729,HomePlace Clinic - Paintsville,"838 S Mayo Trl, Paintsville, KY",37.805769,-82.798788
+BPS-H80-030137,Juniper Health Breathitt County,"1484 Lakeside Dr, Jackson, KY",37.573361,-83.373742
+BPS-H80-014720,1515 E Lake St,"1515 E Lake St, #202, Hanover Park, IL",41.983937,-88.14355
+BPS-H80-033469,PCC Austin Family Health Center,"5461 W Lake St, Chicago, IL",41.887332,-87.762368
+BPS-H80-036427,Lunera Health - Woodbridge,"3350 Commission Ct, Woodbridge, VA",38.68718,-77.313737
+BPS-H80-040372,Near North Health Family Health Center at Oakwood Shores,"3753 S Cottage Grove Ave, Chicago, IL",41.82639,-87.607961
+BPS-H80-003231,"BLUE RIDGE MEDICAL CENTER, INC.","4038 Thomas Nelson Hwy, Arrington, VA",37.706805,-78.933957
+BPS-H80-036124,Neighborhood Health Joseph Willard Dental,"3750 Old Lee Hwy, Fairfax, VA",38.850662,-77.299522
+BPS-H80-007741,Children's Reception Center,"5001 S Michigan Ave, Chicago, IL",41.803616,-87.622328
+BPS-H80-012753,Chicago Family Health Center- Pullman,"570 E 115th St, Chicago, IL",41.685701,-87.608738
+BPS-H80-034114,"345 W. Northwest Highway, Palatine, IL 60067","345 W Northwest Hwy, Palatine, IL",42.122409,-88.052861
+H80CS33660,"OHIO STATE UNIVERSITY, THE","1960 Kenny Rd, Columbus, OH",39.999455,-83.033751
+BPS-H80-009298,Erie Helping Hands Health Center,"4747 N Kedzie Ave, Chicago, IL",41.96814,-87.70839
+BPS-H80-002110,ACCESS Plaza Family Health Center,"2533 W Cermak Rd, Chicago, IL",41.850525,-87.689273
+BPS-H80-027215,Ashland Family Health Center,"432 16th St, Ashland, KY",38.476854,-82.64049
+BPS-H80-030177,LCHC at 3745,"3745 W Ogden Ave, Chicago, IL",41.852792,-87.71909
+BPS-H80-005295,ACCESS Blue Island Family Health Center,"13000 South Maple Avenue, Blue Island, IL",41.656864,-87.685277
+BPS-H80-033882,UI Health Mile Square Health Center Primary and Immediate Care Center,"839 W 79th St, Chicago, IL",41.750386,-87.645745
+BPS-H80-039219,Chillicothe Dental,"624 Central Ctr, Chillicothe, OH",39.335972,-83.000902
+BPS-H80-030280,Galion Family Health,"126 Harding Way E, Galion, OH",40.734038,-82.788324
+BPS-H80-017972,Vansant  Respiratory Care Center,"1060 Anchorage Cir, Vansant, VA",37.238572,-82.074434
+BPS-H80-008368,CVHS Caroline,"102 W Broaddus Ave, Suite 200, Bowling Green, VA",38.054377,-77.350854
+BPS-H80-018597,Council Family Health Center,"4124 Council Mountain Rd, Honaker, VA",37.080488,-82.06963
+BPS-H80-037826,PATHS Community Medical Center - Martinsville,"315 Hospital Dr, Martinsville, VA",36.697152,-79.866302
+BPS-H80-010968,ACCESS Martin T. Russo Family Health Center,"245 S Gary Ave, Bloomingdale, IL",41.94318,-88.118999
+BPS-H80-012065,Johnson City Community Health Center,"2151 Century Ln, Johnson City, TN",36.308029,-82.389766
+BPS-LAL-039531,Midwest Refuah Health Center- Behavioral Health,"6374 N Lincoln Ave, Suite 305, Chicago, IL",41.996999,-87.718683
+BPS-H80-032336,PrimaryPlus - Grayson,"645 Interstate Dr, Grayson, KY",38.344348,-82.933769
+BPS-H80-001848,"BLAND COUNTY MEDICAL CLINIC, INC.","12301 Grapefield Rd, Bastian, VA",37.177461,-81.143866
+BPS-H80-040041,Meridian Health Services Corp,"2020 McKinnie Ave, Fort Wayne, IN",41.046292,-85.109796
+BPS-H80-010462,"Clinch River Health Services, Inc.","17285 Veterans Memorial Hwy, Dungannon, VA",36.817592,-82.494638
+BPS-H80-011298,Lower Lights Christian Health Center,"1160 W Broad St, Columbus, OH",39.958818,-83.031755
+BPS-H80-018611,"Grace Community Health Center, Inc. - Hyden","21154 United States Highway 421, Hyden, KY",37.151105,-83.372387
+BPS-H80-012914,Bedford  Community Dental Center,"600 Bedford Ave, Bedford, VA",37.338305,-79.529564
+BPS-H80-001340,FamilyCare Health Center - Teays Valley,"97 Great Teays Blvd, Suite 6, Scott Depot, WV",38.452508,-81.935997
+BPS-H80-000899,VNA Health Center - Aurora Highland,"400 N Highland Ave, Aurora, IL",41.765895,-88.329785
+BPS-H80-040217,LCHC at MWRD,"3034 W Foster Ave, Chicago, IL",41.976172,-87.705385
+BPS-H80-013545,North/Kostner Health Center,"1520 North Kostner Avenue, Chicago, IL",41.908395,-87.736732
+BPS-LAL-041177,Alliance Health Centers- Urban League,"2135 S Hanna St, Suite 2, Fort Wayne, IN",41.065569,-85.127731
+BPS-H80-040591,Meridian Health Services Corp,"123 S Main St, Montpelier, IN",40.55457,-85.277339
+BPS-H80-027022,Howard Brown Health at La Casa Norte,"3533 W North Ave, Apartment 1, Chicago, IL",41.909815,-87.71578
+BPS-H80-042403,IWS Family Health Logan Square,"3600 W Fullerton Ave, Chicago, IL",41.924745,-87.71728
+BPS-H80-039262,Roanoke River Orthopedics,"220 Green St, Williamston, NC",35.846467,-77.049466
+BPS-H80-010516,Tapestry 360 Health - Trilogy,"1400 W Greenleaf Ave, Chicago, IL",42.010551,-87.666513
+BPS-H80-040215,LCHC at Cornerstone Community Outreach,"4615 N Clifton Ave, #1, Chicago, IL",41.9665,-87.658961
+BPS-H80-001066,STONEYBROOK PHYSICIANS,"15425 Warwick Blvd, Suite H, Newport News, VA",37.150292,-76.554386
+BPS-H80-007792,48th Street Physicians,"4714 Marshall Ave, Newport News, VA",36.998077,-76.424077
+BPS-H80-041687,FamilyCare Health Centers KCHD,"108 Lee St E, Charleston, WV",38.346948,-81.628744
+BPS-H80-004665,HAWKINS MEDICAL CENTER,"4966 Highway 11W, Rogersville, TN",36.460766,-82.941443
+BPS-H80-031958,CARITAS,"2220 Stockton St, Richmond, VA",37.51372,-77.450844
+BPS-H80-005925,Gateway Foundation,"400 Mercy Ln, Aurora, IL",41.784197,-88.323036
+BPS-H80-036814,HomePlace Clinic - Martin,"263 KY Route 122, Martin, KY",37.560044,-82.75965
+BPS-H80-018259,Howard Brown Health 63rd Street,"641 W 63rd St, Chicago, IL",41.779518,-87.641378
+BPS-H80-004608,ACCESS Melrose Park Family Health Center,"8321 W North Ave, Melrose Park, IL",41.906924,-87.833594
+BPS-H80-000661,COMMUNITY ACTION COMMITTEE,"941 Market St, Piketon, OH",39.066295,-82.983147
+BPS-H80-042928,Tapestry 360 Health - Hiawatha,"6200 N Hiawatha Ave, Chicago, IL",41.993481,-87.750044
+BPS-H80-042488,Mountain Laurel Integrated Health-Logan,"174 Center St, Logan, WV",37.82707,-81.946533
+BPS-H80-004213,VALLEY HEALTH - SOUTHSIDE,"723 9th Ave, Huntington, WV",38.41329,-82.444109
+BPS-H80-041007,Valley Health Seventh Avenue,"703 7th Ave, Huntington, WV",38.412789,-82.444195
+BPS-H80-002976,COMMUNITY DENTAL SERVICES,"1033 28th St, Newport News, VA",36.988099,-76.411651
+BPS-H80-038619,East Cary Health Center,"24 E Cary St, Richmond, VA",37.542017,-77.444426
+BPS-H80-003497,Tri-Area Community Health Center at Laurel Fork,"14558 Danville Pike, Laurel Fork, VA",36.717147,-80.508209
+BPS-H80-035456,MHC Coalition Admin,"29 Jones St, Martinsville, VA",36.691989,-79.873456
+BPS-H80-039686,Valley Health Louisa,"112 S Vinson Ave, Louisa, KY",38.116055,-82.602316
+BPS-H80-031060,Bluestone Primary Care,"106 Thorn St, Princeton, WV",37.370194,-81.082917
+BPS-H80-018211,Hopewell Health Centers - Logan Behavioral Health,"541 State Route 664 N, Logan, OH",39.546743,-82.429116
+BPS-H80-005743,WAYSIDE CROSS MINISTRIES,"215 E New York St, Aurora, IL",41.757176,-88.310757
+BPS-H80-009461,ACCESS at Gary Comer Youth Center,"7200 S Ingleside Ave, Chicago, IL",41.764087,-87.60236
+BPS-H80-013325,Meridian Health Services,"240 N Tillotson Ave, Muncie, IN",40.194676,-85.417221
+BPS-H80-040547,Erie Sankofa Village Health Center,"4305 W Madison St, Chicago, IL",41.880542,-87.733147
+BPS-H80-027306,Esperanza Brighton Park,"4700 S California Ave, Chicago, IL",41.808031,-87.694743
+BPS-H80-021402,CVHS Peterson,"800 Preston Ave, Charlottesville, VA",38.036459,-78.488803
+BPS-H80-014926,Hopewell Health Centers - Athens,"90 Hospital Dr, Athens, OH",39.32907,-82.117295
+BPS-H80-001571,450 Dundee Ave,"450 Dundee Ave, Elgin, IL",42.045325,-88.278088
+BPS-LAL-040439,Alliance Health Centers- Charis House,"5920 Decatur Rd, Fort Wayne, IN",41.030137,-85.126317
+BPS-H80-010615,Southern West Virginia Health System-Logan,"122 Nick Savas Dr, Logan, WV",37.857898,-82.045424
+H80CS00834,ACCESS COMMUNITY HEALTH NETWORK,"600 W Fulton St, Chicago, IL",41.887096,-87.643232
+H80CS00116,"ALIVIO MEDICAL CENTER, INC","966 W 21st St, Chicago, IL",41.854219,-87.650945
+H80CS00331,"BLAND COUNTY MEDICAL CLINIC, INC.","12301 Grapefield Rd, Bastian, VA",37.177461,-81.143866
+H80CS00175,BLUE RIDGE HEALTH CENTER INC.,"4038 Thomas Nelson Hwy, Arrington, VA",37.706805,-78.933957
+BPS-H80-027619,Blue Ridge Dental Center,"4038 Thomas Nelson Hwy, Arrington, VA",37.706805,-78.933957
+BPS-H80-039834,Bluestone Administration,"106 Thorn St, Princeton, WV",37.370194,-81.082917
+H80CS00514,CHICAGO FAMILY HEALTH CENTER INC,"9119 S Exchange Ave, Chicago, IL",41.729299,-87.552178
+H80CS00118,"COLUMBUS NEIGHBORHOOD HEALTH CENTER, INC.","2780 Airport Dr, Suite 100, Columbus, OH",39.998434,-82.934774
+LALCS31106,COMMUNITY ACCESS NETWORK INC,"800 5TH ST STE A, LYNCHBURG, VA",37.414595,-79.150814
+H80CS00399,COMMUNITY ACTION COMMITTEE OF PIKE COUNTY,"941 Market St, Piketon, OH",39.066295,-82.983147
+H80CS00748,COMMUNITY HEALTH PARTNERSHIP OF ILLINOIS,"205 W Randolph St, Suite 1340, Chicago, IL",41.884112,-87.63418
+H80CS00113,CRUSADERS CENTRAL CLINIC ASSOCIATION,"1200 W State St, Rockford, IL",42.275312,-89.107518
+BPS-H80-003436,EAST END PHYSICIANS,"1033 28th St, Newport News, VA",36.988099,-76.411651
+LALCS31539,EQUITAS HEALTH INC,"1105 SCHROCK RD STE 400, COLUMBUS, OH",40.101637,-82.98512
+H80CS00115,ERIE FAMILY HEALTH CENTER,"1701 W Superior St, Chicago, IL",41.894858,-87.670067
+H80CS24103,ESPERANZA HEALTH CENTERS,"1940 S Western Ave, Chicago, IL",41.855053,-87.686097
+BPS-H80-007798,East End Physicians,"1033 28th St, Ste 1, Newport News, VA",36.988099,-76.411651
+BPS-LAL-038568,Equitas Health King Lincoln,"750 E Long St, Columbus, OH",39.967537,-82.981164
+BPS-H80-012208,"Esperanza California, Suite 101","2001 S California Ave, Suite 101, Chicago, IL",41.854814,-87.695193
+H80CS19595,FAIRFIELD COMMUNITY HEALTH CENTER,"220 E Walnut St, Lancaster, OH",39.710703,-82.598066
+H80CS00120,"Friend Family Health Center, Inc.","800 E 55th St, Chicago, IL",41.795328,-87.605274
+H80CS00288,GREATER FAMILY HEALTH,"3150 W Higgins Rd, Suite 130, Hoffman Estates, IL",42.065526,-88.154063
+H80CS12871,"Greater Prince William Area Community Health Center, Inc.","3350 Commission Ct, Woodbridge, VA",38.68718,-77.313737
+H80CS33657,HIGHLAND HEALTH PROVIDERS CORP,"1487 N High St, Ste 102, Hillsboro, OH",39.23209,-83.61188
+BPS-H80-042416,Haymarket Center,"124 N Sangamon St, Chicago, IL",41.883603,-87.65121
+BPS-H80-042436,Haymarket Center,"120 N Sangamon St, Chicago, IL",41.883603,-87.65121
+BPS-H80-008536,Hazel Crest Women's Health Center,"17850 Kedzie Ave, Suite 3200, Hazel Crest, IL",41.565462,-87.696792
+BPS-H80-034809,Herndon Dental,"1141 Elden St STE 205-206, Herndon, VA",38.964187,-77.396766
+BPS-H80-040350,Howard Brown Health 55th Street,"1525 E 55th St, Ste 312, Chicago, IL",41.794974,-87.587966
+BPS-H80-019725,"Howard Brown Health 63rd Street, Oral Health Services","641 W 63rd St, Chicago, IL",41.779518,-87.641378
+BPS-H80-040170,IHC at the Centers for the Homeless,"813 S Michigan St, South Bend, IN",41.665932,-86.250467
+H80CS00608,"Kuumba Community Health & Wellness Center, Inc.","3716 Melrose Ave NW, Roanoke, VA",37.293937,-79.99806
+H80CS00725,LAWNDALE CHRISTIAN HEALTH CENTER,"3860 W Ogden Ave, Chicago, IL",41.852495,-87.721969
+LALCS00174,LEGACY MEDICAL CARE,"3030 W SALT CREEK LN STE 200, ARLINGTON HEIGHTS, IL",42.090098,-88.019386
+H80CS12862,LOUDOUN COMMUNITY HEALTH CENTER,"163 Fort Evans Rd NE, Leesburg, VA",39.10914,-77.541396
+H80CS30717,LUTHERAN SOCIAL SERVICES OF CENTRAL OHIO,"1105 Schrock Rd STE 100, Columbus, OH",40.101644,-82.98505
+H80CS12886,"Lower Lights Christian Health Center, INC.","1160 W Broad St, Columbus, OH",39.958818,-83.031755
+H80CS08749,MARTINSVILLE HENRY COUNTY COALITION FOR HEALTH AND WELLNESS,"29 Jones St, Martinsville, VA",36.691989,-79.873456
+LALCS49249,MC DERMOTT CENTER INC,"120 N SANGAMON ST, CHICAGO, IL",41.883603,-87.65121
+H80CS26567,MERIDIAN HEALTH SERVICES CORP.,"240 N Tillotson Ave, Muncie, IN",40.194676,-85.417221
+LALCS54728,MIDWEST REFUAH HEALTH CENTER,"6374 N LINCOLN AVE STE 204, CHICAGO, IL",41.996999,-87.718683
+H80CS33659,MY COMMUNITY HEALTH CENTER,"2600 7th St SW, Canton, OH",40.795218,-81.403921
+BPS-H80-018449,Michael Michelini Center for Health,"1431 N Western Ave, Ste 209, Chicago, IL",41.907573,-87.686362
+BPS-LAL-039532,Midwest Refuah Health Center - Admin/Medical,"6374 N Lincoln Ave, Suite 204, Chicago, IL",41.996999,-87.718683
+BPS-LAL-041165,Midwest Refuah Health Center - Dental,"6374 N Lincoln Ave, Chicago, IL",41.996999,-87.718683
+H80CS00548,NEIGHBORHOOD HEALTH CLINICS INC,"1717 S Calhoun St, Fort Wayne, IN",41.069749,-85.13765
+H80CS00075,NEW RIVER HEALTH ASSOCIATION INC,"497 Mall Rd, Oak Hill, WV",38.013399,-81.126625
+BPS-H80-010034,Neighborhood Health - Calhoun Site,"1721 S Calhoun St, Fort Wayne, IN",41.069729,-85.137649
+BPS-H80-038472,Neighborhood Health Family Medicine Center Administration,"750 Broadway, Fort Wayne, IN",41.077753,-85.148772
+BPS-H80-036123,Neighborhood Health South County Dental,"8350 Richmond Hwy, Suite 233, Alexandria, VA",38.731448,-77.104434
+BPS-H80-019194,Neighborhood Health at Merrifield Center Lower Level,"8221 Willow Oaks Corporate Dr, Fairfax, VA",38.863735,-77.233931
+H80CS00073,"PENINSULA INSTITUTE FOR COMMUNITY HEALTH, INC","4714 Marshall Ave, Newport News, VA",36.998077,-76.424077
+H80CS24131,PILLARS COMMUNITY HEALTH,"5220 East Ave, Countryside, IL",41.795969,-87.85962
+H80CS00729,"PORTSMOUTH COMMUNITY HEALTH CENTER, INC.","1541 High St, Portsmouth, VA",36.834508,-76.317585
+H80CS00341,PRIMECARE COMMUNITY HEALTH INC,"2211 N Elston Ave, Suite 301, Chicago, IL",41.922029,-87.672369
+BPS-H80-040333,PresciptionCare - St. Albans,"12 Kanawha Ter, Saint Albans, WV",38.385807,-81.838726
+BPS-H80-039866,"PrimaryOne Health Pharmacy 3433 Agler Rd, Suite 1150, Columbus, OH 43219","3433 Agler Rd, Suite 1150, Columbus, OH",40.019756,-82.91992
+BPS-H80-036204,PrimeCare Young Family Health Center,"1431 N Western Ave, #202, Chicago, IL",41.907573,-87.686362
+H80CS08737,"ROANOKE CHOWAN COMMUNITY HEALTH CENTERS, INC.","120 Health Center Dr, Ahoskie, NC",36.296118,-76.991935
+BPS-H80-003368,ROANOKE-CHOWAN COMMUNITY HLTH CT,"120 Health Center Dr, Ahoskie, NC",36.296118,-76.991935
+H80CS26636,ROCKBRIDGE AREA FREE CLINIC,"25 Northridge Ln, Lexington, VA",37.803702,-79.405044
+H80CS00421,"RURAL HEALTH SERVICES CONSORTIUM, INC","4966 Highway 11w, Rogersville, TN",36.460766,-82.941443
+H80CS22681,SOUTHEAST INC,"16 W Long St, Columbus, OH",39.965111,-83.001683
+BPS-H80-011443,"Southeast Inc., Long Street Admin","16 W Long St, Columbus, OH",39.965111,-83.001683
+H80CS00194,THE NEAR NORTH HEALTH SERVICE CORPORATION,"1276 N Clybourn Ave, Chicago, IL",41.905252,-87.642272
+H80CS00446,TRI-AREA COMMUNITY HEALTH,"14558 Danville Pike, Laurel Fork, VA",36.717147,-80.508209
+BPS-H80-011981,UNIVERSITY OF ILLINOIS - MILE SQUARE HEALTH CENTER ENGLEWOOD,"641 W 63rd St, Chicago, IL",41.779518,-87.641378
+H80CS00614,VALLEY HEALTH SYSTEMS INC,"4290 US Route 60, Huntington, WV",38.409381,-82.324332
+H80CS03983,"VNA HEALTH CARE, AN ILLINOIS NOT-FOR-PROFIT CORPORATION","400 N Highland Ave, Aurora, IL",41.765895,-88.329785
+BPS-H80-038137,Valley Health SCP Charleston 110,"830 Pennsylvania Ave, Suite 110, Charleston, WV",38.359166,-81.636784
+BPS-H80-038138,Valley Health SCP Charleston 305,"830 Pennsylvania Ave, Suite 305, Charleston, WV",38.359166,-81.636784
+BPS-H80-041423,Valley Health Seventh Avenue,"703 7th Ave, Huntington, WV",38.412789,-82.444195
+BPS-H80-041577,Valley Health Seventh Avenue,"703 7th Ave, Huntington, WV",38.412789,-82.444195
+H80CS00827,"WOMENCARE, INC","97 Great Teays Blvd, Suite 6, Scott Depot, WV",38.452508,-81.935997
+BPS-H80-040272,Young Women's Leadership Academy,"2641 S Calumet Ave, Chicago, IL",41.84443136,-87.61842751
+BPS-H80-031425,PATHS Community Dental Center - Danville,"501 Rison St, Ste 110, Danville, VA",36.57860496,-79.40142378
+BPS-LAL-040611,Alliance Health Centers on 7th Street,"1316 E 7th St, Suite 2, Auburn, IN",41.36903634,-85.03572115
+BPS-H80-010640,HealthLinc Mishawaka,"420 W 4th St, Mishawaka, IN",41.6597142,-86.18546354
+BPS-LAL-041619,Alliance Health Centers- Dekalb Suite 101,"1314 E 7th St, Suite 101, Auburn, IN",41.36858313,-85.03609742
+BPS-H80-040326,"Gateway Community Health Centers, Inc. Elizabeth City Site","1134 N Road St, Elizabeth City, NC",36.32086349,-76.21776263
+BPS-H80-007929,PATHS Community Medical Center - Danville,"705 Main St, Danville, VA",36.58579554,-79.3951583
+BPS-H80-035735,Heart of Ohio Family Health OB-GYN at St. Ann's,"495 Cooper Rd, Suite 420, Westerville, OH",40.11502559,-82.94516394
+BPS-H80-040155,LCHC at American Islamic College-KLEO,"640 W Irving Park Rd, Chicago, IL",41.95486,-87.64592996

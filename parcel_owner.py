@@ -25,7 +25,7 @@ KANE_ROOT = "https://gistech.countyofkane.org/arcgis/rest/services"
 def get(url, **params):
     for attempt in range(3):
         try:
-            r = S.get(url, params=params, timeout=60)
+            r = S.get(url, params=params, timeout=25)
             r.raise_for_status()
             return r.json()
         except Exception as e:
@@ -43,14 +43,16 @@ def point_query(layer, lon, lat):
 
 
 def kane_layers():
-    """Find polygon layers with an owner-like field in Kane County's ArcGIS services."""
-    found = []
+    """Find polygon layers with an owner-like field in Kane County's ArcGIS services (stops after 3 minutes)."""
+    found, t0 = [], time.time()
     root = get(KANE_ROOT, f="json")
     services = [s["name"] + "/" + s["type"] for s in root.get("services", [])]
     for folder in root.get("folders", []):
         sub = get(f"{KANE_ROOT}/{folder}", f="json")
         services += [s["name"] + "/" + s["type"] for s in sub.get("services", [])]
     for svc in services:
+        if time.time() - t0 > 180:
+            break
         if "parcel" not in svc.lower() and "pin" not in svc.lower():
             continue
         info = get(f"{KANE_ROOT}/{svc}/layers", f="json")
