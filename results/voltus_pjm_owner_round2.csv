@@ -47,7 +47,7 @@ BPS-H80-010106,"Kuumba Community Health and Wellness Center, Inc. d/b/a New Hori
 BPS-H80-018929,HCHC Elkton,"800 Shenandoah Ave, Elkton, VA",VA,Rockingham County,,,,,
 BPS-H80-013911,"Gateway Community Health Centers, Inc.","2869 Virginia Road, Tyner, NC",NC,Chowan County,https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1,parcel under the point,CHOWAN COUNTY,2869 VIRGINIA RD,
 BPS-H80-018872,MeridianMD Convenience Care,"500 W Votaw St, Portland, IN",IN,Jay County,,,,,
-BPS-H80-014879,Lunera Health - Dumfries,"17739 Main St, Dumfries, VA",VA,Prince William County,https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0,,,,no owner field in this layer
+BPS-H80-014879,Lunera Health - Dumfries,"17739 Main St, Dumfries, VA",VA,Prince William County,https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0,parcel under the point,TOWN OF DUMFRIES,,
 BPS-H80-041242,HomePlace Eye Care,"550 Parkway Dr, Salyersville, KY",KY,Magoffin County,,,,,
 BPS-H80-013596,Meridian Health Services Corp,"3620 W White River Blvd, Muncie, IN",IN,Delaware County,,,,,
 BPS-H80-017071,Hopewell Health Centers - Logan,"30381 Chieftain Dr, Logan, OH",OH,Hocking County,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,parcel under the point,"HOPEWELL HEALTH CENTERS, INC",,
@@ -89,7 +89,7 @@ BPS-H80-036788,FCHC South,"220 E Walnut St, Lancaster, OH",OH,Fairfield County,h
 BPS-H80-042499,Portsmouth Clinic,"901 Washington St, Portsmouth, OH",OH,Scioto County,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,parcel under the point,SHAWNEE MENTAL HEALTH CENTER INC,,
 BPS-H80-024729,HomePlace Clinic - Paintsville,"838 S Mayo Trl, Paintsville, KY",KY,Johnson County,,,,,
 BPS-H80-030137,Juniper Health Breathitt County,"1484 Lakeside Dr, Jackson, KY",KY,Breathitt County,,,,,
-BPS-H80-036427,Lunera Health - Woodbridge,"3350 Commission Ct, Woodbridge, VA",VA,Prince William County,https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0,,,,no owner field in this layer
+BPS-H80-036427,Lunera Health - Woodbridge,"3350 Commission Ct, Woodbridge, VA",VA,Prince William County,https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0,parcel under the point,CC CENTER LLC,,
 BPS-H80-003231,"BLUE RIDGE MEDICAL CENTER, INC.","4038 Thomas Nelson Hwy, Arrington, VA",VA,Nelson County,,,,,
 BPS-H80-036124,Neighborhood Health Joseph Willard Dental,"3750 Old Lee Hwy, Fairfax, VA",VA,Fairfax City,,,,,
 BPS-H80-027215,Ashland Family Health Center,"432 16th St, Ashland, KY",KY,Boyd County,,,,,
