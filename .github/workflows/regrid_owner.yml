@@ -1,0 +1,28 @@
+name: Owner of record (Regrid)
+on:
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: sites CSV
+        default: sites/voltus_pjm_regrid_needed.csv
+      out:
+        description: output CSV
+        default: results/voltus_pjm_regrid_owners.csv
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: python -u regrid_owner.py "${{ inputs.sites }}" "${{ inputs.out }}"
+        env:
+          REGRID_TOKEN: ${{ secrets.REGRID_TOKEN }}
+      - if: always()
+        run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add results/ && git commit -m "Regrid owner results" && git pull --rebase && git push || true
