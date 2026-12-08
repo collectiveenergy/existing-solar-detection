@@ -5,7 +5,7 @@ Needs env REGRID_TOKEN. Sites CSV columns: site_id, site_name, address, lat, lon
 Writes one row per site: owner, owner2, parcel address, parcel number, county,
 how it matched (point / nearby / address), distance to the site point.
 """
-import csv, math, os, sys, time
+import csv, json, math, os, sys, time
 import requests
 
 API = "https://app.regrid.com/api/v2/parcels"
@@ -15,7 +15,7 @@ S = requests.Session()
 
 def get(path, **params):
     params["token"] = TOKEN
-    params.setdefault("return_geometry", "false")
+    params.setdefault("return_geometry", "true")
     for attempt in range(4):
         try:
             r = S.get(f"{API}/{path}", params=params, timeout=40)
@@ -56,13 +56,15 @@ def row_from(f, how, lat, lon):
         "usedesc": fl.get("usedesc") or "",
         "how": how,
         "distance_m": d,
+        "parcel_sqft": fl.get("ll_gissqft") or "",
+        "geometry": json.dumps(f.get("geometry")) if f.get("geometry") else "",
     }
 
 
 def main(src, out):
     sites = list(csv.DictReader(open(src)))
     cols = ["site_id", "site_name", "address", "owner", "owner2", "parcel_address", "parcel_city",
-            "parcelnumb", "county", "usedesc", "how", "distance_m", "error"]
+            "parcelnumb", "county", "usedesc", "how", "distance_m", "parcel_sqft", "geometry", "error"]
     rows, errors = [], 0
     for i, s in enumerate(sites, 1):
         lat, lon = float(s["lat"]), float(s["lon"])

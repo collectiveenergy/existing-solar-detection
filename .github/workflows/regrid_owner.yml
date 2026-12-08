@@ -1,4 +1,4 @@
-name: Owner of record (Regrid)
+name: Owner of record and outdoor room (Regrid + Overture)
 on:
   workflow_dispatch:
     inputs:
@@ -13,15 +13,16 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install requests
+      - run: pip install requests duckdb pandas "shapely>=2.1"
       - run: python -u regrid_owner.py "${{ inputs.sites }}" "${{ inputs.out }}"
         env:
           REGRID_TOKEN: ${{ secrets.REGRID_TOKEN }}
+      - run: python -u parcel_room.py "${{ inputs.out }}" "${{ inputs.out }}.room.csv"
       - if: always()
         run: |
           git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
