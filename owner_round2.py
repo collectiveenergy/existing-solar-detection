@@ -24,7 +24,7 @@ OH_ITEM = "26ab5fad8d5d4258a7492a14de83bc0e"
 OH_FALLBACK = "https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4"
 
 PREF = ["ownname", "ownername", "own_name", "owner_name", "fullownername", "ownernme1", "owner1", "owner",
-        "taxpayer_name", "billname", "deededowner", "prop_owner", "ownername1"]
+        "cama_owner_cur", "taxpayer_name", "billname", "deededowner", "prop_owner", "ownername1"]
 
 
 def get(url, **p):
