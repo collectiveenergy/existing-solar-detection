@@ -1,0 +1,95 @@
+row,site_id,site_name,address,state,county,how,owner,parcel_address,source,owner_field,tried
+7,BPS-LAL-040611,Alliance Health Centers on 7th Street,"1316 E 7th St, Suite 2, Auburn, IN",IN,De Kalb County,,,,,,0
+9,BPS-H80-036829,"Quantum Healthcare Associates, Inc.","210 Black Gold Blvd, Hazard, KY",KY,Perry County,,,,,,0
+11,BPS-H80-033776,"New Horizons Dental Care, Williamson","1502 Williamson Rd NE, Ste 1000, Roanoke, VA",VA,Roanoke City,,,,,,0
+12,BPS-H80-037594,Muskingum Valley Health Center - Coshocton UC,"450 Downtowner Plz, Coshocton, OH",OH,Coshocton County,,,,,,2
+21,BPS-LAL-039574,Alliance Health Centers-  Turnstone,"3320 N Clinton St, Fort Wayne, IN",IN,Allen County,,,,,,5
+25,BPS-H80-017326,Neighborhood Health at Arlington CSB,"2120 Washington Blvd, Arlington, VA",VA,Arlington County,,,,,,1
+28,BPS-H80-012953,2550 N Annie Glidden Rd,"2550 N Annie Glidden Rd, Dekalb, IL",IL,DeKalb County,,,,,,0
+31,BPS-H80-003572,COMMUNITY HEALTH PARTNERSHIP OF ILLINOIS,"202 N Schuyler Ave, Suite 206, Kankakee, IL",IL,Kankakee County,,,,,,0
+32,BPS-H80-040284,Neighborhood Health Arlington Pediatric Center,"2301 Columbia Pike, Apartment G, Arlington, VA",VA,Arlington County,,,,,,1
+35,BPS-H80-008682,ROGERSVILLE MEDICAL COMPLEX,"4307 Highway 66 S, Rogersville, TN",TN,Hawkins County,,,,,,0
+39,BPS-H80-010066,Neighborhood Health Arlington Sequoia,"2100 Washington Blvd, Arlington, VA",VA,Arlington County,,,,,,1
+40,BPS-H80-036237,Park Place Family Health Center,"155 Kingsley Ln, Suite 320, Norfolk, VA",VA,Norfolk City,,,,,,1
+41,BPS-H80-012053,VNA Health Center - Bolingbrook,"396 Remington Blvd, Suite 230, Bolingbrook, IL",IL,Will County,,,,,,1
+42,BPS-H80-027764,Neighborhood Health at South County Center,"8350 Richmond Hwy, Suite 301, Alexandria, VA",VA,Fairfax County,,,,,,3
+47,BPS-H80-003071,CVHS Westmoreland,"18849 Kings Hwy, Montross, VA",VA,Westmoreland County,,,,,,5
+49,BPS-H80-027609,Pikeville Community Health Center,"50 Weddington Branch Rd, Suite B, Pikeville, KY",KY,Pike County,,,,,,0
+50,BPS-LAL-035591,Bowen Center- Fort Wayne,"201 E Rudisill Blvd, Fort Wayne, IN",IN,Allen County,,,,,,5
+55,BPS-H80-019141,HAMHDS Woodman Center,"10299 Woodman Rd, Glen Allen, VA",VA,Henrico County,,,,,,1
+56,BPS-H80-013112,Lunera Health - Manassas,"9705 Liberia Ave, Ste 201, Manassas, VA",VA,Manassas City,,,,,,1
+60,BPS-H80-017682,Franklin Community Health Center,"1357 Armory Dr, Franklin, VA",VA,Franklin City,,,,,,2
+69,BPS-H80-027728,Neighborhood Health at Merrifield Center,"8221 Willow Oaks Corporate Dr, Fairfax, VA",VA,Fairfax County,,,,,,3
+72,BPS-H80-012501,Loudoun Community Health Center dba HealthWorks for Northern Virginia (Herndon),"1141 Elden St, Suite 300, Herndon, VA",VA,Fairfax County,,,,,,3
+73,BPS-H80-035635,Loudoun Community Health Center dba HealthWorks for Northern Virginia - Sully,"13800 Wall Rd, Herndon, VA",VA,Fairfax County,,,,,,3
+77,BPS-H80-028160,CVHS Downtown Petersburg,"25 S Union St, Petersburg, VA",VA,Petersburg City,,,,,,0
+88,BPS-H80-038193,Neighborhood Health Family Medicine Center,"750 Broadway, Suite 350, Fort Wayne, IN",IN,Allen County,,,,,,5
+91,BPS-H80-012851,CVHS Children's Dental,"17202 Richmond Tpke, Milford, VA",VA,Caroline County,,,,,,1
+93,BPS-H80-001496,Whitesburg Medical/Dental Clinic,"226 Medical Plaza Ln, Whitesburg, KY",KY,Letcher County,,,,,,0
+94,BPS-H80-012700,CommuniCare Family Health Center,"804 Whitaker Ln, Norfolk, VA",VA,Norfolk City,,,,,,1
+97,H80CS00476,Will County Community Health Center,"501 Ella Ave, Joliet, IL",IL,Will County,,,,,,1
+103,BPS-H80-021615,Sterling,"21641 Ridgetop Cir, Sterling, VA",VA,Loudoun County,,,,,,3
+104,BPS-H80-033017,Neighborhood Health at Annandale Medical,"6715 Little River Tpke, Suite 201, Annandale, VA",VA,Fairfax County,,,,,,3
+105,BPS-H80-027934,Southeastern Virginia Health System @ Four Oaks Day Service Center,"7401 Warwick Blvd, Newport News, VA",VA,Newport News City,,,,,,0
+106,BPS-LAL-040122,Bowen Health- Washington Center Road,"1313 W Washington Center Rd, Fort Wayne, IN",IN,Allen County,,,,,,5
+107,BPS-H80-010106,"Kuumba Community Health and Wellness Center, Inc. d/b/a New Horizons Healthcare","3716 Melrose Ave NW, Roanoke, VA",VA,Roanoke City,,,,,,0
+108,BPS-H80-018929,HCHC Elkton,"800 Shenandoah Ave, Elkton, VA",VA,Rockingham County,,,,,,0
+115,BPS-H80-018872,MeridianMD Convenience Care,"500 W Votaw St, Portland, IN",IN,Jay County,,,,,,1
+118,BPS-H80-041242,HomePlace Eye Care,"550 Parkway Dr, Salyersville, KY",KY,Magoffin County,,,,,,0
+120,BPS-H80-013596,Meridian Health Services Corp,"3620 W White River Blvd, Muncie, IN",IN,Delaware County,parcel under the point,MERIDIAN SERVICES CORP,,https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/ParcelWebpublish/FeatureServer/0,OwnerName,4
+129,BPS-H80-038896,HomePlace Clinic - Louisa,"118 Blairs Way, Louisa, KY",KY,Lawrence County,,,,,,0
+134,H80CS00840,East Tennessee State University,"1276 Gilbreath Dr, Johnson City, TN",TN,Washington County,parcel under the point,TENNESSEE STATE OF,WALNUT ST W,https://services3.arcgis.com/nLnrKGwI08veJ5uu/arcgis/rest/services/Washington_County_2026_Building_Footprints_with_Change_Detection/FeatureServer/9,OWNER,5
+136,BPS-H80-031298,Open Door Pediatrics and Family Medicine,"2600 W White River Blvd, Muncie, IN",IN,Delaware County,parcel under the point,OPEN DOOR HEALTH SERVICES INC,,https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/ParcelWebpublish/FeatureServer/0,OwnerName,4
+138,BPS-H80-012688,Ocean View Medical and Dental Center,"9581 Shore Dr, Norfolk, VA",VA,Norfolk City,,,,,,1
+141,BPS-H80-004669,Neighborhood Health - Calhoun Site,"1717 S Calhoun St, Fort Wayne, IN",IN,Allen County,,,,,,5
+145,BPS-H80-042164,James River Dental Clinic,"239 Trojan Rd, Madison Heights, VA",VA,Amherst County,,,,,,1
+147,BPS-H80-035170,North Fork Valley Community Health Center,"750 Morton Blvd, Hazard, KY",KY,Perry County,,,,,,0
+152,BPS-H80-013829,Neighborhood Health at the Gartlan Mental Health Center,"8119 Holland Rd, Alexandria, VA",VA,Fairfax County,,,,,,3
+154,BPS-H80-014829,Southeastern Virginia Health System @ Hampton Newport News Community Services Board,"300 Medical Dr, Hampton, VA",VA,Hampton City,,,,,,5
+155,BPS-H80-010143,Loudoun Community Health Center dba HealthWorks for Northern Virginia,"163 Fort Evans Rd NE, Leesburg, VA",VA,Loudoun County,,,,,,3
+160,BPS-H80-038666,Amherst County Community Health Center,"109 Clearview Rd, Madison Heights, VA",VA,Amherst County,,,,,,1
+165,BPS-LAL-037210,Alliance Health Centers- Washington Blvd,"404 E Washington Blvd, Fort Wayne, IN",IN,Allen County,,,,,,5
+168,BPS-H80-042337,5th Street Community Health Center,"800 5th St, Lynchburg, VA",VA,Lynchburg City,parcel under the point,CENTRA HEALTH INC,800 5TH ST,https://mapviewer.lynchburgva.gov/ArcGIS/rest/services/OpenData/ODPDynamic/MapServer/41,Owner1,4
+173,BPS-H80-027780,Reston,"11484 Washington Plz W, Suite 300, Reston, VA",VA,Fairfax County,,,,,,3
+175,BPS-H80-013054,Rockbridge Area Health Center,"25 Northridge Ln, Lexington, VA",VA,Rockbridge County,,,,,,2
+177,BPS-LAL-035951,Bowen Center- Goshen Road,"2100 Goshen Rd, Fort Wayne, IN",IN,Allen County,,,,,,5
+183,BPS-H80-029879,Little Creek Family Health Center,"7447 Central Business Park Dr, Norfolk, VA",VA,Norfolk City,,,,,,1
+184,BPS-H80-040016,Neighborhood Health Oxford,"3501 Warsaw St, Fort Wayne, IN",IN,Allen County,,,,,,5
+188,BPS-H80-007929,PATHS Community Medical Center - Danville,"705 Main St, Danville, VA",VA,Danville City,,,,,,0
+193,BPS-H80-035991,Barbara L. Willis Wellness Center,"1541 High St, Portsmouth, VA",VA,Portsmouth City,parcel under the point,1541 HIGH STREET ASSOCIATES LLC,1541 HIGH ST,https://services1.arcgis.com/nGsguNiHLn7MU4R4/arcgis/rest/services/Parcels/FeatureServer/3,OWNER,3
+198,BPS-H80-001557,WILL COUNTY COMMUNITY HEALTH CENTER,"1106 Neal Ave, Joliet, IL",IL,Will County,,,,,,1
+199,BPS-H80-018300,Tri-Area Community Health Center at Ferrum,"180 Ferrum Mountain Rd, Ferrum, VA",VA,Franklin County,parcel under the point,TRI AREA COMMUNITY HEALTH,180 FERRUM MOUNTAIN RD,https://services9.arcgis.com/AzdpqVmJ5GjGWCoI/arcgis/rest/services/FCDPS_CountyOwnedProperties/FeatureServer/6,owner_name,6
+201,BPS-H80-031425,PATHS Community Dental Center - Danville,"501 Rison St, Ste 110, Danville, VA",VA,Danville City,,,,,,0
+207,BPS-H80-027148,Muskingum Valley Health Centers,"440 Browns Ln, Coshocton, OH",OH,Coshocton County,,,,,,2
+211,BPS-H80-027911,Henrico Area Mental Health and Developmental Services East End Center,"3908 Nine Mile Rd, Richmond, VA",VA,Henrico County,,,,,,1
+212,BPS-H80-036788,FCHC South,"220 E Walnut St, Lancaster, OH",OH,Fairfield County,parcel under the point,INTEGRATED SERVICES RE HOLDINGS LLC,,https://services2.arcgis.com/L7YSCDUQyC7Biss6/ArcGIS/rest/services/ParcelBoundaries/FeatureServer/0,OWN1,4
+215,BPS-H80-024729,HomePlace Clinic - Paintsville,"838 S Mayo Trl, Paintsville, KY",KY,Johnson County,,,,,,0
+216,BPS-H80-030137,Juniper Health Breathitt County,"1484 Lakeside Dr, Jackson, KY",KY,Breathitt County,,,,,,0
+222,BPS-H80-003231,"BLUE RIDGE MEDICAL CENTER, INC.","4038 Thomas Nelson Hwy, Arrington, VA",VA,Nelson County,,,,,,2
+223,BPS-H80-036124,Neighborhood Health Joseph Willard Dental,"3750 Old Lee Hwy, Fairfax, VA",VA,Fairfax City,parcel under the point,800301,4490,https://services1.arcgis.com/ue5fMdTkPeHLCobS/arcgis/rest/services/Fairfax_City_Parcels/FeatureServer/0,ownerlookup,1
+230,BPS-H80-027215,Ashland Family Health Center,"432 16th St, Ashland, KY",KY,Boyd County,,,,,,0
+236,BPS-H80-017972,Vansant  Respiratory Care Center,"1060 Anchorage Cir, Vansant, VA",VA,Buchanan County,,,,,,0
+237,BPS-H80-008368,CVHS Caroline,"102 W Broaddus Ave, Suite 200, Bowling Green, VA",VA,Caroline County,,,,,,1
+238,BPS-H80-018597,Council Family Health Center,"4124 Council Mountain Rd, Honaker, VA",VA,Buchanan County,,,,,,0
+239,BPS-H80-037826,PATHS Community Medical Center - Martinsville,"315 Hospital Dr, Martinsville, VA",VA,Martinsville City,,,,,,0
+241,BPS-H80-012065,Johnson City Community Health Center,"2151 Century Ln, Johnson City, TN",TN,Washington County,parcel under the point,TENNESSEE BOARD OF REGENTS,MARKET ST W,https://services3.arcgis.com/nLnrKGwI08veJ5uu/arcgis/rest/services/Washington_County_2026_Building_Footprints_with_Change_Detection/FeatureServer/9,OWNER,5
+243,BPS-H80-032336,PrimaryPlus - Grayson,"645 Interstate Dr, Grayson, KY",KY,Carter County,,,,,,0
+244,BPS-H80-001848,"BLAND COUNTY MEDICAL CLINIC, INC.","12301 Grapefield Rd, Bastian, VA",VA,Bland County,,,,,,0
+245,BPS-H80-040041,Meridian Health Services Corp,"2020 McKinnie Ave, Fort Wayne, IN",IN,Allen County,,,,,,5
+246,BPS-H80-010462,"Clinch River Health Services, Inc.","17285 Veterans Memorial Hwy, Dungannon, VA",VA,Scott County,,,,,,0
+248,BPS-H80-018611,"Grace Community Health Center, Inc. - Hyden","21154 United States Highway 421, Hyden, KY",KY,Leslie County,,,,,,0
+249,BPS-H80-012914,Bedford  Community Dental Center,"600 Bedford Ave, Bedford, VA",VA,Bedford County,,,,,,0
+255,BPS-LAL-041177,Alliance Health Centers- Urban League,"2135 S Hanna St, Suite 2, Fort Wayne, IN",IN,Allen County,,,,,,5
+256,BPS-H80-040591,Meridian Health Services Corp,"123 S Main St, Montpelier, IN",IN,Blackford County,,,,,,1
+262,BPS-H80-001066,STONEYBROOK PHYSICIANS,"15425 Warwick Blvd, Suite H, Newport News, VA",VA,Newport News City,,,,,,0
+263,BPS-H80-007792,48th Street Physicians,"4714 Marshall Ave, Newport News, VA",VA,Newport News City,,,,,,0
+265,BPS-H80-004665,HAWKINS MEDICAL CENTER,"4966 Highway 11W, Rogersville, TN",TN,Hawkins County,,,,,,0
+268,BPS-H80-036814,HomePlace Clinic - Martin,"263 KY Route 122, Martin, KY",KY,Floyd County,,,,,,0
+276,BPS-H80-002976,COMMUNITY DENTAL SERVICES,"1033 28th St, Newport News, VA",VA,Newport News City,,,,,,0
+278,BPS-H80-003497,Tri-Area Community Health Center at Laurel Fork,"14558 Danville Pike, Laurel Fork, VA",VA,Carroll County,,,,,,0
+279,BPS-H80-035456,MHC Coalition Admin,"29 Jones St, Martinsville, VA",VA,Martinsville City,,,,,,0
+280,BPS-H80-039686,Valley Health Louisa,"112 S Vinson Ave, Louisa, KY",KY,Lawrence County,,,,,,0
+282,BPS-H80-018211,Hopewell Health Centers - Logan Behavioral Health,"541 State Route 664 N, Logan, OH",OH,Hocking County,,,,,,0
+285,BPS-H80-013325,Meridian Health Services,"240 N Tillotson Ave, Muncie, IN",IN,Delaware County,parcel under the point,MERIDIAN HEALTH SERVICES CORP,,https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/ParcelWebpublish/FeatureServer/0,OwnerName,4
+287,BPS-H80-021402,CVHS Peterson,"800 Preston Ave, Charlottesville, VA",VA,Charlottesville City,,,,,,3
+292,BPS-LAL-040439,Alliance Health Centers- Charis House,"5920 Decatur Rd, Fort Wayne, IN",IN,Allen County,,,,,,5
