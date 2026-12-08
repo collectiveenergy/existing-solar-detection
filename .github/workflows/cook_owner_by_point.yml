@@ -1,0 +1,18 @@
+name: Cook owner by location
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas requests
+      - run: python -u cook_owner_by_point.py results/voltus_pjm_dec7_parcel_owners.csv sites/voltus_pjm_dec7.csv results/voltus_pjm_dec7_cook_by_point.csv
+      - if: always()
+        run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add results/ && git commit -m "Cook owner by location results" && git pull --rebase && git push || true
