@@ -1,0 +1,8 @@
+name: Probe round 3
+on: workflow_dispatch
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python -u probe3.py
