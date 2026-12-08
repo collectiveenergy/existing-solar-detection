@@ -1,0 +1,18 @@
+name: Owner of record (free county parcel services)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: python -u county_owner.py sites/voltus_pjm_county_owner.csv results/voltus_pjm_county_owners.csv
+      - if: always()
+        run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add results/ && git commit -m "County owner results" && git pull --rebase && git push || true
