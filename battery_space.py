@@ -60,7 +60,9 @@ KNOWN = {
     ("VA", "Prince William County"): ["https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0"],
 }
 STATEWIDE = {
-    "VA": ["https://cmap22.vims.edu/arcgis/rest/services/VirginiaParcelsAndTables/MapServer/0"],
+    "VA": ["https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0",
+           "https://gismaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/MapServer/0",
+           "https://cmap22.vims.edu/arcgis/rest/services/VirginiaAndBaywide/VirginiaParcelsAndTables/MapServer/0"],
     "IN": ["https://gisdata.in.gov/server/rest/services/Hosted/Parcel_Boundaries_of_Indiana_Current/FeatureServer/0"],
     "NC": ["https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1"],
     "TN": ["https://tnmap.tn.gov/arcgis/rest/services/CADASTRAL/STATEWIDE_PARCELS_WEB_MERCATOR/MapServer/0"],
@@ -172,7 +174,7 @@ def query_parcel(layer, lon, lat):
     return None, "no parcel at the point"
 
 
-_good, _bad = {}, set()
+_good, _bad = {}, {}
 def find_parcel(s):
     st, co = s["state"], s["county"]
     lat, lon = float(s["lat"]), float(s["lon"])
@@ -184,18 +186,21 @@ def find_parcel(s):
         for u in agol(st, co):
             yield from polygon_layers(u, co)
     for l in cands():
-        if l in seen or len(seen) >= 12 or l in _bad:
+        if l in seen or len(seen) >= 12 or _bad.get(l, 0) >= 3:
             continue
         seen.add(l)
         g, how = query_parcel(l, lon, lat)
         tried.append(f"{l} -> {how if g is None else 'ok'}")
+        if g is not None and g.area * (111320 * math.cos(math.radians(lat))) * 110540 > 400_000:
+            tried[-1] = f"{l} -> parcel over 100 acres, skipped"
+            continue
         if g is not None:
             _good.setdefault((st, co), [])
             if l not in _good[(st, co)]:
                 _good[(st, co)].insert(0, l)
             return g, how, l, tried
         if how != "no parcel at the point":
-            _bad.add(l)       # broken layer: skip it for the other sites
+            _bad[l] = _bad.get(l, 0) + 1     # broken layer: skip it after 3 failures
     return None, "", "", tried
 
 
@@ -381,13 +386,16 @@ def main(src, out):
                      G if G is not None else Polygon(), u_green if u_green is not None else Polygon(), u_park, u_open)
             except Exception as e:
                 log(f"  picture failed: {e}")
+            if len(tried) > 1:
+                log("  tried: " + " ; ".join(tried)[:700])
             log(f"{i+1}/{len(sites)} {s['site_id']} {s['county']}: parcel {rec['parcel_sqft']} sqft ({how}), "
                 f"bldg {rec['building_sqft']}, park {rec['parking_sqft']}, green {rec['green_sqft']} | usable green "
                 f"{rec['largest_green_sqft']} open {rec['largest_open_sqft']} parking {rec['largest_parking_sqft']} "
                 f"[parcel {ts - tq:.0f}s, overture {tp - ts:.0f}s, naip {tn - tp:.0f}s]")
         except Exception as e:
-            rec["note"] = f"error: {e}"[:150]
-            log(f"{i+1}/{len(sites)} {s['site_id']}: ERROR {e}")
+            import traceback
+            rec["note"] = f"error: {e!r}"[:150]
+            log(f"{i+1}/{len(sites)} {s['site_id']}: ERROR {e!r}\n{traceback.format_exc()[-600:]}")
         rows.append(rec)
         if (i + 1) % 25 == 0:
             save(out, rows)
