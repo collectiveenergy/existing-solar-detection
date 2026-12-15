@@ -99,12 +99,17 @@ def polygon_layers(url, county):
     if re.search(r"/\d+$", url):
         _layers[url] = [url]      # a numbered layer: let the query tell whether it works
         return _layers[url]
+    if re.search(r"build|footprint|zoning|flood|address|classif|land_?use", url.rsplit("/", 2)[-2], re.I):
+        _layers[url] = []
+        return []
     j = get(url)
     lays = [(l.get("name", ""), f"{url}/{l['id']}") for l in (j.get("layers") or [])
             if l.get("geometryType") in (None, "esriGeometryPolygon") and not l.get("subLayerIds")]
     c = norm(county)
-    named = [u for n, u in lays if c and c in n.lower()]
-    _layers[url] = named[:2] or [u for n, u in lays if re.search(r"parcel|tax|cadast|propert", n, re.I)][:3]
+    NOT = r"build|footprint|zon|flood|address|struct|classif|land ?use|sale|subdiv|lot ?line|dimension|annotation|label|easement|hydro|soil"
+    ok = [(n, u) for n, u in lays if re.search(r"parcel|tax|cadast|propert", n + " " + url, re.I) and not re.search(NOT, n + " " + url.rsplit("/", 2)[-2], re.I)]
+    named = [u for n, u in ok if c and c in n.lower()]
+    _layers[url] = (named or [u for n, u in ok])[:3]
     return _layers[url]
 
 
@@ -152,7 +157,7 @@ def query_parcel(layer, lon, lat):
     """(parcel geometry lon/lat, how) or (None, error)."""
     for dist, how in ((None, "parcel under the point"), (NEAR_M, f"nearest parcel within {NEAR_M} m")):
         p = dict(geometry=f"{lon},{lat}", geometryType="esriGeometryPoint", inSR=4326, outSR=4326,
-                 spatialRel="esriSpatialRelIntersects", outFields="OBJECTID", returnGeometry="true")
+                 spatialRel="esriSpatialRelIntersects", returnGeometry="true")
         if dist:
             p.update(distance=dist, units="esriSRUnit_Meter")
         j = get(f"{layer}/query", **p)
@@ -298,7 +303,7 @@ def largest_piece(g):
     return max(parts, key=lambda p: p.area) if parts else Polygon()
 
 
-def draw(path, sid, name, parcel, blds, park, green, usable, park_use):
+def draw(path, sid, name, parcel, blds, park, green, usable, park_use, open_use):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -315,9 +320,10 @@ def draw(path, sid, name, parcel, blds, park, green, usable, park_use):
     fill(green, facecolor="#cde8c4", edgecolor="none")
     fill(park_use, facecolor="#7a6bc4", edgecolor="none", alpha=0.8)
     fill(usable, facecolor="#2e8b3e", edgecolor="none", alpha=0.85)
+    fill(open_use, facecolor="none", edgecolor="#1b5e20", lw=1.2, linestyle="--")
     ax.set_aspect("equal"); ax.axis("off")
     ax.set_title(f"{name[:48]}\nparcel black, buildings grey, parking lilac, green ground light green;\n"
-                 f"largest usable piece: dark green (outside parking), purple (in parking)", fontsize=6)
+                 f"largest usable piece: dark green = unpaved, dashed = any surface outside parking, purple = in parking", fontsize=6)
     fig.savefig(path, bbox_inches="tight"); plt.close(fig)
 
 
@@ -367,11 +373,12 @@ def main(src, out):
                        largest_green_sqft=round(u_green.area * SQFT) if u_green is not None else "",
                        largest_open_sqft=round(u_open.area * SQFT), largest_parking_sqft=round(u_park.area * SQFT),
                        naip_date=gdate if gr is not None else "",
-                       note=(park_note + ("" if gr is not None else f"{gdate}; ")).strip("; "))
+                       note=(park_note + ("" if gr is not None else f"{gdate}; ")
+                             + ("large parcel (over 10 acres): likely a campus or shopping center; " if P.area > 40_469 else "")).strip("; "))
             try:
                 to_ll = Transformer.from_crs(f"+proj=aeqd +lat_0={lat} +lon_0={lon} +datum=WGS84 +units=m", "EPSG:4326", always_xy=True)
                 draw(f"{CHIPS}/{s['site_id']}.png", s["site_id"], s["site_name"], P, B, PK,
-                     G if G is not None else Polygon(), u_green if u_green is not None and not u_green.is_empty else u_open, u_park)
+                     G if G is not None else Polygon(), u_green if u_green is not None else Polygon(), u_park, u_open)
             except Exception as e:
                 log(f"  picture failed: {e}")
             log(f"{i+1}/{len(sites)} {s['site_id']} {s['county']}: parcel {rec['parcel_sqft']} sqft ({how}), "
