@@ -1,0 +1,402 @@
+"""Outdoor room for a battery on each site's parcel.
+
+    python battery_space.py sites/<sites>.csv results/<out>.csv
+
+For each site (site_id, site_name, address, lat, lon, state, county):
+  1. Parcel outline: the parcel polygon under the site point from a county or statewide ArcGIS parcel layer
+     (known layers first, then an ArcGIS Online search for the county). Nearest parcel within 30 m if the
+     point falls in a street.
+  2. Buildings: every Overture building touching the parcel.
+  3. Parking: OpenStreetMap parking lots (amenity=parking areas) and service roads/driveways (3 m each side).
+  4. Unpaved ground: newest USDA NAIP aerial photo (Planetary Computer); a pixel counts as green
+     (lawn, landscaping, trees) when NDVI >= GREEN_NDVI.
+Then keeps CLEAR_M clear of every building and of the lot line (IFC 1207.8.3 / NFPA 855 default separation for
+outdoor battery systems; barriers can shorten it, so this is on the cautious side), drops strips narrower than
+MIN_WIDTH_M, and reports the largest single usable piece of ground:
+  largest_green_sqft    unpaved, outside mapped parking
+  largest_open_sqft     any surface outside mapped parking (green + unmapped paving such as service yards)
+  largest_parking_sqft  inside mapped parking (the fallback: the battery takes parking spaces)
+A picture per site goes to results/chips/space/<site_id>.png.
+"""
+import csv, io, json, math, os, re, sys, time, urllib.request
+import numpy as np
+import requests
+import shapely
+from shapely.geometry import Point, Polygon, LineString, box, mapping
+from shapely.ops import unary_union
+from pyproj import Transformer
+
+CLEAR_M = 3.048        # 10 ft from buildings and the lot line
+MIN_WIDTH_M = 3.048    # usable ground must be at least 10 ft wide
+SERVICE_HALF_M = 3.0   # half-width of a driveway / parking aisle
+GREEN_NDVI = 0.15
+NEAR_M = 30
+SQFT = 10.7639
+CHIPS = "results/chips/space"
+t0 = time.time()
+S = requests.Session()
+S.headers["User-Agent"] = "Mozilla/5.0 (parcel research)"
+STATE = {"VA": "Virginia", "IN": "Indiana", "IL": "Illinois", "TN": "Tennessee", "OH": "Ohio", "WV": "West Virginia",
+         "NC": "North Carolina", "KY": "Kentucky"}
+
+KNOWN = {
+    ("VA", "Fairfax County"): ["https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1"],
+    ("IL", "Will County"): ["https://gis.willcountyillinois.com/server/rest/services/Basemap/Parcels_20/MapServer/0"],
+    ("IL", "Cook County"): ["https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44",
+                            "https://gis12.cookcountyil.gov/arcgis/rest/services/cookVwrDynmc/MapServer/44"],
+    ("IN", "Allen County"): ["https://gis.acimap.us/arcgis/rest/services/Parcel_Owner/FeatureServer/1"],
+    ("VA", "Roanoke City"): ["https://gis03.roanokeva.gov/arcgis/rest/services/Public/Parcels/FeatureServer/0"],
+    ("VA", "Danville City"): ["https://gis.danvilleva.gov/arcgis/rest/services/MapInsightsTest/MapServer/5"],
+    ("VA", "Prince William County"): ["https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0"],
+}
+STATEWIDE = {
+    "VA": ["https://cmap22.vims.edu/arcgis/rest/services/VirginiaParcelsAndTables/MapServer/0"],
+    "IN": ["https://gisdata.in.gov/server/rest/services/Hosted/Parcel_Boundaries_of_Indiana_Current/FeatureServer/0"],
+    "NC": ["https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1"],
+    "TN": ["https://tnmap.tn.gov/arcgis/rest/services/CADASTRAL/STATEWIDE_PARCELS_WEB_MERCATOR/MapServer/0"],
+    "WV": ["https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels_WebMerc/MapServer/0"],
+    "IL": ["https://maps.isgs.illinois.edu/arcgis/rest/services/IL_Parcels/Illinois_Parcels_Database/MapServer"],
+}
+
+
+def log(msg):
+    print(f"[{time.time() - t0:6.0f}s] {msg}", flush=True)
+
+
+def get(url, timeout=45, **p):
+    p.setdefault("f", "json")
+    err = ""
+    for _ in range(3):
+        try:
+            return S.get(url, params=p, timeout=timeout).json()
+        except Exception as e:
+            err = str(e); time.sleep(2)
+    return {"_error": err}
+
+
+# ---------------------------------------------------------------- parcel layers
+def norm(c):
+    return re.sub(r"\b(county|city)\b", "", c, flags=re.I).replace(".", "").strip().lower()
+
+
+_layers = {}
+def polygon_layers(url, county):
+    """Service or layer URL -> parcel polygon layer URLs."""
+    if url in _layers:
+        return _layers[url]
+    if re.search(r"/\d+$", url):
+        j = get(url)
+        _layers[url] = [url] if j.get("geometryType") in (None, "esriGeometryPolygon") and "error" not in j else []
+        return _layers[url]
+    j = get(url)
+    lays = [(l.get("name", ""), f"{url}/{l['id']}") for l in (j.get("layers") or [])
+            if l.get("geometryType") in (None, "esriGeometryPolygon") and not l.get("subLayerIds")]
+    c = norm(county)
+    named = [u for n, u in lays if c and c in n.lower()]
+    _layers[url] = named[:2] or [u for n, u in lays if re.search(r"parcel|tax|cadast|propert", n, re.I)][:3]
+    return _layers[url]
+
+
+_search = {}
+def agol(state, county):
+    key = (state, county)
+    if key in _search:
+        return _search[key]
+    c = norm(county)
+    urls = []
+    for t in (f"parcels {county} {STATE[state]}", f"tax parcels {county} {STATE[state]}"):
+        j = get("https://www.arcgis.com/sharing/rest/search",
+                q=t + ' AND (type:"Feature Service" OR type:"Map Service")', num=20)
+        for it in j.get("results") or []:
+            txt = (it.get("title", "") + " " + (it.get("snippet") or "") + " " + " ".join(it.get("tags") or [])).lower()
+            if c in txt and re.search(r"parcel|tax|propert|cadast", txt) and it.get("url") and it["url"] not in urls:
+                urls.append(it["url"])
+    _search[key] = urls[:6]
+    log(f"search {state} {county}: {len(urls)} services")
+    return _search[key]
+
+
+def esri_to_shapely(g):
+    """Esri polygon JSON (lon/lat) -> shapely (outer rings clockwise, holes counter-clockwise)."""
+    if not g or not g.get("rings"):
+        return None
+    outer, holes = [], []
+    for r in g["rings"]:
+        if len(r) < 4:
+            continue
+        p = Polygon(r)
+        if not p.is_valid:
+            p = shapely.make_valid(p)
+        a = sum((r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1]) for i in range(len(r) - 1))
+        (outer if a < 0 else holes).append(p)
+    if not outer:
+        outer, holes = holes, []
+    g = unary_union(outer)
+    if holes:
+        g = g.difference(unary_union(holes))
+    return g if not g.is_empty else None
+
+
+def query_parcel(layer, lon, lat):
+    """(parcel geometry lon/lat, how) or (None, error)."""
+    for dist, how in ((None, "parcel under the point"), (NEAR_M, f"nearest parcel within {NEAR_M} m")):
+        p = dict(geometry=f"{lon},{lat}", geometryType="esriGeometryPoint", inSR=4326, outSR=4326,
+                 spatialRel="esriSpatialRelIntersects", outFields="OBJECTID", returnGeometry="true")
+        if dist:
+            p.update(distance=dist, units="esriSRUnit_Meter")
+        j = get(f"{layer}/query", **p)
+        if "error" in j or "_error" in j:
+            return None, str(j.get("error") or j.get("_error"))[:120]
+        gs = [esri_to_shapely(f.get("geometry")) for f in j.get("features") or []]
+        gs = [g for g in gs if g is not None]
+        if gs:
+            pt = Point(lon, lat)
+            gs.sort(key=lambda g: (not g.contains(pt), g.distance(pt), g.area))
+            return gs[0], how
+    return None, "no parcel at the point"
+
+
+_good = {}
+def find_parcel(s):
+    st, co = s["state"], s["county"]
+    lat, lon = float(s["lat"]), float(s["lon"])
+    cands = list(_good.get((st, co), []))
+    for u in KNOWN.get((st, co), []) + STATEWIDE.get(st, []) + agol(st, co):
+        for l in polygon_layers(u, co):
+            if l not in cands:
+                cands.append(l)
+    tried = []
+    for l in cands[:10]:
+        g, how = query_parcel(l, lon, lat)
+        tried.append(f"{l} -> {how if g is None else 'ok'}")
+        if g is not None:
+            _good.setdefault((st, co), [])
+            if l not in _good[(st, co)]:
+                _good[(st, co)].insert(0, l)
+            return g, how, l, tried
+    return None, "", "", tried
+
+
+# ---------------------------------------------------------------- Overture buildings
+def overture():
+    import duckdb, pandas as pd
+    with urllib.request.urlopen("https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/"
+                                "?list-type=2&prefix=release/&delimiter=/", timeout=60) as r:
+        rel = sorted(re.findall(r"<Prefix>release/([^/<]+)/</Prefix>", r.read().decode()))[-1]
+    con = duckdb.connect()
+    for q in ["INSTALL httpfs", "LOAD httpfs", "SET s3_region='us-west-2'", "SET enable_object_cache=true",
+              "SET enable_geoparquet_conversion=false"]:
+        try:
+            con.execute(q)
+        except duckdb.Error:
+            pass
+    files = [f for (f,) in con.execute(
+        f"SELECT file FROM glob('s3://overturemaps-us-west-2/release/{rel}/theme=buildings/type=building/*')").fetchall()]
+    meta = con.execute(f"SELECT file_name, path_in_schema, stats_min, stats_max FROM parquet_metadata({files!r})").df()
+    meta["col"] = meta.path_in_schema.str.replace(" ", "")
+    ext = {}
+    for f, g in meta[meta.col.isin(["bbox,xmin", "bbox,xmax", "bbox,ymin", "bbox,ymax"])].groupby("file_name"):
+        v = lambda c, s: pd.to_numeric(g.loc[g.col == c, s], errors="coerce")
+        ext[f] = (v("bbox,xmin", "stats_min").min(), v("bbox,xmax", "stats_max").max(),
+                  v("bbox,ymin", "stats_min").min(), v("bbox,ymax", "stats_max").max())
+    log(f"Overture {rel}: {len(files)} building files")
+
+    def buildings(bounds):
+        x0, y0, x1, y1 = bounds
+        cand = [f for f, (a0, a1, b0, b1) in ext.items() if a0 <= x1 and a1 >= x0 and b0 <= y1 and b1 >= y0]
+        if not cand:
+            return []
+        rows = con.execute(f"""SELECT geometry FROM read_parquet({cand!r})
+                 WHERE bbox.xmin < {x1} AND bbox.xmax > {x0} AND bbox.ymin < {y1} AND bbox.ymax > {y0}""").fetchall()
+        out = []
+        for (g,) in rows:
+            try:
+                out.append(shapely.from_wkb(bytes(g)))
+            except Exception:
+                pass
+        return out
+    return buildings
+
+
+# ---------------------------------------------------------------- OSM parking
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+def osm_parking(bounds):
+    """(parking areas, service-road lines) in lon/lat, or (None, None) on failure."""
+    x0, y0, x1, y1 = bounds
+    bb = f"{y0},{x0},{y1},{x1}"
+    q = f"""[out:json][timeout:60];
+(way["amenity"="parking"]({bb}); relation["amenity"="parking"]({bb});
+ way["highway"="service"]({bb}); way["area:highway"]({bb}); way["landuse"="garages"]({bb}););
+out geom;"""
+    for ep in OVERPASS * 2:
+        try:
+            r = S.post(ep, data={"data": q}, timeout=90)
+            if r.status_code == 200:
+                els = r.json().get("elements", [])
+                break
+        except Exception:
+            pass
+        time.sleep(5)
+    else:
+        return None, None
+    areas, lines = [], []
+    for e in els:
+        t = e.get("tags", {})
+        if e["type"] == "way" and e.get("geometry"):
+            pts = [(p["lon"], p["lat"]) for p in e["geometry"]]
+            if t.get("highway") == "service" and not t.get("area") == "yes":
+                if len(pts) >= 2:
+                    lines.append(LineString(pts))
+            elif len(pts) >= 4 and pts[0] == pts[-1]:
+                areas.append(shapely.make_valid(Polygon(pts)))
+        elif e["type"] == "relation":
+            outer = [Polygon([(p["lon"], p["lat"]) for p in m["geometry"]]) for m in e.get("members", [])
+                     if m.get("role") == "outer" and m.get("geometry") and len(m["geometry"]) >= 4]
+            areas += [shapely.make_valid(p) for p in outer]
+    time.sleep(1)
+    return areas, lines
+
+
+# ---------------------------------------------------------------- NAIP green ground
+_cat = None
+def naip_green(geom_ll):
+    """(green polygons lon/lat, photo date) or (None, reason)."""
+    global _cat
+    import planetary_computer, rasterio
+    from rasterio import features
+    from rasterio.windows import from_bounds
+    from pystac_client import Client
+    if _cat is None:
+        _cat = Client.open("https://planetarycomputer.microsoft.com/api/stac/v1")
+    items = sorted(_cat.search(collections=["naip"], intersects=mapping(geom_ll.envelope)).items(),
+                   key=lambda it: it.datetime, reverse=True)
+    for it in items[:4]:
+        try:
+            with rasterio.open(planetary_computer.sign(it.assets["image"].href)) as src:
+                to_r = Transformer.from_crs("EPSG:4326", src.crs, always_xy=True).transform
+                g = shapely.transform(geom_ll, lambda c: np.column_stack(to_r(c[:, 0], c[:, 1])))
+                x0, y0, x1, y1 = g.buffer(5).bounds
+                sb = src.bounds
+                if x0 < sb.left or x1 > sb.right or y0 < sb.bottom or y1 > sb.top or src.count < 4:
+                    continue
+                win = from_bounds(x0, y0, x1, y1, src.transform).round_offsets().round_lengths()
+                r, nir = src.read([1, 4], window=win).astype("float32")
+                tr = src.window_transform(win)
+                ndvi = (nir - r) / np.maximum(nir + r, 1)
+                mask = (ndvi >= GREEN_NDVI).astype("uint8")
+                polys = [shapely.geometry.shape(p) for p, v in features.shapes(mask, mask=mask.astype(bool), transform=tr) if v == 1]
+                to_ll = Transformer.from_crs(src.crs, "EPSG:4326", always_xy=True).transform
+                gr = unary_union(polys) if polys else Polygon()
+                gr = shapely.transform(gr, lambda c: np.column_stack(to_ll(c[:, 0], c[:, 1])))
+                return gr, it.datetime.date().isoformat()
+        except Exception as e:
+            log(f"  NAIP read failed {it.id}: {e}")
+    return None, "no NAIP photo"
+
+
+# ---------------------------------------------------------------- geometry
+def largest_piece(g):
+    """Largest single piece at least MIN_WIDTH_M wide (morphological opening)."""
+    if g is None or g.is_empty:
+        return Polygon()
+    o = g.buffer(-MIN_WIDTH_M / 2, join_style="mitre").buffer(MIN_WIDTH_M / 2, join_style="mitre")
+    parts = list(getattr(o, "geoms", [o]))
+    parts = [p for p in parts if p.area > 0]
+    return max(parts, key=lambda p: p.area) if parts else Polygon()
+
+
+def draw(path, sid, name, parcel, blds, park, green, usable, park_use):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, ax = plt.subplots(figsize=(5, 5), dpi=110)
+    def fill(g, **kw):
+        for p in getattr(g, "geoms", [g]):
+            if p.is_empty or p.geom_type != "Polygon":
+                continue
+            x, y = p.exterior.xy
+            ax.fill(x, y, **kw)
+    fill(parcel, facecolor="none", edgecolor="black", lw=1.5)
+    fill(blds, facecolor="#999999", edgecolor="#555555", lw=0.5)
+    fill(park, facecolor="#cfc8e8", edgecolor="none")
+    fill(green, facecolor="#cde8c4", edgecolor="none")
+    fill(park_use, facecolor="#7a6bc4", edgecolor="none", alpha=0.8)
+    fill(usable, facecolor="#2e8b3e", edgecolor="none", alpha=0.85)
+    ax.set_aspect("equal"); ax.axis("off")
+    ax.set_title(f"{name[:48]}\nparcel black, buildings grey, parking lilac, green ground light green;\n"
+                 f"largest usable piece: dark green (outside parking), purple (in parking)", fontsize=6)
+    fig.savefig(path, bbox_inches="tight"); plt.close(fig)
+
+
+def main(src, out):
+    sites = list(csv.DictReader(open(src)))
+    os.makedirs(CHIPS, exist_ok=True)
+    buildings = overture()
+    rows = []
+    for i, s in enumerate(sites):
+        lat, lon = float(s["lat"]), float(s["lon"])
+        rec = {"site_id": s["site_id"], "parcel_how": "", "parcel_source": "", "parcel_sqft": "", "buildings_on_parcel": "",
+               "building_sqft": "", "parking_sqft": "", "green_sqft": "", "largest_green_sqft": "",
+               "largest_open_sqft": "", "largest_parking_sqft": "", "naip_date": "", "note": ""}
+        try:
+            parcel, how, layer, tried = find_parcel(s)
+            if parcel is None:
+                rec["note"] = "no parcel outline found"
+                log(f"{i+1}/{len(sites)} {s['site_id']} {s['state']} {s['county']}: no parcel | " + " ; ".join(tried[:4]))
+                rows.append(rec); continue
+            to_m = Transformer.from_crs("EPSG:4326", f"+proj=aeqd +lat_0={lat} +lon_0={lon} +datum=WGS84 +units=m", always_xy=True).transform
+            M = lambda g: shapely.transform(g, lambda c: np.column_stack(to_m(c[:, 0], c[:, 1])))
+            P = M(parcel)
+            if P.area > 400_000:     # ~100 acres: a campus or a mismatched layer; too big to reason about
+                rec.update(parcel_how=how, parcel_source=layer, parcel_sqft=round(P.area * SQFT), note="parcel over 100 acres: check")
+                rows.append(rec); continue
+            bb = parcel.buffer(0.0003).bounds
+            bl = [b for b in buildings(bb) if b.intersects(parcel)]
+            B = unary_union([M(b) for b in bl]) if bl else Polygon()
+            areas, lines = osm_parking(bb)
+            park_note = "" if areas is not None else "parking data unavailable; "
+            PK = unary_union([M(a) for a in (areas or [])] + [M(l).buffer(SERVICE_HALF_M) for l in (lines or [])]) if (areas or lines) else Polygon()
+            PK = PK.intersection(P).difference(B)
+            gr, gdate = naip_green(parcel)
+            G = M(gr).intersection(P).difference(B).difference(PK) if gr is not None else None
+            base = P.buffer(-CLEAR_M).difference(B.buffer(CLEAR_M)) if not B.is_empty else P.buffer(-CLEAR_M)
+            open_np = base.difference(PK)
+            u_open = largest_piece(open_np)
+            u_green = largest_piece(open_np.intersection(G)) if G is not None else None
+            u_park = largest_piece(base.intersection(PK))
+            rec.update(parcel_how=how, parcel_source=layer, parcel_sqft=round(P.area * SQFT), buildings_on_parcel=len(bl),
+                       building_sqft=round(B.intersection(P).area * SQFT), parking_sqft=round(PK.area * SQFT),
+                       green_sqft=round(G.area * SQFT) if G is not None else "",
+                       largest_green_sqft=round(u_green.area * SQFT) if u_green is not None else "",
+                       largest_open_sqft=round(u_open.area * SQFT), largest_parking_sqft=round(u_park.area * SQFT),
+                       naip_date=gdate if gr is not None else "",
+                       note=(park_note + ("" if gr is not None else f"{gdate}; ")).strip("; "))
+            try:
+                to_ll = Transformer.from_crs(f"+proj=aeqd +lat_0={lat} +lon_0={lon} +datum=WGS84 +units=m", "EPSG:4326", always_xy=True)
+                draw(f"{CHIPS}/{s['site_id']}.png", s["site_id"], s["site_name"], P, B, PK,
+                     G if G is not None else Polygon(), u_green if u_green is not None and not u_green.is_empty else u_open, u_park)
+            except Exception as e:
+                log(f"  picture failed: {e}")
+            log(f"{i+1}/{len(sites)} {s['site_id']} {s['county']}: parcel {rec['parcel_sqft']} sqft ({how}), "
+                f"bldg {rec['building_sqft']}, park {rec['parking_sqft']}, green {rec['green_sqft']} | usable green "
+                f"{rec['largest_green_sqft']} open {rec['largest_open_sqft']} parking {rec['largest_parking_sqft']}")
+        except Exception as e:
+            rec["note"] = f"error: {e}"[:150]
+            log(f"{i+1}/{len(sites)} {s['site_id']}: ERROR {e}")
+        rows.append(rec)
+        if (i + 1) % 25 == 0:
+            save(out, rows)
+    save(out, rows)
+    for k, v in _good.items():
+        log(f"LAYER {k}: {v}")
+    n = sum(1 for r in rows if r["parcel_sqft"] != "")
+    log(f"saved {out}: {len(rows)} sites, parcel found {n}")
+
+
+def save(out, rows):
+    with open(out, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

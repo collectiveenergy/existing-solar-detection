@@ -1,0 +1,26 @@
+name: Outdoor battery space (parcel, buildings, parking, NAIP)
+on:
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: sites CSV
+        default: sites/voltus_pjm_space.csv
+      out:
+        description: output CSV
+        default: results/voltus_pjm_space.csv
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests duckdb pandas "shapely>=2.1" pyproj rasterio pystac-client planetary-computer matplotlib "numpy<2.2"
+      - run: python -u battery_space.py "${{ inputs.sites }}" "${{ inputs.out }}"
+      - if: always()
+        run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add results/ && git commit -m "Battery space results" && git pull --rebase && git push || true
