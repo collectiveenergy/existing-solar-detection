@@ -1,0 +1,6 @@
+site_id,parcel_how,parcel_source,parcel_sqft,buildings_on_parcel,building_sqft,parking_sqft,green_sqft,largest_green_sqft,largest_open_sqft,largest_parking_sqft,naip_date,note
+BPS-H80-019327,,,,,,,,,,,,no parcel outline found
+BPS-H80-024806,,,,,,,,,,,,no parcel outline found
+BPS-H80-014388,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,16607,3,13529,0,29,0,0,0,2025-09-14,parking data unavailable
+BPS-H80-008867,,,,,,,,,,,,no parcel outline found
+BPS-H80-013007,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,367914,1,212239,0,29339,2307,113821,0,2025-08-03,parking data unavailable
