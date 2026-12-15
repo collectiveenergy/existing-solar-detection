@@ -7,7 +7,8 @@ For each site (site_id, site_name, address, lat, lon, state, county):
      (known layers first, then an ArcGIS Online search for the county). Nearest parcel within 30 m if the
      point falls in a street.
   2. Buildings: every Overture building touching the parcel.
-  3. Parking: OpenStreetMap parking lots (amenity=parking areas) and service roads/driveways (3 m each side).
+  3. Parking: Overture parking lots (from OpenStreetMap amenity=parking) and service roads, driveways and parking
+     aisles (3 m each side).
   4. Unpaved ground: newest USDA NAIP aerial photo (Planetary Computer); a pixel counts as green
      (lawn, landscaping, trees) when NDVI >= GREEN_NDVI.
 Then keeps CLEAR_M clear of every building and of the lot line (IFC 1207.8.3 / NFPA 855 default separation for
@@ -40,10 +41,19 @@ STATE = {"VA": "Virginia", "IN": "Indiana", "IL": "Illinois", "TN": "Tennessee",
          "NC": "North Carolina", "KY": "Kentucky"}
 
 KNOWN = {
-    ("VA", "Fairfax County"): ["https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1"],
+    ("VA", "Fairfax County"): ["https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1",
+                               "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Parcels/FeatureServer/0"],
+    ("VA", "Fairfax City"): ["https://services1.arcgis.com/ue5fMdTkPeHLCobS/arcgis/rest/services/Fairfax_City_Parcels/FeatureServer/0"],
+    ("VA", "Alexandria City"): ["https://maps.alexandriava.gov/arcgis/rest/services/alxLandWm/MapServer/1"],
+    ("VA", "Norfolk City"): ["https://gisshare.norfolk.gov/pubserver/rest/services/OpenData/Parcels/MapServer/1"],
+    ("OH", "Franklin County"): ["https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0"],
+    ("IL", "DuPage County"): ["https://gis.dupageco.org/arcgis/rest/services/DuPage_County_IL/ParcelsWithRealEstateCC/FeatureServer/0"],
+    ("IL", "Lake County"): ["https://maps.lakecountyil.gov/arcgis/rest/services/CCAO/TaxParcelViewerPro/MapServer/6"],
+    ("IL", "Winnebago County"): ["https://rockgis.rockfordil.gov/arcgissvr/rest/services/Parcel_Ownership/MapServer/0"],
+    ("IN", "St. Joseph County"): ["https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0"],
     ("IL", "Will County"): ["https://gis.willcountyillinois.com/server/rest/services/Basemap/Parcels_20/MapServer/0"],
     ("IL", "Cook County"): ["https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44",
-                            "https://gis12.cookcountyil.gov/arcgis/rest/services/cookVwrDynmc/MapServer/44"],
+                            "https://gis.cookcountyil.gov/hosting/rest/services/Hosted/Parcel/FeatureServer/0"],
     ("IN", "Allen County"): ["https://gis.acimap.us/arcgis/rest/services/Parcel_Owner/FeatureServer/1"],
     ("VA", "Roanoke City"): ["https://gis03.roanokeva.gov/arcgis/rest/services/Public/Parcels/FeatureServer/0"],
     ("VA", "Danville City"): ["https://gis.danvilleva.gov/arcgis/rest/services/MapInsightsTest/MapServer/5"],
@@ -54,7 +64,9 @@ STATEWIDE = {
     "IN": ["https://gisdata.in.gov/server/rest/services/Hosted/Parcel_Boundaries_of_Indiana_Current/FeatureServer/0"],
     "NC": ["https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1"],
     "TN": ["https://tnmap.tn.gov/arcgis/rest/services/CADASTRAL/STATEWIDE_PARCELS_WEB_MERCATOR/MapServer/0"],
-    "WV": ["https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels_WebMerc/MapServer/0"],
+    "WV": ["https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0",
+           "https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels_WebMerc/MapServer/0"],
+    "OH": ["https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4"],
     "IL": ["https://maps.isgs.illinois.edu/arcgis/rest/services/IL_Parcels/Illinois_Parcels_Database/MapServer"],
 }
 
@@ -85,8 +97,7 @@ def polygon_layers(url, county):
     if url in _layers:
         return _layers[url]
     if re.search(r"/\d+$", url):
-        j = get(url)
-        _layers[url] = [url] if j.get("geometryType") in (None, "esriGeometryPolygon") and "error" not in j else []
+        _layers[url] = [url]      # a numbered layer: let the query tell whether it works
         return _layers[url]
     j = get(url)
     lays = [(l.get("name", ""), f"{url}/{l['id']}") for l in (j.get("layers") or [])
@@ -156,17 +167,21 @@ def query_parcel(layer, lon, lat):
     return None, "no parcel at the point"
 
 
-_good = {}
+_good, _bad = {}, set()
 def find_parcel(s):
     st, co = s["state"], s["county"]
     lat, lon = float(s["lat"]), float(s["lon"])
-    cands = list(_good.get((st, co), []))
-    for u in KNOWN.get((st, co), []) + STATEWIDE.get(st, []) + agol(st, co):
-        for l in polygon_layers(u, co):
-            if l not in cands:
-                cands.append(l)
-    tried = []
-    for l in cands[:10]:
+    tried, seen = [], set()
+    def cands():
+        yield from _good.get((st, co), [])
+        for u in KNOWN.get((st, co), []) + STATEWIDE.get(st, []):
+            yield from polygon_layers(u, co)
+        for u in agol(st, co):
+            yield from polygon_layers(u, co)
+    for l in cands():
+        if l in seen or len(seen) >= 12 or l in _bad:
+            continue
+        seen.add(l)
         g, how = query_parcel(l, lon, lat)
         tried.append(f"{l} -> {how if g is None else 'ok'}")
         if g is not None:
@@ -174,11 +189,14 @@ def find_parcel(s):
             if l not in _good[(st, co)]:
                 _good[(st, co)].insert(0, l)
             return g, how, l, tried
+        if how != "no parcel at the point":
+            _bad.add(l)       # broken layer: skip it for the other sites
     return None, "", "", tried
 
 
-# ---------------------------------------------------------------- Overture buildings
+# ---------------------------------------------------------------- Overture: buildings, parking, service roads
 def overture():
+    """(buildings(bounds) -> [geom], parking(bounds) -> ([areas], [lines])) from the newest Overture release."""
     import duckdb, pandas as pd
     with urllib.request.urlopen("https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/"
                                 "?list-type=2&prefix=release/&delimiter=/", timeout=60) as r:
@@ -190,71 +208,46 @@ def overture():
             con.execute(q)
         except duckdb.Error:
             pass
-    files = [f for (f,) in con.execute(
-        f"SELECT file FROM glob('s3://overturemaps-us-west-2/release/{rel}/theme=buildings/type=building/*')").fetchall()]
-    meta = con.execute(f"SELECT file_name, path_in_schema, stats_min, stats_max FROM parquet_metadata({files!r})").df()
-    meta["col"] = meta.path_in_schema.str.replace(" ", "")
-    ext = {}
-    for f, g in meta[meta.col.isin(["bbox,xmin", "bbox,xmax", "bbox,ymin", "bbox,ymax"])].groupby("file_name"):
-        v = lambda c, s: pd.to_numeric(g.loc[g.col == c, s], errors="coerce")
-        ext[f] = (v("bbox,xmin", "stats_min").min(), v("bbox,xmax", "stats_max").max(),
-                  v("bbox,ymin", "stats_min").min(), v("bbox,ymax", "stats_max").max())
-    log(f"Overture {rel}: {len(files)} building files")
 
-    def buildings(bounds):
+    def index(theme, typ):
+        files = [f for (f,) in con.execute(
+            f"SELECT file FROM glob('s3://overturemaps-us-west-2/release/{rel}/theme={theme}/type={typ}/*')").fetchall()]
+        meta = con.execute(f"SELECT file_name, path_in_schema, stats_min, stats_max FROM parquet_metadata({files!r})").df()
+        meta["col"] = meta.path_in_schema.str.replace(" ", "")
+        ext = {}
+        for f, g in meta[meta.col.isin(["bbox,xmin", "bbox,xmax", "bbox,ymin", "bbox,ymax"])].groupby("file_name"):
+            v = lambda c, s: pd.to_numeric(g.loc[g.col == c, s], errors="coerce")
+            ext[f] = (v("bbox,xmin", "stats_min").min(), v("bbox,xmax", "stats_max").max(),
+                      v("bbox,ymin", "stats_min").min(), v("bbox,ymax", "stats_max").max())
+        log(f"Overture {rel} {theme}/{typ}: {len(files)} files")
+        return ext
+
+    idx = {k: index(*k) for k in [("buildings", "building"), ("base", "infrastructure"), ("transportation", "segment")]}
+
+    def rows(key, bounds, where=""):
         x0, y0, x1, y1 = bounds
-        cand = [f for f, (a0, a1, b0, b1) in ext.items() if a0 <= x1 and a1 >= x0 and b0 <= y1 and b1 >= y0]
+        cand = [f for f, (a0, a1, b0, b1) in idx[key].items() if a0 <= x1 and a1 >= x0 and b0 <= y1 and b1 >= y0]
         if not cand:
             return []
-        rows = con.execute(f"""SELECT geometry FROM read_parquet({cand!r})
-                 WHERE bbox.xmin < {x1} AND bbox.xmax > {x0} AND bbox.ymin < {y1} AND bbox.ymax > {y0}""").fetchall()
         out = []
-        for (g,) in rows:
+        for (g,) in con.execute(f"""SELECT geometry FROM read_parquet({cand!r})
+                 WHERE bbox.xmin < {x1} AND bbox.xmax > {x0} AND bbox.ymin < {y1} AND bbox.ymax > {y0} {where}""").fetchall():
             try:
                 out.append(shapely.from_wkb(bytes(g)))
             except Exception:
                 pass
         return out
-    return buildings
 
+    def buildings(bounds):
+        return rows(("buildings", "building"), bounds)
 
-# ---------------------------------------------------------------- OSM parking
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
-def osm_parking(bounds):
-    """(parking areas, service-road lines) in lon/lat, or (None, None) on failure."""
-    x0, y0, x1, y1 = bounds
-    bb = f"{y0},{x0},{y1},{x1}"
-    q = f"""[out:json][timeout:60];
-(way["amenity"="parking"]({bb}); relation["amenity"="parking"]({bb});
- way["highway"="service"]({bb}); way["area:highway"]({bb}); way["landuse"="garages"]({bb}););
-out geom;"""
-    for ep in OVERPASS * 2:
-        try:
-            r = S.post(ep, data={"data": q}, timeout=90)
-            if r.status_code == 200:
-                els = r.json().get("elements", [])
-                break
-        except Exception:
-            pass
-        time.sleep(5)
-    else:
-        return None, None
-    areas, lines = [], []
-    for e in els:
-        t = e.get("tags", {})
-        if e["type"] == "way" and e.get("geometry"):
-            pts = [(p["lon"], p["lat"]) for p in e["geometry"]]
-            if t.get("highway") == "service" and not t.get("area") == "yes":
-                if len(pts) >= 2:
-                    lines.append(LineString(pts))
-            elif len(pts) >= 4 and pts[0] == pts[-1]:
-                areas.append(shapely.make_valid(Polygon(pts)))
-        elif e["type"] == "relation":
-            outer = [Polygon([(p["lon"], p["lat"]) for p in m["geometry"]]) for m in e.get("members", [])
-                     if m.get("role") == "outer" and m.get("geometry") and len(m["geometry"]) >= 4]
-            areas += [shapely.make_valid(p) for p in outer]
-    time.sleep(1)
-    return areas, lines
+    def parking(bounds):
+        areas = [g for g in rows(("base", "infrastructure"), bounds, "AND class IN ('parking', 'parking_space')")
+                 if g.geom_type in ("Polygon", "MultiPolygon")]
+        lines = [g for g in rows(("transportation", "segment"), bounds, "AND class = 'service'")
+                 if g.geom_type in ("LineString", "MultiLineString")]
+        return areas, lines
+    return buildings, parking
 
 
 # ---------------------------------------------------------------- NAIP green ground
@@ -331,7 +324,7 @@ def draw(path, sid, name, parcel, blds, park, green, usable, park_use):
 def main(src, out):
     sites = list(csv.DictReader(open(src)))
     os.makedirs(CHIPS, exist_ok=True)
-    buildings = overture()
+    buildings, parking = overture()
     rows = []
     for i, s in enumerate(sites):
         lat, lon = float(s["lat"]), float(s["lon"])
@@ -339,10 +332,11 @@ def main(src, out):
                "building_sqft": "", "parking_sqft": "", "green_sqft": "", "largest_green_sqft": "",
                "largest_open_sqft": "", "largest_parking_sqft": "", "naip_date": "", "note": ""}
         try:
+            tq = time.time()
             parcel, how, layer, tried = find_parcel(s)
             if parcel is None:
                 rec["note"] = "no parcel outline found"
-                log(f"{i+1}/{len(sites)} {s['site_id']} {s['state']} {s['county']}: no parcel | " + " ; ".join(tried[:4]))
+                log(f"{i+1}/{len(sites)} {s['site_id']} {s['state']} {s['county']}: no parcel | " + " ; ".join(tried)[:600])
                 rows.append(rec); continue
             to_m = Transformer.from_crs("EPSG:4326", f"+proj=aeqd +lat_0={lat} +lon_0={lon} +datum=WGS84 +units=m", always_xy=True).transform
             M = lambda g: shapely.transform(g, lambda c: np.column_stack(to_m(c[:, 0], c[:, 1])))
@@ -353,11 +347,14 @@ def main(src, out):
             bb = parcel.buffer(0.0003).bounds
             bl = [b for b in buildings(bb) if b.intersects(parcel)]
             B = unary_union([M(b) for b in bl]) if bl else Polygon()
-            areas, lines = osm_parking(bb)
-            park_note = "" if areas is not None else "parking data unavailable; "
+            ts = time.time()
+            areas, lines = parking(bb)
+            park_note = ""
             PK = unary_union([M(a) for a in (areas or [])] + [M(l).buffer(SERVICE_HALF_M) for l in (lines or [])]) if (areas or lines) else Polygon()
             PK = PK.intersection(P).difference(B)
+            tp = time.time()
             gr, gdate = naip_green(parcel)
+            tn = time.time()
             G = M(gr).intersection(P).difference(B).difference(PK) if gr is not None else None
             base = P.buffer(-CLEAR_M).difference(B.buffer(CLEAR_M)) if not B.is_empty else P.buffer(-CLEAR_M)
             open_np = base.difference(PK)
@@ -379,7 +376,8 @@ def main(src, out):
                 log(f"  picture failed: {e}")
             log(f"{i+1}/{len(sites)} {s['site_id']} {s['county']}: parcel {rec['parcel_sqft']} sqft ({how}), "
                 f"bldg {rec['building_sqft']}, park {rec['parking_sqft']}, green {rec['green_sqft']} | usable green "
-                f"{rec['largest_green_sqft']} open {rec['largest_open_sqft']} parking {rec['largest_parking_sqft']}")
+                f"{rec['largest_green_sqft']} open {rec['largest_open_sqft']} parking {rec['largest_parking_sqft']} "
+                f"[parcel {ts - tq:.0f}s, overture {tp - ts:.0f}s, naip {tn - tp:.0f}s]")
         except Exception as e:
             rec["note"] = f"error: {e}"[:150]
             log(f"{i+1}/{len(sites)} {s['site_id']}: ERROR {e}")
