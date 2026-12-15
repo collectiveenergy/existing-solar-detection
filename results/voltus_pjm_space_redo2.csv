@@ -1,0 +1,3 @@
+site_id,parcel_how,parcel_source,parcel_sqft,buildings_on_parcel,building_sqft,parking_sqft,green_sqft,largest_green_sqft,largest_open_sqft,largest_parking_sqft,naip_date,note
+BPS-H80-040272,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,22753,1,10786,4492,5614,2759,2852,1601,2025-08-03,
+BPS-H80-040155,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,107895,1,39245,16962,11527,978,12015,12488,2025-08-03,
