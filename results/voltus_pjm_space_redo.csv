@@ -1,0 +1,59 @@
+site_id,parcel_how,parcel_source,parcel_sqft,buildings_on_parcel,building_sqft,parking_sqft,green_sqft,largest_green_sqft,largest_open_sqft,largest_parking_sqft,naip_date,note
+BPS-H80-008867,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,1182254,14,285993,210627,548271,428753,473163,203836,2025-08-09,large parcel (over 10 acres): likely a campus or shopping center
+BPS-LAL-039574,,,,,,,,,,,,no parcel outline found
+BPS-H80-039616,,,,,,,,,,,,no parcel outline found
+BPS-H80-028160,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,90873,2,72250,3527,0,0,6920,3330,2025-06-24,
+BPS-H80-012953,,,,,,,,,,,,no parcel outline found
+BPS-H80-003572,,,,,,,,,,,,no parcel outline found
+BPS-LAL-040122,,,,,,,,,,,,no parcel outline found
+BPS-H80-008682,,,,,,,,,,,,no parcel outline found
+BPS-H80-018929,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,402021,10,91000,138777,49117,19541,54040,135671,2025-08-03,
+BPS-H80-041185,,,,,,,,,,,,no parcel outline found
+BPS-H80-003071,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,1278142,1,49495,46189,1027827,925627,1022252,45794,2025-06-24,large parcel (over 10 acres): likely a campus or shopping center
+BPS-LAL-035591,,,,,,,,,,,,no parcel outline found
+BPS-H80-019141,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,220925,2,42922,23469,113898,73364,83213,22499,2025-06-21,
+BPS-H80-013112,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,235179,1,30251,114205,63532,49699,64787,107131,2025-08-10,
+BPS-H80-017682,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,315168,1,86525,82195,8137,781,16841,72336,2025-06-20,
+BPS-H80-036570,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,135117,2,65649,2197,23476,11303,24228,1980,2025-08-09,
+BPS-H80-034341,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,20960,1,20896,0,0,0,0,0,2025-08-09,
+BPS-H80-038193,,,,,,,,,,,,no parcel outline found
+BPS-H80-012851,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,354150,2,43754,34440,143965,31980,166104,29949,2025-06-24,
+BPS-H80-027934,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,219466,6,39134,66937,56221,13119,16312,64385,2025-06-20,
+BPS-H80-018872,,,,,,,,,,,,no parcel outline found
+H80CS00840,,,,,,,,,,,,no parcel outline found
+BPS-H80-004669,,,,,,,,,,,,no parcel outline found
+BPS-H80-005834,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,59801,2,24863,9588,4102,428,6695,8216,2025-06-20,
+BPS-H80-042164,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,1693043,4,111360,98418,175978,66578,1283313,92687,2025-06-12,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-014829,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,583012,6,124619,123764,166611,16511,35244,123172,2025-06-20,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-038666,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,224182,1,21366,42111,61321,17866,122325,41206,2025-06-12,
+BPS-LAL-037210,,,,,,,,,,,,no parcel outline found
+BPS-H80-013054,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,104728,1,18753,0,29575,11531,66498,0,2025-04-28,
+BPS-LAL-035951,,,,,,,,,,,,no parcel outline found
+BPS-H80-040016,,,,,,,,,,,,no parcel outline found
+BPS-H80-036654,,,,,,,,,,,,no parcel outline found
+BPS-H80-018300,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,312650,1,16782,0,186197,90084,265959,0,2025-04-29,
+BPS-H80-027911,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,176045,2,31670,27661,62765,15627,25455,26762,2025-06-20,
+BPS-H80-003231,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,126962,2,20089,12522,50355,13906,35870,11454,2025-06-24,
+BPS-H80-017972,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,329770,5,88970,0,19800,969,125628,0,2025-04-17,
+BPS-H80-008368,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,157578,4,38787,79146,12387,1949,5276,73538,2025-06-24,
+BPS-H80-018597,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,912893,3,28809,5200,62821,9440,434482,5000,2025-04-18,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-037826,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,353254,2,15839,58555,184167,104384,122012,58085,2025-04-29,
+BPS-H80-001848,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,53859,1,13522,8158,6384,1441,7964,5633,2025-04-17,
+BPS-H80-040041,,,,,,,,,,,,no parcel outline found
+BPS-H80-010462,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,439274,1,13373,28836,134137,32331,346222,17855,2025-04-18,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-012914,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,93032,1,12934,11028,46882,18019,52396,10168,2025-04-28,
+BPS-LAL-041177,,,,,,,,,,,,no parcel outline found
+BPS-H80-040591,,,,,,,,,,,,no parcel outline found
+BPS-H80-001066,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,331823,3,86484,168452,43785,18426,20285,140482,2025-06-20,
+BPS-H80-007792,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,45642,1,12331,20866,4646,892,1341,17601,2025-06-20,
+BPS-H80-004665,,,,,,,,,,,,no parcel outline found
+BPS-H80-002976,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,40003,1,11874,7722,3671,254,7043,4517,2025-06-20,
+BPS-H80-003497,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,625961,2,14183,39664,541825,506759,526309,37502,2025-04-28,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-035456,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,5595,1,4239,0,132,0,0,0,2025-04-29,
+BPS-H80-021402,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,67260,2,12791,36927,6808,2225,3405,28378,2025-06-23,
+BPS-LAL-040439,,,,,,,,,,,,no parcel outline found
+BPS-H80-040272,,,,,,,,,,,,error: KeyError('')
+BPS-H80-031425,nearest parcel within 30 m,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,127482,1,1111,7350,59270,20714,99783,5628,2025-06-26,
+BPS-LAL-040611,,,,,,,,,,,,no parcel outline found
+BPS-H80-007929,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,77359,4,12063,49631,7036,2560,6943,41196,2025-06-26,
+BPS-H80-040155,,,,,,,,,,,,error: KeyError('')
