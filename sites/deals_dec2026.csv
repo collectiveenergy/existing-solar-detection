@@ -1,0 +1,299 @@
+site_id,site_name,address,state,bphc
+D000,0382 - NEMS - 2633 San Bruno,"2633 San Bruno Ave San Francisco, CA 94134",CA,BPS-H80-031695
+D001,0433 - La Clinica - 1525 Fruitvale,"1525 Fruitvale Avenue, Oakland, CA, USA",CA,BPS-H80-008905
+D002,0410 - Ko'olauloa HC - 56-119 Pualalea,"56-119 Pualalea Street, Kahuku, HI, USA",HI,BPS-H80-007708
+D003,0384 - Lifelong MC - 150 Harbor Way,"150 Harbour Way South, Richmond, CA, USA",CA,BPS-H80-015803
+D004,0263 - Lifelong MC - 2031 Sixth,"837 Addison St, Berkeley CA",CA,BPS-H80-001325
+D005,0429 - La Clinica - 1030 International,"1030 International Boulevard, Oakland, CA, USA",CA,BPS-H80-000255
+D006,0425 - PHN - 200 Prushnok Dr,"200 Prushnok Drive, Punxsutawney, PA, USA",PA,BPS-H80-013624
+D007,0427 - PHN - 30 Pinnacle Dr,"30 Pinnacle Dr, Clarion, PA 16214, USA",PA,BPS-H80-011867
+D008,0426 - PHN - 5594 OH-7,"5594 OH-7, Andover, OH 44003, USA",OH,000
+D009,0352 - Norwalk CHC - 120 Connecticut Ave,"120 Connecticut Ave, Norwalk, CT 06854, USA",CT,BPS-H80-009416
+D010,0370 - PP Great Northwest - 839 S Beretania,"839 South Beretania Street, Honolulu, HI, USA",HI,
+D011,0375 - Kalihi-Palama - 952 N King,"952 North King Street, Honolulu, HI, USA",HI,BPS-H80-000462
+D012,0373 - Kalihi-Palama - 710 N King,"710 North King Street, Honolulu, HI, USA",HI,BPS-H80-018125
+D013,0374 - Kalihi-Palama - 915 N King,"915 North King Street, Honolulu, HI, USA",HI,BPS-H80-001861
+D014,0063 - South Boston - 409 W Broadway,"409 West Broadway, Boston, MA, USA",MA,BPS-H80-000156
+D015,0073 - Codman Square - 450 Washington St,"450 Washington Street, Dorchester, Boston, MA, USA",MA,BPS-H80-022056
+D016,0102 - NOAH Helps - 9015 N 3rd St,"9015 N 3rd St, Phoenix, AZ, USA",AZ,BPS-H80-033606
+D017,0139 - Wesley Community & Health Center - 1625 North 39th Avenue,"1625 North 39th Avenue, Phoenix, AZ, USA",AZ,BPS-H80-015012
+D018,0141 - Osborn Family Health Center - 94-99 Haddon Ave - New Clinic,"1494 Haddon Ave Camden, NJ 08103, USA",NJ,BPS-H80-029608
+D019,0152 - Chinatown Service Center - 726 East Main St,"726 East Main Street, Alhambra, CA, USA",CA,BPS-H80-032251
+D020,0156 - Charles River Community Health - 495 Western Ave,"495 Western Ave, Brighton, Boston, MA 02135, USA",MA,BPS-H80-011369
+D021,0174 - AltaMed - 8627 Atlantic Ave (South Gate),"8627 Atlantic Avenue, South Gate, CA, USA",CA,BPS-H80-030608
+D022,0175 - AltaMed - 1300 S Sunset Ave (West Covina),"1300 S Sunset Ave, West Covina, CA, USA",CA,BPS-H80-030604
+D023,0181 - LBU Clinics - 3111 Sylvan,"3111 Sylvan Avenue, Dallas, TX, USA",TX,BPS-H80-000846
+D024,0182 - LBU Clinics - 4732 W Illinois,"4732 West Illinois Avenue, Dallas, TX, USA",TX,BPS-H80-011346
+D025,0183 - LBU Clinics -  809 Singleton,"809 Singleton Blvd, Dallas, TX 75212",TX,BPS-H80-004865
+D026,0204 - HOPE Clinic 13930 Bellaire Blvd,"13930 Bellaire Blvd Houston, TX 77083, USA",TX,BPS-H80-036272
+D027,0219 - One Community Health OR - 849 Pacific Ave,"849 Pacific Ave, Hood River, OR, USA",OR,BPS-H80-000732
+D028,0220 - One Community Health OR - 1040 Webber,"1040 Webber St, The Dalles, OR 97058",OR,BPS-H80-010144
+D029,0316 - PP NorCal - 2 H Street,"2 H St, San Rafael, CA 94901, USA",CA,
+D030,0222 - Virginia Garcia Wellness Center - 1151 Adair,"1151 North Adair Street, Cornelius, OR, USA",OR,BPS-H80-000991
+D031,0225 - New Horizons HC - 191 E Price Rd,"191 E Price Rd, Brownsville, Texas 78521",TX,BPS-H80-011015
+D032,0226 - Heart of FL - 2553 E Silver Springs,"2553 E Silver Springs Blvd, Ocala, FL 34470, USA",FL,BPS-H80-029787
+D033,0227 - Heart of FL - 5051 SE 110th,"5051 Southeast 110th Street, Belleview, FL 34420, USA",FL,BPS-H80-031605
+D034,0238 - Atlanticare HS - 1401 Atlantic Ave,"1401 Atlantic Ave, Atlantic City, NJ 08401, USA",NJ,BPS-H80-036822
+D035,0304 - Banner Health - 3838 N Campbell Ave,"3838 N Campbell Ave bldg 2, Tucson, AZ 85719, USA",AZ,
+D036,0206 - St Johns CH - 2115 N Wilmington Ave,"2115 N Wilmington Ave, Compton, CA 90222",CA,BPS-H80-003589
+D037,0309 - St Johns CHC - 1500 N Waterman,"1500 N Waterman Ave, San Bernardino, CA 92404, USA",CA,BPS-H80-037881
+D038,0312 - St Johns CHC - Indio - 82025 CA 111,"82025 CA-111, Indio, CA 92201, USA",CA,BPS-H80-039167
+D039,0313 - St Johns CHC - 5717 S Hoover,"5717 S Hoover St, Los Angeles, CA 90037, USA",CA,BPS-H80-002637
+D040,0314 - St Johns CHC - 808 W 58th,"808 W 58th St, Los Angeles, CA 90037, USA",CA,BPS-H80-010069
+D041,0207 - Aszkenazy Development - 601 S Brand,"601 South Brand Boulevard, San Fernando, CA, USA",CA,
+D042,0208 - Aszkenazy Development -  217 N Maclay Ave,"217 North Maclay Avenue, San Fernando, CA, USA",CA,
+D043,0179 - FIRM - 1940 N Fresno,"1940 N Fresno St, Fresno, CA 93703, USA",CA,
+D044,0180 - FIRM - 2630 E Weldon,"2630 E Weldon, Fresno, CA 93703, USA",CA,
+D045,0342 - Brighter Beginnings - 512 W 5th,"512 W 5th St, Antioch, CA, USA",CA,BPS-LAL-031798
+D046,0337 - Brighter Beginnings - 2727 Macdonald Ave,"2727 Macdonald Avenue, Richmond, CA, USA",CA,BPS-LAL-017324
+D047,0327 - Clinica Sierra Vista - 67 Evans Rd,"67 Evans Rd, Wofford Heights, CA 93285, USA",CA,BPS-H80-002513
+D048,0338 - DePaul CHC - 1030 Lesseps,"1030 Lesseps Street, New Orleans, LA, USA",LA,BPS-H80-012080
+D049,0339 - DePaul CHC - 5630 Read Blvd,"5630 Read Boulevard, New Orleans, LA, USA",LA,BPS-H80-013835
+D050,0356 - JWCH Institute - 12360 Firestone,"12360 Firestone Blvd, Norwalk, CA, USA",CA,BPS-H80-005131
+D051,0354 - JWCH Institute - 3590 E Imperial,"3590 East Imperial Highway, Lynwood, CA, USA",CA,BPS-H80-021515
+D052,0357 - JWCH Institute - 6912 Ajax,"6912 Ajax Avenue, Bell Gardens, CA, USA",CA,BPS-H80-005498
+D053,0358 - JWCH Institute - 45104 10th St,"45104 10th Street West, Lancaster, CA, USA",CA,BPS-H80-027677
+D054,0371 - Jett Foundation,"390 Circuit Street, Norwell, MA, USA",MA,
+D055,0290 - LifeLong MC - 2023 Vale,"2023 Vale Rd, San Pablo, CA 94806, USA",CA,BPS-H80-037532
+D056,0278 - CSM - Hatimedik,"Carr PR 2 KM 1.8, Hatillo, PR",PR,
+D057,0385 - NWCOH - The Haven (Existing+Expansion),"300 South Shelton Street, Hayden, CO, USA",CO,0000
+D058,0387 - NWCOH - The Haven (Community Center),"300 South Shelton Street, Hayden, CO, USA",CO,0000
+D059,0147 - OLE+Communicare - 1519 Gateway,"1519 Gateway Blvd, Fairfield, CA, USA",CA,
+D060,0201 - OLE Communicare UpValley HC,"1861 Lincoln Avenue, Calistoga, CA, USA",CA,
+D061,0394 - Kaiser - Mapunapuna MOB - 2828 Paa St,"2828 Paa Street, Honolulu, HI, USA",HI,00000
+D062,0086 - Clinica Colorado (Pecos) - 1701 W 72nd Ave,"1701 West 72nd Avenue, Denver, CO, USA",CO,BPS-H80-001251
+D063,0178 - Clinica Colorado (Thornton) - 8990 Washington St,"8990 Washington St,Thornton, CO, USA",CO,BPS-H80-003315
+D064,0088 - CHASS - 5635 W Fort St,"5635 W Fort St, Detroit, MI, USA",MI,BPS-H80-003073
+D065,0099 - Waimanalo HC - ʻAlua 41-1295 Kalanianaʻole Hwy,"41-1295 Kalanianaʻole Highway, Waimānalo, HI, USA",HI,BPS-H80-027251
+D066,0140 - Northside Christian Health Center - 816 Middle Street,"816 Middle Street, Pittsburgh, PA, USA",PA,BPS-H80-008356
+D067,0153 - Redwood Coast Medical Services - 46900 Ocean Drive,"46900 Ocean Drive, Gualala, CA 95445",CA,BPS-H80-005452
+D068,"0190 - Pueblo CHC - STORAGE Colorado Clinic, 300 Colorado Ave","300 Colorado Ave, Pueblo, CO 81004",CO,BPS-H80-008656
+D069,"0191 - Pueblo CHC - STORAGE Eastside Clinic, 1301 E 7th Street","1301 E 7th Street, Pueblo, CO 81001",CO,BPS-H80-032928
+D070,0192 - Pueblo CHC - SOLAR 328 Avondale Boulevard,"328 Avondale Blvd Avondale, CO 81022, USA",CO,BPS-H80-001688
+D071,0192 - Pueblo CHC - STORAGE 328 Avondale Boulevard,"328 Avondale Blvd Avondale, CO 81022, USA",CO,BPS-H80-001688
+D072,0193 - Pueblo CHC - SOLAR O'Rourke Dental Clinic - 2030 Lake Avenue,"2030 Lake Ave, Pueblo, CO 81004",CO,BPS-H80-005563
+D073,0193 - Pueblo CHC - STORAGE O'Rourke Dental Clinic - 2030 Lake Avenue,"2030 Lake Ave, Pueblo, CO 81004",CO,BPS-H80-005563
+D074,0200 - Little Rivers HC - 65 Main St,"65 Main Street, Wells River, VT 05081, USA",VT,BPS-H80-001120
+D075,0210 - Pueblo CHC - STORAGE 110 E Routt,"110 E Routt Ave, Pueblo, CO 81004, USA",CO,BPS-H80-000141
+D076,0217 - UCHC - 15921 Ajo Way,"15921 W Ajo Way, Tucson, AZ 85735, USA",AZ,BPS-H80-000467
+D077,0233 - Cornerstone Care - 140 Church St,"140 Church ST. Rogersville, PA 15359",PA,BPS-H80-001626
+D078,0234 - Cornerstone Care - 120 Locust Ave,"120 Locust Ave. Mt Morris, PA 15349",PA,BPS-H80-009261
+D079,0034 - TVHC - 22331 Mission Blvd,"22331 Mission Boulevard, Hayward, CA, USA",CA,BPS-H80-021685
+D080,0240 - TVHC - 16110 E. 14th St,"16110 E. 14th Street San Leandro, CA 94578",CA,BPS-H80-031807
+D081,0265 - Waianae CCHC - Nanakuli Clinic,"89-102 Farrington Highway Suite 3000 Waianae, HI 96792",HI,BPS-H80-032121
+D082,0277 - Wahiawa CHC - 302 California Ave,"302 California Ave suite 106, Wahiawa, HI 96786, USA",HI,BPS-LAL-021546
+D083,0286 - Petaluma HC - 1179 North McDowell,"1179 N McDowell Blvd, Petaluma, CA 94954, USA",CA,BPS-H80-008799
+D084,0287 - OCH Sacramento - 3540 Kings Way,"3540 Kings Way, Sacramento, CA, USA",CA,
+D085,0288 - Molokai CHC - 30 Oki Pl,"30 Oki Pl, Kaunakakai, HI 96748, USA",HI,BPS-H80-008784
+D086,0289 - HealthFirst MA - 387 Quarry St,"387 Quarry St, Fall River, MA 02723, USA",MA,BPS-H80-009263
+D087,"0295 - HICHC - 16-192 Pili Mua St, Keaʻau","16-192 Pili Mua St, Keaau, HI 96749, USA",HI,BPS-H80-036102
+D088,"0296 - HICHC - 95-5583 Mamalahoa Hwy, Kaʻū","95-5583 Mamalahoa Hwy, Captain Cook, HI 96704, USA",HI,BPS-H80-036107
+D089,"0297 - HICHC - 450 Kilauea, Hilo","450 Kilauea Ave, Hilo, HI 96720, USA",HI,BPS-H80-036103
+D090,0300 - Lynn CHC - 269 Union,"269 Union St, Lynn, MA 01901, USA",MA,BPS-H80-001516
+D091,0301 - Lynn CHC - 273 Union,"273 Union St, Lynn, MA 01901, USA",MA,BPS-H80-001516
+D092,0305 - Migrant Health Center - Main Clinic 491 Calle Ramon,"491 C. Ramón Emeterio Betances, Mayagüez, 00680, Puerto Rico",PR,BPS-H80-012279
+D093,0317 - Hana Health Front Lot - Main Clinic,"4590 Hana Hwy, Haiku, HI 96708, USA",HI,BPS-H80-004110
+D094,0318 - Hana Health Front Lot - Kitchen + Hale Koʻula (Rehab),"4590 Hana Hwy, Haiku, HI 96708, USA",HI,BPS-H80-004110
+D095,0330 - Migrant Health - Guanica Pharmacy,"X386+HPP, Guánica, Puerto Rico",PR,BPS-H80-001705
+D096,0331 - Migrant Health - Guanica Clinic,"X386+HPP, Guánica, Puerto Rico",PR,BPS-H80-019071
+D097,0332 - Migrant Health - San Sebastian,"Migrant Health Center, San Sebastián, Bo, San Sebastián, 00685, Puerto Rico",PR,BPS-H80-005371
+D098,0333 - Southwest HS - 1311 N Mildred,"1311 North Mildred Road, Cortez, CO, USA",CO,
+D099,0315 - Mendocino CHC - 1240 Airport Park,"1240 Airport Park Blvd, Ukiah, CA 95482, USA",CA,
+D100,0365 - Orchard Community Church - 8180 Telephone,"8180 Telephone Road, Ventura, CA, USA",CA,
+D101,0345 - Community MC - 2349 N California St,"2349 North California Street, Stockton, CA, USA",CA,BPS-H80-027181
+D102,0348 - Community MC - 201 N Stanislaus St,"201 North Stanislaus Street, Stockton, CA, USA",CA,BPS-H80-032276
+D103,0344 - Community MC - 1031 Waterloo Rd,"1031 Waterloo Road, Stockton, CA, USA",CA,BPS-H80-014346
+D104,0346 - Community MC - 83 W March Lane,"83 West March Lane, Stockton, CA, USA",CA,BPS-H80-019353
+D105,0349 - Community MC - 2524 E Main St,"2524 East Main Street, Stockton, CA, USA",CA,BPS-H80-035652
+D106,0202 - SB Botanic Garden,"1212 Mission Canyon Rd, Santa Barbara, CA 93105",CA,
+D107,0213 - Connecticut Insititute for Communities,"120 Main Street, Danbury, CT, USA",CT,BPS-H80-018371
+D108,0363 - Kaiser - 5251 Viewridge,"5251 Viewridge Court, San Diego, CA, USA",CA,
+D109,0143 - Urban Health Plan - 345 Soundview Avenue,"345 Soundview Avenue, Bronx, NY 10473",NY,
+D110,0023 - Planned Parenthood - 2935 Bechelli Lane,"2935 Bechelli Lane, Redding, CA, USA",CA,
+D111,0025 - Planned Parenthood - 2108 Grant St,"2108 Grant Street, Concord, CA, USA",CA,
+D112,0027 - Planned Parenthood - 2185 Pacheco Street,"2185 Pacheco Street, Concord, CA, USA",CA,
+D113,0028 - Planned Parenthood - 935 Trancas Street,"935 Trancas Street, Napa, CA, USA",CA,
+D114,0037 - Valley Health - 4711 W Ashlan Ave,"4711 West Ashlan Avenue, Fresno, CA, USA",CA,
+D115,0039 - Valley Health  - 21890 W Colorado Ave,"21890 West Colorado Avenue, San Joaquin, CA, USA",CA,
+D116,0047 - CHCBH- 350 Pine St,"350 Pine Street, Rapid City, South Dakota, USA",SD,BPS-H80-017217
+D117,0053 - Chiricahua Call Center  - 1127 F Avenue,"1127 F Ave, Douglas, AZ, USA",AZ,BPS-H80-027114
+D118,0055 - Family Health Centers Brewster Jay - 525 West Jay Ave,"525 Jay Avenue East, Brewster, Washington, USA",WA,BPS-H80-002582
+D119,0056 - Wright Center Medical Group Jermyn - 5 Washington Ave,"5 Washington Avenue, Jermyn, PA, USA",PA,BPS-LAL-027814
+D120,0058 - Great Mines Health Center- 1 Southtowne Dr,"1 Southtowne Drive, Potosi, MO, USA",MO,BPS-H80-008879
+D121,0071 - Caring Health - 473 Sumner,"473 Sumner Avenue, Springfield, MA, USA",MA,BPS-H80-033811
+D122,0075 - Greater Lawrence - 34 Haverhill St,"34 Haverhill Street, Lawrence, MA, USA",MA,BPS-H80-009992
+D123,0076 -Holyoke Health Center - 230 Maple St,"230 Maple Street, Holyoke, MA, USA",MA,BPS-H80-000219
+D124,0078 - ACHS Woodsville - 79 Swiftwater Rd,"79 Swiftwater Circle, Woodsville, New Hampshire, USA",NH,
+D125,0087 - Memorial Park Church - 880 Peebles Rd,"8800 Peebles Rd, Allison Park, McCandless, PA, USA",PA,
+D126,0092 - Community Health Connections - 326 Nichols,"326 Nichols Road, Fitchburg, MA, USA",MA,
+D127,0093 - Community Medical Wellness Centers  - 1350 E. Anaheim St,"1350 East Anaheim Street, Long Beach, CA 90813, USA",CA,BPS-H80-020988
+D128,0095 - Altura - 1500 W Tulare Ave,"1500 West Tulare Avenue, Tulare, CA, USA",CA,
+D129,0096 - Altura - 16686 Rd 168,"16686 Rd 168, Woodville, CA, USA",CA,
+D130,0097 - Community Medical Wellness Centers - 1360 E. Anaheim St,"1360 East Anaheim Street, Long Beach, CA 90813, USA",CA,BPS-H80-032199
+D131,0101 - Venice Family Clinics - 742 W Gardena,"742 West Gardena Boulevard, Gardena, CA, USA",CA,BPS-H80-033913
+D132,0101 - Venice Family Clinics - 604 Rose Ave,"604 Rose Avenue, Venice, CA, USA",CA,BPS-H80-011804
+D133,0102 - NOAH Helps - 8705 E Mcdowell,"8705 E McDowell Road Scottsdale, AZ 85257",AZ,BPS-H80-034407
+D134,0114 - Planned Parenthood of Central and Western New York - 114 University Avenue,"114 University Avenue, Rochester, NY, USA",NY,
+D135,0115 - Optimus Healthcare - 305 Boston Avenue,"305 Boston Avenue, Stratford, CT, USA",CT,BPS-H80-029765
+D136,0116 - Optimus Healthcare - 805 Atlantic St,"805 Atlantic Street, Stamford, CT, USA",CT,BPS-H80-007559
+D137,0118 - Shasta Community Health Center - 1035 Placer St,"1035 Placer St, Redding CA 96001",CA,BPS-H80-004072
+D138,0121 - PP of Tennessee and North Mississippi - 2430 Poplar Ave,"2430 Poplar Ave Memphis, TN 38112",TN,
+D139,0123 - Chiricahua Bisbee - 108 Arizona Rd,"108 Arizona Street, Bisbee, AZ, USA",AZ,BPS-H80-005106
+D140,0126 - Sunset Health - 1093 Jefferson St,"1093 Jefferson St Somerton, AZ 85350, USA",AZ,
+D141,0128 - Hana Health (Front Lot) - 4590 Hāna Highway Haiku,"4590 Hāna Highway Haiku, HI 96713",HI,BPS-H80-004110
+D142,0128 - Hana Health (Back Plot) - 4590 Hāna Highway Haiku,"4590 Hāna Highway Haiku, HI 96713",HI,BPS-H80-004110
+D143,0136 - Eastport Health Center - 160 Dublin St,"160 Dublin St, Machias ME 04654",ME,BPS-H80-034452
+D144,0137 - Waianae Coast Comprehensive Health Center,"120 Farrington Hwy, Waianae, HI 96792",HI,BPS-H80-000125
+D145,0138 - Eastern Oklahoma MC - 105 Wall St,"105 South Wall Street, Poteau, OK, USA",OK,
+D146,0145 - Esperanza Health Centers - Brighton Park North 4700 S. California Ave,"4718 South Fairfield Avenue, Chicago, IL, USA",IL,BPS-H80-033814
+D147,0146 - Esperanza Health Centers - Brighton Park South 4720 S California Ave,"4720 South California Avenue, Chicago, IL, USA",IL,BPS-H80-027306
+D148,0148 - PPTNM Knoxville - 710 N Cherry St,"710 North Cherry Street, Knoxville TN 37914",TN,
+D149,0149 - Turner Impact Capital - 404 Euclid Ave,"404 Euclid Ave., San Diego, CA 92114",CA,
+D150,0155- 1756 Continental - Shasta,"1756 Continental Street, Redding, CA, USA",CA,BPS-H80-022096
+D151,0157 - Amador Community Health - 999 W Amador Ave,"999 W Amador Ave, Las Cruces, NM 88005, USA",NM,BPS-H80-029958
+D152,0168 - Optimus Healthcare - 471 Barnum,"471 Barnum Avenue, Bridgeport, CT, USA",CT,BPS-H80-003056
+D153,0169 - Optimus Healthcare - 64 Black Rock Ave,"64 Black Rock Avenue, Bridgeport, CT, USA",CT,BPS-H80-001793
+D154,0170 -Optimus Healthcare - 975 East Main St,"975 East Main Street, Bridgeport, CT 06608, USA",CT,BPS-H80-003198
+D155,0184 - Monroe Health Center - 200 Health Center Drive,"200 Health Center Dr, Union, WV, USA",WV,BPS-H80-004006
+D156,0186 - Monroe Health Center - 2869 Seneca Trail,"2869 Seneca Trail South, Peterstown, WV, USA",WV,BPS-H80-002125
+D157,0195 - Lanai CHC - 1349 Ha Pl,"1349 Ha Pl, Lanai City, HI 96763",HI,
+D158,0196 - Lanai CHC - 333 6th St,"333 6th St, Lanai City, HI 96763",HI,BPS-H80-014457
+D159,0197 - Lanai CHC - 339 6th St,"339 6th St, Lanai City, HI 96763",HI,
+D160,0209 - 10641 San Fernando Road - MEND,"10641 San Fernando Road, Pacoima, CA 91331, USA",CA,
+D161,0228 - Tri-Area CH - 14558 Danville Pike,"14558 Danville Pike, Laurel Fork, VA 24352, USA",VA,BPS-H80-003497
+D162,0229 - NorthLakes Community Clinic - 1051 West,"1051 West Ave, Rice Lake, Wisconsin, USA",WI,BPS-H80-008681
+D163,0230 - Cornerstone Care - 7 Glassworks Rd,"7 Glassworks Rd Greensboro, PA 15338",PA,BPS-H80-003664
+D164,0231 - Cornerstone Care - 501 W High St,"501 W High St, Waynesburg, PA, USA",PA,BPS-H80-000753
+D165,0232 - Cornerstone Care - 236 Elm Dr,"236 Elm Drive, Waynesburg, PA 15370, USA",PA,BPS-H80-003466
+D166,0241 - NorthLakes Community Clinic - 155 Memorial Drive,"155 Memorial Drive, Oconto, Wisconsin, USA",WI,BPS-H80-027199
+D167,0242 - NorthLakes Community Clinic - 1435 Cleveland,"1435 Cleveland Ave, Marinette, WI, USA",WI,BPS-H80-036799
+D168,0243 - Cowley HC - 221 W 8th Ave,"221 West 8th Avenue, Winfield, KS 67156, USA",KS,BPS-H80-015091
+D169,0244 - Cowley HC - 118 W 9th Ave,"118 West 9th Avenue, Winfield, KS 67156, USA",KS,BPS-H80-034533
+D170,0245 - Cowley HC - 600 S B St,"600 South B Street, Arkansas City, KS 67005, USA",KS,
+D171,0246 - Partnership HC - 401 Railroad,"401 Railroad Street West, Missoula, MT, USA",MT,BPS-H80-012123
+D172,0247 - Partnership HC - 323 W Alder,"323 West Alder Street, Missoula, MT, USA",MT,BPS-H80-001684
+D173,0248 - Partnership HC - 1150 Sherwood,"1150 Sherwood Street, Missoula, MT 59802",MT,BPS-H80-015251
+D174,0253 - Metro CHC - 7620 Meade,"7620 Meade St. Pittsburgh, PA 15221",PA,
+D175,0255 - Primary Health Network - 63 Pitt,"63 Pitt Street, Sharon, PA, USA",PA,BPS-H80-000033
+D176,0256 - Primary Health Network - 106 Derry Heights,"106 Derry Heights Boulevard, Yeagertown, PA, USA",PA,BPS-H80-019150
+D177,0257 - Primary Health Network -176 Virginia,"176 Virginia Ave, Rochester, PA 15074, USA",PA,BPS-H80-014159
+D178,0258 - Primary Health Network - 99 Autumn,"Behavioral Health, 99 Autumn Street, Aliquippa, PA, USA",PA,BPS-H80-010877
+D179,0259 - St Johns CH - 6818 Avalon,"6818 Avalon Blvd. Los Angeles, CA 90003",CA,BPS-H80-031812
+D180,0260 - Caring Health - 1049 Main,"1049 Main Street, Springfield, MA, USA",MA,BPS-H80-032116
+D181,0261 - Lifelong MC - 2579 San Pablo,"2579 San Pablo Ave, Oakland CA",CA,BPS-H80-022137
+D182,0262 - Lifelong MC - 2344 Sixth,"2344 6th St Berkeley, CA 94710",CA,BPS-H80-002401
+D183,0264 - Lifelong MC - 1860 Alcatraz,"1860 Alcatraz Ave Berkeley, CA",CA,BPS-H80-005648
+D184,0284 - Harmony Healthcare LI - 400 Oak,"400 Oak St, Garden City, NY, USA Suite 104",NY,
+D185,0291 - Holyoke Health Center - 505 Front St,"505 Front St, Chicopee, MA 01013, USA",MA,BPS-H80-003498
+D186,0298 - Anchorage Neighborhood HC - 4951 Business Park,"4951 Business Park Blvd, Anchorage, AK 99503, USA",AK,BPS-H80-010139
+D187,0306 - Northeastern Rural HC - 1850 Spring Ridge,"1850 Spring Ridge Dr, Susanville, CA 96130, USA",CA,BPS-H80-008799
+D188,0311 - Skatetown Ice Arena,"1009 Orlando Ave, Roseville, CA 95661, USA",CA,
+D189,0319 - Hana Health Front Lot - Employee House,"4590 Hana Hwy, Haiku, HI 96708, USA",HI,BPS-H80-004110
+D190,0320 - Hana Health Front Lot - Old Admin + House,"4590 Hana Hwy, Haiku, HI 96708, USA",HI,BPS-H80-004110
+D191,0322 - Venice Family Clinic - 2509 Pico,"2509 Pico Blvd, Santa Monica, CA 90405, USA",CA,BPS-H80-014381
+D192,0323 - Venice Family Clinic - 1091 S La Brea,"1091 S La Brea Ave, Inglewood, CA 90301, USA",CA,BPS-H80-033912
+D193,0326 - Inland Behavioral Health - 1963 N E St,"1963 N E St, San Bernardino, CA 92405, USA",CA,BPS-H80-005102
+D194,0328 - Brockton Neighborhood HC - 63 Main St,"63 Main St, Brockton, MA 02301, USA",MA,BPS-H80-001930
+D195,0335 - Hana Health (Middle Plot) - 4590 Hāna Highway Haiku,"4590 Hāna Highway Haiku, HI 96713",HI,BPS-H80-004110
+D196,0340 - Dorminy MC - 200 Perry House,"200 Perry House Rd, Fitzgerald, GA, USA",GA,
+D197,0341 - Pacific Gateway Center - 723C Umi,"723c Umi Street, Honolulu, HI, USA",HI,
+D198,0000 - Mainline Health - Monticello,"535 Jordan Dr, Monticello, AR, USA",AR,
+D199,0000 - Mainline Health - Dermott,"300 S School St, Dermott, AR, USA",AR,
+D200,0000 - Mainline Health - Sheridan,"506 Little Creek Road, Sheridan, AR, USA",AR,
+D201,0000 - Mainline Health - Warren,"1012 East Church Street, Warren, AR, USA",AR,
+D202,0000 - PP NorCal - Sonoma Ave,"1140 Sonoma Avenue, Santa Rosa, CA, USA",CA,
+D203,0000 - PP NorCal - Timber Fall Ct,"3225 Timber Fall Court, Eureka, CA, USA",CA,
+D204,0000 - PP NorCal - Sacramento St,"303 Sacramento Street, Vallejo, CA, USA",CA,
+D205,0000 - PP NorCal - Hospital Dr,"242 Hospital Drive, Ukiah, CA, USA",CA,
+D206,0112 - PP Keystone - York,"728 S Beaver St, York, PA 17401",PA,
+D207,0144 - NeighborHealth - 20 Maverick Sq,"20 Maverick Square, Boston, MA 02128",MA,
+D208,0134 - Feeding NE Florida - 5245 Old Kings Rd,"5245 Old Kings Rd, Jacksonville, FL 32254",FL,
+D209,0221 - Lakeshore Community Health Care - 1721 Saemann,"1721 Saemann Avenue, Sheboygan, WI, USA",WI,
+D210,0075 - Greater Lawrence - Park St,"150 Park Street, Lawrence, MA, USA",MA,
+D211,0105 - La Maestra - 1242 Main St,"1242 E Main St, El Cajon, CA 92021",CA,
+D212,0205 - Optimus Healthcare - 1071 East Main Street,"1071 East Main Street, Bridgeport, CT, USA",CT,
+D213,0090 - CHC - 175 Connors St,"175 Connors Street, Gardner, MA, USA",MA,
+D214,0279 - Community Health Clinic Inc - 100 Grant,"100 Grant Avenue, Vandergrift, PA, USA",PA,
+D215,0187 - UCFS Healthcare - 122 Plainfield Rd (Moosup),"122 Plainfield Road, Moosup, CT, USA",CT,BPS-H80-015734
+D216,Community Health Services in Hartford,"500 Albany Avenue, Hartford, CT 06120, USA",CT,BPS-H80-002704
+D217,0369 - Kaiser - Orange Rehab - 4201 W Chapman,"4201 W Chapman Ave, Orange, CA 92868, USA",CA,
+D218,0368 - Kaiser - La Palma - 5 Centerpointe,"5 Centerpointe Drive, La Palma, CA 90263 USA",CA,
+D219,0177 - Clinica Colorado (Lafayette) - 1735 South Public Road,"1735 South Public Road, Lafayette, CO, USA",CO,BPS-H80-017939
+D220,0072 - 637 Washington St - Codman Square,"637 Washington Street, Dorchester, Boston, MA, USA",MA,BPS-H80-008168
+D221,0074 - Caring Health - 1235 Boston Road,"1235 Boston Rd, Springfield, MA, USA",MA,BPS-H80-014129
+D222,0110 - Sun River Health - 501 North Ocean Ave,"501 North Ocean Avenue, Patchogue, NY, USA",NY,BPS-H80-028085
+D223,0324 - Inland Behavioral Health - 665 N D St,"665 N D St, San Bernardino, CA 92401, USA",CA,BPS-H80-003525
+D224,0325 - Inland Behavioral Health - 1070 E Ramsay,"1070 E Ramsey St, Banning, CA 92220, USA",CA,BPS-H80-011541
+D225,0347 - Community MC - 747 Channel St,"747 Channel Street, Stockton, CA, USA",CA,BPS-H80-031503
+D226,0294 - Alexander Valley HC - 321 S Cloverdale,"321 South Cloverdale Boulevard, Cloverdale, California, USA",CA,
+D227,0376 - Ampla Health - 1000 Sutter,"1000 Sutter Street, Yuba City, CA, USA",CA,BPS-H80-010583
+D228,0379 - Ampla Health - 680 Cohasset,"680 Cohasset Road, Chico, CA, USA",CA,BPS-H80-003382
+D229,0377 - Ampla Health - 4941 Olivehurst,"4941 Olivehurst Avenue, Olivehurst, CA, USA",CA,BPS-H80-000154
+D230,0378 - Ampla Health - 2800 Lincoln,"2800 Lincoln Blvd, Oroville, CA, USA",CA,BPS-H80-004416
+D231,0364 - Venice FC - 11161 Crenshaw,"11161 Crenshaw Boulevard, Inglewood, CA, USA",CA,
+D232,0380 - NEMS - 2311 Taraval,2311 Taraval St San Francicso CA,CA,BPS-H80-005398
+D233,0383 - NEMS - 939 Story Rd,939 Story Rd San Jose 95122,CA,BPS-Placeholder
+D234,0381 - NEMS - 1430 Taraval,"1430 Taraval St San Francisco, CA 94116",CA,BPS-H80-037757
+D235,0064 - Austin Blvd - Chiricahua Willcox,"South Austin Boulevard, Willcox, AZ, USA",AZ,BPS-H80-018394
+D236,0104 - Kōkua Kalihi Valley (KKV) CFS - 659 Kalihi Street,"3659 Kalihi Street, Honolulu, Hawaii, USA",HI,
+D237,0218 - UCHC - 17388 W 3rd,"17388 West 3rd Street, Arivaca, AZ, USA",AZ,BPS-H80-006539
+D238,0007 - Migrant - Mayagüez Clinic 1,"Calle Ramon E Betances #392 Sur. Barrio Sabalos. Mayaguez, PR 00680",PR,
+D239,0012 - Migrant - Cabo Rojo,"Carretera Estatal #100 Km. 6.1, Barrio Miradero, Cabo Rojo Puerto Rico, 00623-0000",PR,BPS-H80-031155
+D240,0006 - Migrant - Mayagüez Clinic 2,"Calle Ramon E Betances #392 Sur. Barrio Sabalos. Mayaguez, PR 00680",PR,
+D241,0010 - Migrant - Lajas Clinic,"Carretera 101 Km 7.1. Barrio Palmarejo. Lajas, Puerto Rico 00667",PR,BPS-H80-000573
+D242,0010 - Migrant - Lajas Dental,"Carretera 101 Km 7.1. Barrio Palmarejo. Lajas, Puerto Rico 00667",PR,
+D243,0010 - Migrant - Lajas Laboratorio y Farmacia,"Carretera 101 Km 7.1. Barrio Palmarejo. Lajas, Puerto Rico 00667",PR,
+D244,0011 - Migrant - Las Marías,"Calle Luis Montalvo #119, Bo. Maravilla Norte · Las Marias PR, 00670",PR,
+D245,0014 - Migrant - Mayagüez La Salud,222 Calle San Rafael Mayaguez PR 00680,PR,BPS-H80-013727
+D246,0015 - Migrant - Mayagüez Litoral,"191 Ave Dunscombe in Mayaguez, Puerto Rico 00682-2432",PR,BPS-H80-005219
+D247,0016  - Migrant - Sabana Grande,"Km 1.0 Carr. #368, Bo. Machuchal, Sabana Grande Puerto Rico, 00637-0000",PR,BPS-H80-036740
+D248,0007 - Migrant - Mayagüez Betances Óptica,"392 Calle Dr Ramon E Betances S in Mayaguez, Puerto Rico 00680-1700",PR,BPS-H80-002356
+D249,0007 - Migrant - Mayagüez Betances Radiología,"392 Calle Dr Ramon E Betances S in Mayaguez, Puerto Rico 00680-1700",PR,BPS-H80-027407
+D250,0007 - Migrant - Mayagüez Betances MIS,"392 Calle Dr Ramon E Betances S in Mayaguez, Puerto Rico 00680-1700",PR,
+D251,0007 - Migrant - Mayagüez Betances RW,"392 Calle Dr Ramon E Betances S in Mayaguez, Puerto Rico 00680-1700",PR,
+D252,0007 - Migrant - Mayagüez Betances MAT,"392 Calle Dr Ramon E Betances S in Mayaguez, Puerto Rico 00680-1700",PR,
+D253,0007 - Migrant - Mayagüez Betances Ginecología,"392 Calle Dr Ramon E Betances S in Mayaguez, Puerto Rico 00680-1700",PR,
+D254,0018 - Migrant - Yauco,"Carretera 128 Km 4.1, Bo Almacigo Bajo, Yauco Puerto Rico, 00698",PR,BPS-H80-014934
+D255,0007 - Migrant - Mayagüez Administración,"491 Calle Ramón Emeterio Betances, Mayagüez, Puerto Rico",PR,BPS-H80-012279
+D256,0008 - Migrant - Guanica,"Carretera 324 Km 2.1, Bo Ensenada El Batey, Guanica, PR 00647",PR,BPS-H80-019071
+D257,0008 - Migrant - Guánica Farmacia,"Carretera 324 Km 2.1, Bo Ensenada El Batey, Guanica, PR 00647",PR,BPS-H80-001705
+D258,0189 - UCFS Healthcare - 47 Town St (Norwich),"47 Town Street, Norwich, CT, USA",CT,BPS-H80-015737
+D259,0211 - UHC - Fowler-Sixth,"130 South 6th Street, Fowler, CA, USA",CA,BPS-H80-033881
+D260,0211 - UHC - Cesar Chavez NEW BUILD,"122 East Cesar Chavez Boulevard, Fresno, CA, USA",CA,
+D261,0299 - Jackson Health - North Dade Health Center,"16555 NW 25th Ave, Opa-locka, FL 33054",FL,
+D262,0299 - Jackson Health - Rafael Penalver Clinic,"971 NW 2nd St, Miami, FL 33128",FL,
+D263,0299 - Jackson Health - Prevention Education & Treatment Center,"615 Collins Ave, Miami Beach, FL 33139",FL,
+D264,0211 - UHC - Kerman-Madera,"517 South Madera Avenue, Kerman, CA, USA",CA,BPS-H80-005485
+D265,0211 - UHC - Sanger-Jensen,"2502 Jensen Ave, Fresno, CA, USA",CA,BPS-H80-002102
+D266,0211 - UHC - Clovis-Shaw,"313 West Shaw Avenue, Clovis, CA, USA",CA,BPS-H80-032991
+D267,0299 - Jackson Health - Rosie Lee Wesley,"6601 SW 62nd Ave, South Miami, FL 33143",FL,
+D268,0198 - Universal HC - Warner Gardens,"154 Warner Street, Waterbury, CT 06704",CT,
+D269,0198 - Universal HC - Christian Commuity Action Agency,"660 Winchester Ave, New Haven, CT 06511, USA",CT,
+D270,0211 - UHC -Mendota-Barboza,"121 Barboza Street, Mendota, CA, USA",CA,BPS-H80-004339
+D271,0299 - Camillus Health Concern - Camillus House 2nd Floor Clinic,"1603 Northwest 7th Avenue, Miami, FL 33136, USA",FL,
+D272,0188 - UCFS Healthcare  - 226 E Main St (Griswold),"226 East Main Street, Griswold, CT",CT,BPS-H80-023371
+D273,0299 - Center for Haitian Studies,"8260 NE 2nd Ave, Miami, FL 33138, USA",FL,
+D274,0198 - Universal HC - New Haven People's Center,"37 Howe St New Haven, CT",CT,
+D275,0299 - Camillus Health Concern - Greer Building,"336 NW 5th St, Miami, FL 33128, USA",FL,
+D276,0299 - Jackson Health - Jefferson Reaves Sr. Health Center,"1009 NW 5th Ave, Miami, FL 33136",FL,
+D277,0211 - UHC - Fresno-North First NEW BUILD,"4615 North First Street, Fresno, CA, USA",CA,
+D278,0198 - Universal HC - Katal Center Farmland,"350 Randolph Rd, Middletown, CT, USA",CT,
+D279,0211 - UHC - 4340 E Jensen Ave NEW BUILD,"4340 E Jensen Ave, Fresno, CA 93725, USA",CA,
+D280,0211 - UHC - Shileds/Marty NEW BUILD,"3652 West Shields Avenue, Fresno, CA, USA",CA,
+D281,0299 - Jessie Trice - Jefferson Reaves House Women’s Residential,"2985 NW 54th Street Miami, Florida 33142 ",FL,BPS-H80-004718
+D282,0299 - Jessie Trice - Barbara J. Jordan Health & Wellness Center,"20612 NW 27th Ave, Miami Gardens, 33056 ",FL,BPS-H80-032027
+D283,0299 - Miami Beach Community Health - Beverly Press Center,"1221 71st St, Miami Beach, FL 33141",FL,BPS-H80-003523
+D284,0198 - Universal HC - Bridgeport,"87 Washington Ave, Bridgeport, CT 06604, USA",CT,
+D285,0299 - Jessie Trice - Dr. Fatima Zafar Center,"5361 NW 22nd Ave Miami, Florida 33142",FL,BPS-H80-002322
+D286,0100 - Fair Haven CHC - Pharmacy,"111 Grand Avenue, New Haven, CT, USA",CT,BPS-H80-038235
+D287,0076 - Holyoke Health Center - Rainbow,"275 High Street, Holyoke, MA, USA",MA,
+D288,0076 - Holyoke Health Center - Steiger 2,"267 High Street, Holyoke, MA, USA",MA,
+D289,0076 -Holyoke Health Center - City Clinic,"235 Maple Street, Holyoke, MA, USA",MA,
+D290,0076 - Holyoke Health Center - Veterans Park Apt,"592 Dwight Street, Holyoke, MA, USA",MA,
+D291,0211 - UHC - PACE,"1821 Fulton St, Fresno, CA 93721",CA,
+D292,0198 - Universal HC - Bible Way Church,"3053 Main St, Hartford, CT, USA",CT,
+D293,0076 - Holyoke Health Center - Steiger 1,"261 High Street, Holyoke, MA, USA",MA,
+D294,0076 - Holyoke Health Center - Mass Surgical,"249 High Street, Holyoke, MA, USA",MA,
+D295,0076 - Holyoke Health Center -Solutions Bldg,"245 High Street, Holyoke, MA, USA",MA,
+D296,0216 - Ritter Center - 800 A St,"800 A Street, San Rafael, CA, USA",CA,
+D297,0367 - Kaiser - El Cajon - 250 S Travelodge,"250 S Travelodge Dr, El Cajon, CA 92020, USA",CA,

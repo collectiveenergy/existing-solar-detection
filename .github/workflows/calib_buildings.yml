@@ -1,0 +1,28 @@
+# Geocode an address list, then the Overture building at each point (geocode_addresses.py + building_floors.py).
+# Public repo: Actions minutes are free.
+name: Geocode and building floors
+on:
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: "Sites file with site_id, site_name, address"
+        default: "sites/deals_dec2026.csv"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests duckdb pandas "shapely>=2.0"
+      - run: |
+          name=$(basename "${{ inputs.sites }}" .csv)
+          python -u geocode_addresses.py "${{ inputs.sites }}" "results/${name}_geo.csv"
+          python -u building_floors.py "results/${name}_geo.csv" "results/${name}_buildings.csv"
+      - if: always()
+        run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add results/ && git commit -m "Geocode and buildings" && git pull --rebase && git push || true
