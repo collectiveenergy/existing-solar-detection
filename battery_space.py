@@ -278,23 +278,26 @@ def naip_green(geom_ll):
             with rasterio.open(planetary_computer.sign(it.assets["image"].href)) as src:
                 to_r = Transformer.from_crs("EPSG:4326", src.crs, always_xy=True).transform
                 g = shapely.transform(geom_ll, lambda c: np.column_stack(to_r(c[:, 0], c[:, 1])))
-                x0, y0, x1, y1 = g.buffer(5).bounds
+                x0, y0, x1, y1 = g.buffer(20).bounds
                 sb = src.bounds
                 if x0 < sb.left or x1 > sb.right or y0 < sb.bottom or y1 > sb.top or src.count < 4:
                     continue
                 win = from_bounds(x0, y0, x1, y1, src.transform).round_offsets().round_lengths()
-                r, nir = src.read([1, 4], window=win).astype("float32")
+                rgbn = src.read([1, 2, 3, 4], window=win)
+                r, nir = rgbn[0].astype("float32"), rgbn[3].astype("float32")
                 tr = src.window_transform(win)
+                wb = rasterio.windows.bounds(win, src.transform)
+                photo = (np.moveaxis(rgbn[:3], 0, -1), (wb[0], wb[2], wb[1], wb[3]), src.crs)
                 ndvi = (nir - r) / np.maximum(nir + r, 1)
                 mask = (ndvi >= GREEN_NDVI).astype("uint8")
                 polys = [shapely.geometry.shape(p) for p, v in features.shapes(mask, mask=mask.astype(bool), transform=tr) if v == 1]
                 to_ll = Transformer.from_crs(src.crs, "EPSG:4326", always_xy=True).transform
                 gr = unary_union(polys) if polys else Polygon()
                 gr = shapely.transform(gr, lambda c: np.column_stack(to_ll(c[:, 0], c[:, 1])))
-                return gr, it.datetime.date().isoformat()
+                return gr, it.datetime.date().isoformat(), photo
         except Exception as e:
             log(f"  NAIP read failed {it.id}: {e}")
-    return None, "no NAIP photo"
+    return None, "no NAIP photo", None
 
 
 # ---------------------------------------------------------------- geometry
@@ -308,11 +311,24 @@ def largest_piece(g):
     return max(parts, key=lambda p: p.area) if parts else Polygon()
 
 
-def draw(path, sid, name, parcel, blds, park, green, usable, park_use, open_use):
+def draw(path, sid, name, parcel, blds, park, green, usable, park_use, open_use, photo=None, parcel_ll=None, date=""):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    fig, ax = plt.subplots(figsize=(5, 5), dpi=110)
+    if photo is not None:
+        fig, (axp, ax) = plt.subplots(1, 2, figsize=(10, 5.2), dpi=110)
+        rgb, ext, crs = photo
+        axp.imshow(rgb, extent=ext)
+        to_r = Transformer.from_crs("EPSG:4326", crs, always_xy=True).transform
+        pr = shapely.transform(parcel_ll, lambda c: np.column_stack(to_r(c[:, 0], c[:, 1])))
+        for p in getattr(pr, "geoms", [pr]):
+            if p.geom_type == "Polygon":
+                x, y = p.exterior.xy
+                axp.plot(x, y, color="yellow", lw=1.8)
+        axp.set_aspect("equal"); axp.axis("off")
+        axp.set_title(f"USDA NAIP aerial photo ({date}), parcel in yellow", fontsize=7)
+    else:
+        fig, ax = plt.subplots(figsize=(5, 5), dpi=110)
     def fill(g, **kw):
         for p in getattr(g, "geoms", [g]):
             if p.is_empty or p.geom_type != "Polygon":
@@ -364,7 +380,7 @@ def main(src, out):
             PK = unary_union([M(a) for a in (areas or [])] + [M(l).buffer(SERVICE_HALF_M) for l in (lines or [])]) if (areas or lines) else Polygon()
             PK = PK.intersection(P).difference(B)
             tp = time.time()
-            gr, gdate = naip_green(parcel)
+            gr, gdate, photo = naip_green(parcel)
             tn = time.time()
             G = M(gr).intersection(P).difference(B).difference(PK) if gr is not None else None
             base = P.buffer(-CLEAR_M).difference(B.buffer(CLEAR_M)) if not B.is_empty else P.buffer(-CLEAR_M)
@@ -383,7 +399,8 @@ def main(src, out):
             try:
                 to_ll = Transformer.from_crs(f"+proj=aeqd +lat_0={lat} +lon_0={lon} +datum=WGS84 +units=m", "EPSG:4326", always_xy=True)
                 draw(f"{CHIPS}/{s['site_id']}.png", s["site_id"], s["site_name"], P, B, PK,
-                     G if G is not None else Polygon(), u_green if u_green is not None else Polygon(), u_park, u_open)
+                     G if G is not None else Polygon(), u_green if u_green is not None else Polygon(), u_park, u_open,
+                     photo=photo, parcel_ll=parcel, date=gdate if gr is not None else "")
             except Exception as e:
                 log(f"  picture failed: {e}")
             if len(tried) > 1:
