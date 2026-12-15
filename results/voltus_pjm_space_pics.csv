@@ -1,0 +1,280 @@
+site_id,parcel_how,parcel_source,parcel_sqft,buildings_on_parcel,building_sqft,parking_sqft,green_sqft,largest_green_sqft,largest_open_sqft,largest_parking_sqft,naip_date,note
+BPS-H80-019327,,,,,,,,,,,,no parcel outline found
+BPS-H80-024806,parcel under the point,https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0,541030,7,358232,49244,3361,0,43117,31855,2025-09-01,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-014388,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,16607,3,13529,0,29,0,0,0,2025-09-14,
+BPS-H80-008867,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,1182254,14,285993,210627,548271,428753,473163,203836,2025-08-09,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-013007,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,367914,1,212239,59211,27953,2307,39323,45552,2025-08-03,
+BPS-H80-036002,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,633670,1,159887,263863,65804,13315,47820,238643,2025-06-03,large parcel (over 10 acres): likely a campus or shopping center
+BPS-LAL-039574,,,,,,,,,,,,no parcel outline found
+BPS-H80-009084,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,644653,6,182715,318586,21707,10310,34375,280243,2025-08-03,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-002362,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,1570796,10,178997,253852,234179,5587,892055,250242,2022-10-20,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-003262,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,480813,2,96000,137172,208312,93870,107737,130618,2025-06-23,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-038177,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,4010478,4,93605,161435,3137321,1437965,3054655,160665,2025-06-23,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-013479,parcel under the point,https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1,1975407,10,140897,387151,1066665,472901,631810,365415,2025-06-03,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-011742,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,192915,1,40979,110475,2582,216,6909,84662,2025-09-14,
+BPS-H80-037594,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,907344,7,284649,338762,102433,41764,53766,299379,2025-06-03,large parcel (over 10 acres): likely a campus or shopping center
+BPS-LAL-018712,nearest parcel within 30 m,https://gis.dupageco.org/arcgis/rest/services/DuPage_County_IL/ParcelsWithRealEstateCC/FeatureServer/0,391174,1,115439,112464,22801,1413,22876,106028,2025-08-09,
+BPS-H80-029501,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,3830,2,2479,0,1119,0,0,0,2025-06-03,
+BPS-H80-012782,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,46442,1,34000,4092,126,0,0,0,2025-08-03,
+BPS-H80-011924,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,58601,1,13705,38255,1646,0,843,31918,2025-07-03,
+BPS-H80-041741,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,465811,3,143981,70397,140749,73879,81298,60956,2025-06-23,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-017419,parcel under the point,https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0,368350,1,66041,153514,51410,1380,112452,151416,2025-09-01,
+BPS-LAL-018714,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,3350,1,2494,595,0,0,0,0,2025-09-14,
+BPS-H80-021578,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,714447,2,73485,206952,327780,180421,270687,203662,2025-06-11,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-036640,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,237199,5,87530,35215,20449,4000,23639,22557,2024-07-02,
+BPS-H80-005171,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,217325,4,64058,73128,46834,16480,31701,22001,2025-08-03,
+BPS-H80-027462,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,84635,1,63284,2255,6238,2424,4668,0,2025-08-03,
+BPS-H80-033776,parcel under the point,https://gis03.roanokeva.gov/arcgis/rest/services/Public/Parcels/FeatureServer/0,321100,2,95520,77584,13409,1272,11281,73016,2025-04-28,
+BPS-H80-011987,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,64331,2,13042,12212,13808,4236,18630,8852,2025-08-03,
+BPS-H80-039616,,,,,,,,,,,,no parcel outline found
+BPS-H80-017326,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,115845,3,61398,13620,22857,3672,8061,11185,2025-08-09,
+BPS-H80-028160,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,90873,2,72250,3527,0,0,6920,3330,2025-06-24,
+BPS-H80-036995,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,216771,2,51696,130344,29729,9809,10256,119547,2025-06-23,
+BPS-H80-012953,,,,,,,,,,,,no parcel outline found
+H80CS00324,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,119684,2,46471,0,35259,16673,41472,0,2025-08-03,
+BPS-H80-003572,,,,,,,,,,,,no parcel outline found
+BPS-H80-013152,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,154864,2,61521,27727,16392,1310,7500,16050,2025-06-03,
+BPS-LAL-040122,,,,,,,,,,,,no parcel outline found
+BPS-H80-008682,,,,,,,,,,,,no parcel outline found
+BPS-H80-018929,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,402021,10,91000,138777,49117,19541,54040,135671,2025-08-03,
+BPS-H80-038429,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,143466,1,47331,52950,7703,455,9722,49506,2022-09-21,
+BPS-H80-009404,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,277426,2,56055,52180,29082,3526,71312,43761,2022-09-21,
+BPS-H80-010066,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,115845,3,61398,13620,22857,3672,8061,11185,2025-08-09,
+BPS-H80-036237,parcel under the point,https://gisshare.norfolk.gov/pubserver/rest/services/OpenData/Parcels/MapServer/1,246295,1,35592,161695,17307,1691,11790,124189,2025-06-20,
+BPS-H80-012053,parcel under the point,https://gis.willcountyillinois.com/server/rest/services/Basemap/Parcels_20/MapServer/0,29655,1,28004,0,21,0,0,0,2025-08-09,
+BPS-H80-027764,parcel under the point,https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1,362818,2,34980,182495,106458,35836,57943,180760,2025-08-09,
+BPS-H80-040371,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,373703,3,88681,200612,3394,304,16436,156408,2025-09-14,
+BPS-LAL-036925,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,281975,1,39735,50222,57770,12596,90777,49827,2025-08-09,
+BPS-H80-041185,,,,,,,,,,,,no parcel outline found
+BPS-H80-039588,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,101596,1,58353,2794,4458,368,14251,1688,2025-09-14,
+BPS-H80-032691,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,339508,3,98851,170711,7817,789,13572,157898,2022-10-10,
+BPS-H80-003071,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,1278142,1,49495,46189,1027827,925627,1022252,45794,2025-06-24,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-010237,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,59827,1,29449,20945,4,0,2477,16706,2025-08-03,
+BPS-LAL-035591,,,,,,,,,,,,no parcel outline found
+BPS-H80-010759,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,4379,1,4012,0,0,0,0,0,2025-06-23,
+BPS-H80-041522,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,4379,1,4012,0,0,0,0,0,2025-06-23,
+BPS-H80-012805,parcel under the point,https://maps.lakecountyil.gov/arcgis/rest/services/CCAO/TaxParcelViewerPro/MapServer/6,64998,1,12050,19366,173,0,6230,17756,2025-09-14,
+BPS-H80-041924,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,37491,1,36595,363,0,0,0,0,2025-08-03,
+BPS-H80-019141,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,220925,2,42922,23469,113898,73364,83213,22499,2025-06-21,
+BPS-H80-008724,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,32379,1,31933,0,0,0,0,0,2025-08-03,
+BPS-H80-013112,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,235179,1,30251,114205,63532,49699,64787,107131,2025-08-10,
+BPS-H80-029413,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,24918,1,21844,68,131,0,274,0,2025-08-03,
+BPS-H80-017682,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,315168,1,86525,82195,8137,781,16841,72336,2025-06-20,
+BPS-H80-029551,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,2952,1,2952,0,0,0,0,0,2025-07-03,
+BPS-H80-040284,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,59353,2,40612,5134,2318,1284,3998,0,2025-08-09,
+BPS-H80-036570,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,135117,2,65649,2197,23476,11303,24228,1980,2025-08-09,
+BPS-H80-032687,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,22379,1,22306,0,0,0,0,0,2025-08-03,
+BPS-H80-040975,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,510985,2,28651,146381,129303,28926,87959,140800,2025-06-23,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-014538,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,22152,1,18713,510,645,0,194,0,2025-08-03,
+BPS-H80-029696,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,3257,1,2950,0,306,0,0,0,2025-08-03,
+BPS-LAL-031796,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,477137,1,28122,189930,101573,10652,87938,188547,2025-06-23,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-027728,parcel under the point,https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1,209448,2,90741,19070,27868,5945,44179,11983,2025-08-09,
+BPS-H80-021012,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,403187,1,28039,69574,193797,134295,169189,69156,2025-06-23,
+BPS-H80-012501,parcel under the point,https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1,175144,2,46301,39940,36736,4775,20588,37097,2025-08-10,
+BPS-H80-035635,parcel under the point,https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1,217695,2,38285,39375,46853,12865,64946,38982,2025-08-10,
+BPS-H80-000718,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,159435,1,27552,36420,44028,7618,41401,35443,2025-06-23,
+BPS-H80-041786,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,36136,2,29184,0,237,0,2337,0,2025-08-03,
+BPS-H80-034175,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,98996,1,43683,17322,1741,279,4186,9488,2025-08-03,
+BPS-H80-032694,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,110352,2,36849,19486,2883,206,7882,17841,2024-07-02,
+BPS-H80-034341,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,20960,1,20896,0,0,0,0,0,2025-08-09,
+BPS-H80-018009,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,347495,6,175083,59039,58001,12986,23591,33157,2025-08-03,
+BPS-H80-014424,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,121481,2,38099,19611,44948,9139,15124,19128,2025-06-23,
+BPS-H80-013573,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,3360,1,1685,1301,124,0,0,0,2025-08-03,
+BPS-H80-039727,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,24003,2,22067,228,0,0,0,0,2025-06-03,
+BPS-H80-017527,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,109873,1,39961,55790,1005,0,601,36405,2025-08-03,
+BPS-H80-038193,,,,,,,,,,,,no parcel outline found
+BPS-H80-011914,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,147084,1,39547,19415,24906,5315,36220,18747,2025-09-14,
+BPS-H80-035305,parcel under the point,https://gis.dupageco.org/arcgis/rest/services/DuPage_County_IL/ParcelsWithRealEstateCC/FeatureServer/0,54886,1,19025,10248,1607,0,5923,6177,2025-09-14,
+BPS-H80-012851,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,354150,2,43754,34440,143965,31980,166104,29949,2025-06-24,
+BPS-H80-039680,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,25295,1,25097,0,56,0,0,0,2025-08-03,
+BPS-H80-012700,parcel under the point,https://gisshare.norfolk.gov/pubserver/rest/services/OpenData/Parcels/MapServer/1,37121,1,20656,5290,5207,525,1354,3116,2025-06-20,
+BPS-H80-012353,parcel under the point,https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1,152591,1,22022,20249,9632,128,73545,19094,2025-07-26,
+H80CS00476,parcel under the point,https://gis.willcountyillinois.com/server/rest/services/Basemap/Parcels_20/MapServer/0,2035970,7,144828,262629,1343508,1157781,1277860,218282,2025-08-09,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-041258,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,127137,1,42083,0,74776,66182,72765,0,2025-08-03,
+BPS-H80-003389,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,127137,1,42083,0,74776,66182,72765,0,2025-08-03,
+BPS-H80-013786,parcel under the point,https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0,138459,1,22649,52811,3228,0,15471,40651,2025-09-01,
+BPS-H80-021615,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,192875,1,30164,107439,29323,5425,11403,100379,2025-08-10,
+BPS-H80-027934,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,219466,6,39134,66937,56221,13119,16312,64385,2025-06-20,
+BPS-H80-010106,parcel under the point,https://gis03.roanokeva.gov/arcgis/rest/services/Public/Parcels/FeatureServer/0,71406,2,19755,13912,16212,5833,11999,12392,2025-04-28,
+BPS-LAL-036758,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,24002,2,18016,2455,268,0,495,1434,2025-08-03,
+BPS-H80-033081,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,127164,1,33865,49932,21229,1337,23591,44128,2025-09-14,
+BPS-H80-013911,parcel under the point,https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1,765667,2,28831,22397,447576,307702,658858,22199,2025-05-24,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-027885,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,22523,1,22318,0,57,0,0,0,2025-08-03,
+BPS-H80-019428,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,22523,1,22318,0,57,0,0,0,2025-08-03,
+BPS-H80-036711,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,1500993,20,259125,181649,642736,101192,759529,86572,2025-06-23,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-018872,,,,,,,,,,,,no parcel outline found
+BPS-H80-004362,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,63809,1,54742,751,0,0,3121,0,2024-07-02,
+BPS-H80-014879,parcel under the point,https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0,45884,2,18766,8835,9188,2616,3608,5710,2025-08-09,
+BPS-H80-008673,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,59252,1,19773,21201,8229,1666,5928,19180,2025-06-23,
+BPS-H80-013596,parcel under the point,https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/ParcelWebpublish/FeatureServer/0,486497,1,60398,124859,23511,315,128991,124067,2025-08-27,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-012281,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,21223,1,17064,135,532,0,0,0,2024-08-22,
+BPS-LAL-031330,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,20769,1,19281,0,245,0,0,0,2025-06-23,
+BPS-H80-036569,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,23992,1,20594,2069,323,0,0,0,2025-08-03,
+BPS-H80-027158,parcel under the point,https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0,22892,1,9696,3568,589,0,2618,997,2025-09-01,
+BPS-H80-004979,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,34883,1,16544,13779,756,0,0,9356,2025-08-03,
+BPS-H80-017071,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,553789,2,19837,21840,458925,421843,446489,21580,2025-07-05,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-043240,nearest parcel within 30 m,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,24758,1,23589,0,0,0,0,0,2025-08-03,
+BPS-LAL-040000,parcel under the point,https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0,5566,1,4136,58,8,0,0,0,2025-09-01,
+BPS-H80-021954,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,27553,1,25095,0,5,0,0,0,2025-06-11,
+BPS-H80-040275,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,93154,3,31171,32453,10245,4971,15225,9150,2025-08-03,
+BPS-H80-031495,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,90906,1,22735,38557,2671,0,8974,27309,2025-09-14,
+H80CS00840,,,,,,,,,,,,no parcel outline found
+BPS-H80-038109,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,183170,5,20416,50493,12194,2483,26627,26389,2024-07-02,
+BPS-H80-031298,parcel under the point,https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/ParcelWebpublish/FeatureServer/0,62393,1,20356,41169,0,0,0,28560,2025-08-27,
+BPS-H80-039644,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,45555,1,17385,16701,9405,2391,3550,12907,2025-06-23,
+BPS-H80-012688,parcel under the point,https://gisshare.norfolk.gov/pubserver/rest/services/OpenData/Parcels/MapServer/1,194683,2,68936,94735,5653,382,5918,85729,2025-06-20,
+BPS-H80-001232,parcel under the point,https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0,101188,1,26791,37062,2525,0,17565,27377,2025-09-01,
+BPS-H80-021329,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,346055,4,80199,56801,71531,21516,153494,33209,2025-09-14,
+BPS-H80-004669,,,,,,,,,,,,no parcel outline found
+BPS-H80-005834,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,59801,2,24863,9588,4102,428,6695,8216,2025-06-20,
+BPS-H80-011055,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,58633,2,14774,0,17449,11475,21314,0,2024-07-02,
+BPS-H80-019175,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,6625,1,6557,68,0,0,0,0,2025-08-03,
+BPS-H80-002087,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,45979,2,18716,9971,8870,1863,2747,6723,2025-08-03,
+BPS-H80-042164,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,1693043,4,111360,98418,175978,66578,1283313,92687,2025-06-12,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-015264,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,38688,1,17973,5252,1756,0,4481,4830,2025-08-03,
+BPS-H80-001454,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,9242,1,7821,0,0,0,0,0,2025-08-03,
+BPS-H80-002767,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,114419,3,27270,61188,13756,1677,4242,36247,2025-06-23,
+BPS-H80-000626,parcel under the point,https://rockgis.rockfordil.gov/arcgissvr/rest/services/Parcel_Ownership/MapServer/0,177738,3,27185,47654,19179,4998,29469,31164,2025-09-14,
+BPS-H80-040271,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,60876,1,26419,18498,505,0,4585,14444,2025-08-03,
+BPS-H80-013829,parcel under the point,https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1,1656270,17,296044,531699,412006,88144,171099,370592,2025-08-09,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-008113,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,6070,1,3038,32,166,0,1079,0,2025-08-03,
+BPS-H80-014829,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,583012,6,124619,123764,166611,16511,35244,123172,2025-06-20,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-010143,nearest parcel within 30 m,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,220828,2,22262,115404,38976,4192,29410,111171,2025-08-10,
+BPS-H80-025005,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,45855,2,37970,5479,15,0,0,2524,2025-09-14,
+BPS-H80-004134,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,9289,1,8359,0,0,0,0,0,2025-08-03,
+BPS-H80-001993,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,13180,1,11002,0,0,0,0,0,2025-08-03,
+BPS-H80-005187,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,24794,4,16513,16,4333,545,1978,0,2025-08-03,
+BPS-H80-038666,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,224182,1,21366,42111,61321,17866,122325,41206,2025-06-12,
+BPS-H80-011604,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,40748,1,16421,20190,1336,0,0,12911,2025-08-03,
+BPS-H80-036655,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,32827,1,23737,2859,764,0,1141,719,2025-08-03,
+BPS-H80-007610,parcel under the point,https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1,534091,6,52396,21483,122223,7400,183170,20399,2025-07-26,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-009435,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,3306,1,1413,1585,0,0,0,0,2025-08-03,
+BPS-H80-001280,parcel under the point,https://maps.lakecountyil.gov/arcgis/rest/services/CCAO/TaxParcelViewerPro/MapServer/6,678585,5,35690,57052,112099,14855,382272,54151,2025-09-14,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-033871,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,12472,1,10699,0,21,0,0,0,2025-08-03,
+BPS-LAL-037210,,,,,,,,,,,,no parcel outline found
+BPS-H80-033017,parcel under the point,https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1,85438,1,20051,15627,24544,4760,13668,15361,2025-08-09,
+BPS-H80-018674,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,16309,1,15592,239,0,0,0,0,2025-08-03,
+BPS-H80-018774,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,95005,1,15547,42621,17896,610,13001,41033,2025-09-14,
+BPS-H80-042337,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,79746,1,19692,31807,13941,5890,8598,30942,2025-06-12,
+BPS-H80-033876,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,26704,2,20939,0,261,0,2420,0,2024-07-02,
+BPS-H80-027580,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,181473,1,21277,36697,59928,12951,20113,27815,2025-06-03,
+BPS-H80-012684,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,84174,2,21283,36442,14032,1021,4359,33322,2025-06-23,
+BPS-H80-005641,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,29750,2,22632,251,3789,0,0,0,2025-08-03,
+BPS-H80-027780,parcel under the point,https://www.fairfaxcounty.gov/euclid/rest/services/GIS/Property/MapServer/1,60918,1,11983,20310,25940,9682,9854,19100,2025-08-30,
+BPS-H80-032530,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,13105,1,10841,289,240,0,349,0,2025-08-03,
+BPS-H80-013054,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,104728,1,18753,0,29575,11531,66498,0,2025-04-28,
+BPS-H80-028158,nearest parcel within 30 m,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,2457,3,1972,0,0,0,0,0,2024-06-25,
+BPS-LAL-035951,,,,,,,,,,,,no parcel outline found
+BPS-H80-021633,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,124929,5,22136,40959,25744,3345,13284,40381,2025-09-14,
+BPS-H80-009324,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,69156,1,12240,16878,21020,3659,13886,13672,2025-06-20,
+BPS-H80-027985,parcel under the point,https://gis.dupageco.org/arcgis/rest/services/DuPage_County_IL/ParcelsWithRealEstateCC/FeatureServer/0,2692992,27,448824,434710,500938,17766,233062,239787,2025-09-14,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-004377,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,6254,1,4845,396,35,0,0,0,2025-08-03,
+BPS-H80-021022,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,458591,3,41149,0,346640,318470,374847,0,2025-06-03,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-029879,parcel under the point,https://gisshare.norfolk.gov/pubserver/rest/services/OpenData/Parcels/MapServer/1,123329,2,19046,31069,26603,3283,16923,29558,2025-06-20,
+BPS-H80-040016,,,,,,,,,,,,no parcel outline found
+BPS-H80-001154,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,57747,1,14051,28041,10031,2246,2759,24327,2025-08-03,
+BPS-H80-003653,parcel under the point,https://gis.dupageco.org/arcgis/rest/services/DuPage_County_IL/ParcelsWithRealEstateCC/FeatureServer/0,27999,1,23464,0,362,0,0,0,2025-09-14,
+BPS-H80-036654,parcel under the point,https://rockgis.rockfordil.gov/arcgissvr/rest/services/Parcel_Ownership/MapServer/0,183897,1,41817,50849,3338,426,14371,48060,2025-09-14,
+BPS-H80-021163,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,325957,2,45587,53493,158370,87172,91526,43404,2025-07-05,
+BPS-H80-001399,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,478606,5,61693,626,169263,65048,361267,0,2025-06-23,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-032476,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,2640,2,1185,0,936,0,0,0,2025-08-03,
+BPS-H80-005196,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,12871,1,11470,0,0,0,0,0,2025-08-03,
+BPS-H80-035991,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,89628,1,17424,21024,5217,670,8646,20478,2025-06-20,
+BPS-H80-041016,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,13596,2,13257,218,0,0,0,0,2025-08-03,
+BPS-H80-036323,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,72593,1,19943,13496,10384,1379,6463,7427,2025-08-03,
+BPS-H80-003889,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,91504,1,18536,20152,9511,490,8642,18599,2025-06-24,
+BPS-H80-003541,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,3152,1,3033,0,27,0,0,0,2025-08-03,
+BPS-H80-001557,parcel under the point,https://gis.willcountyillinois.com/server/rest/services/Basemap/Parcels_20/MapServer/0,2035970,7,144828,262629,1343508,1157782,1277860,218282,2025-08-09,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-018300,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,312650,1,16782,0,186197,90084,265959,0,2025-04-29,
+BPS-H80-010705,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,22693,1,12204,3295,2649,0,0,0,2025-06-23,
+BPS-H80-017333,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,58195,1,12990,24502,4317,0,2257,18925,2025-08-03,
+BPS-H80-003332,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,15745,1,6236,7810,117,0,0,4612,2025-08-03,
+BPS-H80-029721,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,129909,1,32725,6250,19061,1239,63788,5810,2022-10-09,
+BPS-H80-042599,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,122845,1,38573,4377,30518,7881,58765,3594,2025-09-14,
+BPS-H80-039987,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,87970,1,38182,10007,1837,0,15562,9808,2025-08-03,
+BPS-H80-024820,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,87970,1,38182,10007,1837,0,15562,9808,2025-08-03,
+BPS-H80-027148,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,407785,1,272,24062,315937,270946,334930,19443,2025-06-03,
+BPS-H80-015423,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,18910,1,18270,341,105,0,0,0,2025-08-03,
+BPS-H80-002407,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,6894,1,6103,0,0,0,0,0,2025-08-03,
+BPS-H80-040218,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,3449,1,3000,270,10,0,0,0,2025-08-03,
+BPS-H80-027911,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,176045,2,31670,27661,62765,15627,25455,26762,2025-06-20,
+BPS-H80-036788,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,180749,1,17081,62966,74117,54635,65376,56974,2025-07-05,
+BPS-H80-040109,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,3375,1,3028,9,0,0,0,0,2025-08-03,
+BPS-H80-042499,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,24431,2,16547,7586,24,0,0,4188,2025-07-03,
+BPS-H80-014720,parcel under the point,https://gis.dupageco.org/arcgis/rest/services/DuPage_County_IL/ParcelsWithRealEstateCC/FeatureServer/0,379097,2,11909,51891,245363,176453,262344,48972,2025-09-14,
+BPS-H80-033469,nearest parcel within 30 m,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,264030,1,582,0,34974,2002,208124,0,2025-08-03,
+BPS-H80-036427,parcel under the point,https://gisweb.pwcva.gov/arcgis/rest/services/Maps/APN/MapServer/0,96598,1,10224,18222,33037,4578,18505,17205,2025-08-09,
+BPS-H80-040372,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,17597,1,15848,0,51,0,0,0,2025-08-03,
+BPS-H80-003231,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,126962,2,20089,12522,50355,13906,35870,11454,2025-06-24,
+BPS-H80-036124,parcel under the point,https://services1.arcgis.com/ue5fMdTkPeHLCobS/arcgis/rest/services/Fairfax_City_Parcels/FeatureServer/0,108121,1,29695,17679,0,0,26164,8544,2025-08-09,
+BPS-H80-007741,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,4006,1,3473,1,0,0,0,0,2025-08-03,
+BPS-H80-012753,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,2734,1,2299,3,0,0,0,0,2025-08-03,
+BPS-H80-034114,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,140855,1,34082,77156,3514,299,10074,61786,2025-08-09,
+H80CS33660,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,209758,2,21107,98896,57020,31683,58300,94525,2025-06-23,
+BPS-H80-009298,nearest parcel within 30 m,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,6252,2,6099,0,0,0,0,0,2025-08-03,
+BPS-H80-002110,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,159051,5,62560,60448,4658,466,6500,47595,2025-08-03,
+BPS-H80-030177,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,6021,1,5999,0,0,0,0,0,2025-08-03,
+BPS-H80-005295,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,15087,1,10230,2072,803,0,0,0,2025-08-03,
+BPS-H80-033882,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,11208,1,10982,0,0,0,0,0,2025-08-03,
+BPS-H80-039219,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,564079,8,157373,218390,34882,5181,25632,190203,2025-07-03,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-030280,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,9858,2,7360,9,156,0,759,0,2025-06-11,
+BPS-H80-017972,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,329770,5,88970,0,19800,969,125628,0,2025-04-17,
+BPS-H80-008368,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,157578,4,38787,79146,12387,1949,5276,73538,2025-06-24,
+BPS-H80-018597,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,912893,3,28809,5200,62821,9440,434482,5000,2025-04-18,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-037826,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,353254,2,15839,58555,184167,104384,122012,58085,2025-04-29,
+BPS-H80-010968,parcel under the point,https://gis.dupageco.org/arcgis/rest/services/DuPage_County_IL/ParcelsWithRealEstateCC/FeatureServer/0,104442,1,16077,22256,17847,7435,24515,20832,2025-08-09,
+BPS-H80-012065,parcel under the point,https://services3.arcgis.com/nLnrKGwI08veJ5uu/arcgis/rest/services/Parcels/FeatureServer/0,1298087,3,65450,105013,239852,3563,635170,56239,2025-10-01,large parcel (over 10 acres): likely a campus or shopping center
+BPS-LAL-039531,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,14119,1,8606,2099,229,0,0,965,2025-08-03,
+BPS-H80-001848,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,53859,1,13522,8158,6384,1441,7964,5633,2025-04-17,
+BPS-H80-040041,,,,,,,,,,,,no parcel outline found
+BPS-H80-010462,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,439274,1,13373,28836,134137,32331,346222,17855,2025-04-18,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-011298,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,39885,2,31530,1508,345,0,1497,0,2025-06-23,
+BPS-H80-012914,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,93032,1,12934,11028,46882,18019,52396,10168,2025-04-28,
+BPS-H80-001340,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,98590,3,25921,24693,2073,0,12366,12885,2024-08-23,
+BPS-H80-000899,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,117043,1,29776,20832,18271,2304,18038,20043,2025-09-14,
+BPS-H80-040217,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,545954,3,36099,32998,171450,64275,377298,25294,2025-08-03,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-013545,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,38657,1,14865,11668,4611,648,4035,7609,2025-08-03,
+BPS-LAL-041177,,,,,,,,,,,,no parcel outline found
+BPS-H80-040591,,,,,,,,,,,,no parcel outline found
+BPS-H80-027022,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,2877,2,2796,30,0,0,0,0,2025-08-03,
+BPS-H80-042403,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,9753,1,9660,22,0,0,0,0,2025-08-03,
+BPS-H80-039262,parcel under the point,https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1,55223,1,12034,13082,4373,309,4767,12048,2025-06-26,
+BPS-H80-010516,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,9971,1,9532,0,11,0,0,0,2025-08-03,
+BPS-H80-040215,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,15462,2,14680,0,16,0,0,0,2025-08-03,
+BPS-H80-001066,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,331823,3,86484,168452,43785,18426,20285,140482,2025-06-20,
+BPS-H80-007792,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,45642,1,12331,20866,4646,892,1341,17601,2025-06-20,
+BPS-H80-041687,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,110352,2,36849,19486,2883,206,7882,17841,2024-07-02,
+BPS-H80-004665,,,,,,,,,,,,no parcel outline found
+BPS-H80-031958,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,224068,14,100411,37662,12094,1707,11113,13597,2025-06-20,
+BPS-H80-005925,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,215993,1,28581,18155,31587,2103,131113,7718,2025-09-14,
+BPS-H80-018259,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,20536,1,14306,0,1370,0,0,0,2025-08-03,
+BPS-H80-004608,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,148151,4,52545,75824,1657,0,2348,70272,2025-08-03,
+BPS-H80-000661,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,230569,4,28516,62255,119429,56409,75384,57886,2025-07-03,
+BPS-H80-042928,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,47601,1,9351,13342,1333,0,4869,10030,2025-08-03,
+BPS-H80-042488,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,610520,2,24247,33679,471014,329400,411808,33287,2022-09-21,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-004213,nearest parcel within 30 m,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,54007,1,22513,27255,2,0,308,18820,2025-06-03,
+BPS-H80-041007,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,54007,1,22513,27255,2,0,308,18820,2025-06-03,
+BPS-H80-002976,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,40003,1,11874,7722,3671,254,7043,4517,2025-06-20,
+BPS-H80-038619,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,13807,1,7846,4892,0,0,0,2608,2025-06-20,
+BPS-H80-003497,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,625961,2,14183,39664,541825,506759,526309,37502,2025-04-28,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-035456,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,5595,1,4239,0,132,0,0,0,2025-04-29,
+BPS-H80-031060,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,28747,1,11338,0,54,0,6262,0,2022-10-10,
+BPS-H80-018211,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,91681,1,12715,51315,20323,5194,6974,46483,2025-07-05,
+BPS-H80-005743,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,37966,3,17107,3920,1610,411,3320,3408,2025-09-14,
+BPS-H80-009461,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,64336,1,18738,16622,10346,1926,9273,14285,2025-08-03,
+BPS-H80-013325,parcel under the point,https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/ParcelWebpublish/FeatureServer/0,30438,1,24971,254,119,0,472,0,2025-08-27,
+BPS-H80-040547,nearest parcel within 30 m,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,9181,1,9168,0,0,0,0,0,2025-08-03,
+BPS-H80-027306,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,69751,1,13410,24402,10265,1295,18559,21093,2025-08-03,
+BPS-H80-021402,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,67260,2,12791,36927,6808,2225,3405,28378,2025-06-23,
+BPS-H80-014926,parcel under the point,https://gis.ohiodnr.gov/arcgis/rest/services/OIT_Services/odnr_landbase_v2/MapServer/4,122857,3,25716,8497,46791,6199,57608,8294,2025-06-03,
+BPS-H80-001571,parcel under the point,https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Mapbase_SDEDATA_Parcels_Legal_v2025/FeatureServer/0,64860,1,12981,21286,17035,2361,3780,12390,2025-09-14,
+BPS-LAL-040439,,,,,,,,,,,,no parcel outline found
+BPS-H80-010615,parcel under the point,https://services.wvgis.wvu.edu/arcgis/rest/services/Planning_Cadastre/WV_Parcels/MapServer/0,531251,8,111529,82997,65285,30941,165422,75000,2022-09-21,large parcel (over 10 acres): likely a campus or shopping center
+BPS-H80-040272,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,22753,1,10786,4492,5614,2759,2852,1601,2025-08-03,
+BPS-H80-031425,nearest parcel within 30 m,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,127482,1,1111,7350,59270,20714,99783,5628,2025-06-26,
+BPS-LAL-040611,,,,,,,,,,,,no parcel outline found
+BPS-H80-010640,parcel under the point,https://gis.southbendin.gov/arcgis/rest/services/LandRecords/Parcels_County/MapServer/0,78294,1,33273,32762,743,0,1293,27877,2025-09-01,
+BPS-H80-040326,parcel under the point,https://services.nconemap.gov/secure/rest/services/NC1Map_Parcels/FeatureServer/1,168144,4,38137,32308,6034,0,30289,26055,2025-07-08,
+BPS-H80-007929,parcel under the point,https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0,77359,4,12063,49631,7036,2560,6943,41196,2025-06-26,
+BPS-H80-035735,parcel under the point,https://gis.franklincountyohio.gov/hosting/rest/services/ParcelFeatures/Parcel_Features/FeatureServer/0,40599,1,31748,1597,2022,0,768,1114,2025-06-23,
+BPS-H80-040155,parcel under the point,https://gis.cookcountyil.gov/traditional/rest/services/cookVwrDynmc/MapServer/44,107895,1,39245,16962,11527,978,12015,12488,2025-08-03,
