@@ -1,0 +1,299 @@
+site_id,site_name,building_rule,building_id,footprint_sqft,height_m,num_floors,num_floors_underground,footprint_source
+D000,0382 - NEMS - 2633 San Bruno,largest within 40 m,835273fa-de50-4c81-adbb-4cdf332fc800,9174.0,13.0,,,OpenStreetMap
+D001,0433 - La Clinica - 1525 Fruitvale,largest within 40 m,87dbbccd-cae8-4e85-b5c0-aa319ddd315d,9689.0,8.197975158691406,,,OpenStreetMap
+D002,0410 - Ko'olauloa HC - 56-119 Pualalea,largest within 40 m,b04f67ef-b81e-40d5-8f29-1eac488dfe02,2221.0,3.080430030822754,,,Microsoft ML Buildings
+D003,0384 - Lifelong MC - 150 Harbor Way,largest within 40 m,643ef79c-5992-47cb-a4f4-5efec497af8c,2771.0,3.755079746246338,,,OpenStreetMap
+D004,0263 - Lifelong MC - 2031 Sixth,largest within 40 m,4e8f94fb-9a11-4e2a-b391-f754562af028,11090.0,6.495681285858154,,,OpenStreetMap
+D005,0429 - La Clinica - 1030 International,largest within 40 m,24c0cf0e-0bce-4e73-bd62-daba58e220be,12005.0,,,,OpenStreetMap
+D006,0425 - PHN - 200 Prushnok Dr,largest within 40 m,97ffba97-3fde-41ff-85f4-9d5ea8c62096,10905.0,5.068088531494141,,,OpenStreetMap
+D007,0427 - PHN - 30 Pinnacle Dr,largest within 40 m,f3e1f859-8f32-4fc9-b688-6d9201c57e40,8157.0,,,,OpenStreetMap
+D008,0426 - PHN - 5594 OH-7,no building within 40 m,,,,,,
+D009,0352 - Norwalk CHC - 120 Connecticut Ave,largest within 40 m,a3888f08-fbe4-44c5-9063-225afc754b8a,24406.0,5.0011491775512695,,,OpenStreetMap
+D010,0370 - PP Great Northwest - 839 S Beretania,largest within 40 m,1650ee5a-1e12-439d-b6c7-acddf1f1e58a,43149.0,,5.0,,OpenStreetMap
+D011,0375 - Kalihi-Palama - 952 N King,largest within 40 m,a802238c-f011-49f7-9058-e1b4ba9aa403,7819.0,4.824730396270752,,,Microsoft ML Buildings
+D012,0373 - Kalihi-Palama - 710 N King,largest within 40 m,97a9a73c-8b14-4427-b4d7-3482466d4550,11735.0,,,,OpenStreetMap
+D013,0374 - Kalihi-Palama - 915 N King,largest within 40 m,092ea718-d2ae-48ad-a2bf-0c19b847b4e5,13500.0,6.145009994506836,,,Microsoft ML Buildings
+D014,0063 - South Boston - 409 W Broadway,largest within 40 m,7b525737-e3a2-4d0e-bd13-f8a4ec92fc27,12111.0,18.9,,,OpenStreetMap
+D015,0073 - Codman Square - 450 Washington St,largest within 40 m,fe2d203f-aa1b-477e-8917-a832ccfd99a8,114708.0,29.0,6.0,,OpenStreetMap
+D016,0102 - NOAH Helps - 9015 N 3rd St,largest within 40 m,5b2a5e88-0025-406b-8eb7-9d665bdf844b,12351.0,3.3,,,OpenStreetMap
+D017,0139 - Wesley Community & Health Center - 1625 North 39th Avenue,largest within 40 m,69d5d764-647b-4a5a-9b54-c38eb5554c8f,10779.0,4.230667591094971,,,OpenStreetMap
+D018,0141 - Osborn Family Health Center - 94-99 Haddon Ave - New Clinic,largest within 40 m,8dd373f7-aa48-4bcf-9d1a-a9a9037c7940,13640.0,5.726944446563721,,,OpenStreetMap
+D019,0152 - Chinatown Service Center - 726 East Main St,no building within 40 m,,,,,,
+D020,0156 - Charles River Community Health - 495 Western Ave,largest within 40 m,2c18a30e-4e68-460e-8e5e-b235feff8b74,28512.0,18.0,5.0,,OpenStreetMap
+D021,0174 - AltaMed - 8627 Atlantic Ave (South Gate),no building within 40 m,,,,,,
+D022,0175 - AltaMed - 1300 S Sunset Ave (West Covina),largest within 40 m,59c1bc7c-b6c2-4e2e-ad40-3e4e28706a38,16522.0,12.2,,,OpenStreetMap
+D023,0181 - LBU Clinics - 3111 Sylvan,largest within 40 m,48600fdb-fd94-4690-8270-c8d557b0e6a9,13461.0,4.8,,,OpenStreetMap
+D024,0182 - LBU Clinics - 4732 W Illinois,largest within 40 m,31b43bad-5d1f-4439-bdff-9d2e928d0c30,25470.0,,,,OpenStreetMap
+D025,0183 - LBU Clinics -  809 Singleton,largest within 40 m,ecbc7222-7bf3-4b58-89c6-f73e89073217,13017.0,8.699549674987793,,,OpenStreetMap
+D026,0204 - HOPE Clinic 13930 Bellaire Blvd,no building within 40 m,,,,,,
+D027,0219 - One Community Health OR - 849 Pacific Ave,largest within 40 m,4f799d4c-5efc-4f48-88a7-52eaf9adec2c,20724.0,,,,OpenStreetMap
+D028,0220 - One Community Health OR - 1040 Webber,no building within 40 m,,,,,,
+D029,0316 - PP NorCal - 2 H Street,largest within 40 m,1ead5283-47fb-4c02-861e-c588e1d95145,18693.0,5.695193290710449,,,OpenStreetMap
+D030,0222 - Virginia Garcia Wellness Center - 1151 Adair,largest within 40 m,7775d43f-3287-4f24-8d17-5a68cb4af6d2,22701.0,6.904262542724609,2.0,,OpenStreetMap
+D031,0225 - New Horizons HC - 191 E Price Rd,largest within 40 m,6afdefd6-3424-4d62-b4a3-00eaebf8aa71,4177.0,,,,OpenStreetMap
+D032,0226 - Heart of FL - 2553 E Silver Springs,largest within 40 m,58b7b4ea-62f5-48d8-81d3-ba82f7ee53ac,6284.0,4.7954230308532715,,,Microsoft ML Buildings
+D033,0227 - Heart of FL - 5051 SE 110th,largest within 40 m,f81fcf12-563c-4f2c-9a71-f2c0ae471e41,8231.0,5.0,,,OpenStreetMap
+D034,0238 - Atlanticare HS - 1401 Atlantic Ave,largest within 40 m,7ea616d7-33e2-42e4-90bf-9c554ae7d328,52492.0,8.498427391052246,,,OpenStreetMap
+D035,0304 - Banner Health - 3838 N Campbell Ave,largest within 40 m,b9cec5ce-adb9-4dcd-8ae6-496c1313c480,46305.0,9.95171070098877,,,OpenStreetMap
+D036,0206 - St Johns CH - 2115 N Wilmington Ave,largest within 40 m,96510631-8f5c-4dfd-b9d9-96b4976ccdcb,7118.0,5.1,,,OpenStreetMap
+D037,0309 - St Johns CHC - 1500 N Waterman,largest within 40 m,086d2fcb-be80-402c-ac67-564ecdbf9a9b,3103.0,3.9125068187713623,,,Microsoft ML Buildings
+D038,0312 - St Johns CHC - Indio - 82025 CA 111,largest within 40 m,f70c7ff9-8640-4a28-afc3-18ba4a2b61dd,3438.0,,,,OpenStreetMap
+D039,0313 - St Johns CHC - 5717 S Hoover,largest within 40 m,9cb69f5c-1972-4e0e-9076-fff4b4ab7aa0,11006.0,6.8,,,OpenStreetMap
+D040,0314 - St Johns CHC - 808 W 58th,largest within 40 m,8fcdc980-6840-419b-a3e8-a3c6d1c07340,15988.0,6.0,,,OpenStreetMap
+D041,0207 - Aszkenazy Development - 601 S Brand,largest within 40 m,dd6bf274-62e9-4786-8360-956aeb8a2e1f,5990.0,12.5,,,OpenStreetMap
+D042,0208 - Aszkenazy Development -  217 N Maclay Ave,largest within 40 m,7d261b1f-1fa0-486d-988a-9393b32275a4,10897.0,9.1,2.0,,OpenStreetMap
+D043,0179 - FIRM - 1940 N Fresno,no building within 40 m,,,,,,
+D044,0180 - FIRM - 2630 E Weldon,largest within 40 m,c71e7ce4-1964-46c5-a2f7-6789e72e1a0e,6175.0,3.94909405708313,2.0,,OpenStreetMap
+D045,0342 - Brighter Beginnings - 512 W 5th,largest within 40 m,45b90080-db48-4ea3-bd46-82cec7ada77b,3486.0,,,,Microsoft ML Buildings
+D046,0337 - Brighter Beginnings - 2727 Macdonald Ave,largest within 40 m,1059c4df-a456-40c3-8f26-20064b8bcdbb,16456.0,9.789318084716797,,,OpenStreetMap
+D047,0327 - Clinica Sierra Vista - 67 Evans Rd,largest within 40 m,d9284562-4795-4f1b-8b45-0284abeedfb7,2562.0,5.301275730133057,,,Microsoft ML Buildings
+D048,0338 - DePaul CHC - 1030 Lesseps,largest within 40 m,7c160b13-d7da-40c5-b397-9ba32b75de0b,16419.0,8.862737655639648,,,OpenStreetMap
+D049,0339 - DePaul CHC - 5630 Read Blvd,largest within 40 m,efae19a3-f853-4375-8fad-74b89646e818,20287.0,12.810735702514648,,,OpenStreetMap
+D050,0356 - JWCH Institute - 12360 Firestone,largest within 40 m,40e88e85-6fb6-4732-b469-33ac7f717929,6604.0,3.9,,,OpenStreetMap
+D051,0354 - JWCH Institute - 3590 E Imperial,largest within 40 m,bb0ddebe-c9a6-4942-a0f3-33233a4b90da,6459.0,7.4,,,OpenStreetMap
+D052,0357 - JWCH Institute - 6912 Ajax,largest within 40 m,f8034980-7e32-4995-8ed7-4e0f22bbf277,63216.0,13.6,,,OpenStreetMap
+D053,0358 - JWCH Institute - 45104 10th St,largest within 40 m,3d5c5858-5e14-4f9e-910f-6ecc94e77d15,11075.0,13.5,,,OpenStreetMap
+D054,0371 - Jett Foundation,largest within 40 m,ebab8ea2-cf73-493e-993a-d0777b0e9765,2220.0,5.41767692565918,,,OpenStreetMap
+D055,0290 - LifeLong MC - 2023 Vale,largest within 40 m,5a57e019-0997-480c-9466-07ca235b17ac,15254.0,5.736410140991211,,,OpenStreetMap
+D056,0278 - CSM - Hatimedik,no building within 40 m,,,,,,
+D057,0385 - NWCOH - The Haven (Existing+Expansion),largest within 40 m,045dfe4b-10e9-4f6f-baa2-7633d6da835d,1155.0,3.9015676975250244,,,Microsoft ML Buildings
+D058,0387 - NWCOH - The Haven (Community Center),largest within 40 m,045dfe4b-10e9-4f6f-baa2-7633d6da835d,1155.0,3.9015676975250244,,,Microsoft ML Buildings
+D059,0147 - OLE+Communicare - 1519 Gateway,no building within 40 m,,,,,,
+D060,0201 - OLE Communicare UpValley HC,no building within 40 m,,,,,,
+D061,0394 - Kaiser - Mapunapuna MOB - 2828 Paa St,largest within 40 m,9bb414af-93f3-44e9-9d14-f2fc9d127e91,38798.0,7.476738929748535,,,OpenStreetMap
+D062,0086 - Clinica Colorado (Pecos) - 1701 W 72nd Ave,largest within 40 m,4a206414-1348-4605-a5c2-bcc8bd32777c,14219.0,5.800504207611084,,,OpenStreetMap
+D063,0178 - Clinica Colorado (Thornton) - 8990 Washington St,no building within 40 m,,,,,,
+D064,0088 - CHASS - 5635 W Fort St,largest within 40 m,643bf601-4a84-4273-b024-60fb43bad225,16047.0,7.3,,,OpenStreetMap
+D065,0099 - Waimanalo HC - ʻAlua 41-1295 Kalanianaʻole Hwy,largest within 40 m,fd890123-4c79-4aa4-9390-83222384a565,6686.0,,,,Microsoft ML Buildings
+D066,0140 - Northside Christian Health Center - 816 Middle Street,largest within 40 m,1663ed2c-6792-4414-a942-f15660862d75,5409.0,,,,OpenStreetMap
+D067,0153 - Redwood Coast Medical Services - 46900 Ocean Drive,largest within 40 m,18dae199-834f-4d2a-b050-e2f7c496542d,2807.0,5.04276180267334,,,Microsoft ML Buildings
+D068,"0190 - Pueblo CHC - STORAGE Colorado Clinic, 300 Colorado Ave",largest within 40 m,a7cd8bda-ed86-4c1d-bb0b-4a47220a0227,15878.0,11.658995628356934,3.0,,OpenStreetMap
+D069,"0191 - Pueblo CHC - STORAGE Eastside Clinic, 1301 E 7th Street",largest within 40 m,d0f17d79-5688-49df-aac6-46aa9e3309ae,22514.0,,,,OpenStreetMap
+D070,0192 - Pueblo CHC - SOLAR 328 Avondale Boulevard,largest within 40 m,5cb47675-8725-438d-91ed-b7ed94809a37,3704.0,4.158807277679443,1.0,,OpenStreetMap
+D071,0192 - Pueblo CHC - STORAGE 328 Avondale Boulevard,largest within 40 m,5cb47675-8725-438d-91ed-b7ed94809a37,3704.0,4.158807277679443,1.0,,OpenStreetMap
+D072,0193 - Pueblo CHC - SOLAR O'Rourke Dental Clinic - 2030 Lake Avenue,no building within 40 m,,,,,,
+D073,0193 - Pueblo CHC - STORAGE O'Rourke Dental Clinic - 2030 Lake Avenue,no building within 40 m,,,,,,
+D074,0200 - Little Rivers HC - 65 Main St,largest within 40 m,79bbd860-9d7f-4907-8f06-cdc12cf0630c,5388.0,3.0641114711761475,,,OpenStreetMap
+D075,0210 - Pueblo CHC - STORAGE 110 E Routt,largest within 40 m,a7cd8bda-ed86-4c1d-bb0b-4a47220a0227,15878.0,11.658995628356934,3.0,,OpenStreetMap
+D076,0217 - UCHC - 15921 Ajo Way,no building within 40 m,,,,,,
+D077,0233 - Cornerstone Care - 140 Church St,largest within 40 m,88730a39-44c7-4874-a3b5-646c83cd1b80,1794.0,2.3760950565338135,,,Microsoft ML Buildings
+D078,0234 - Cornerstone Care - 120 Locust Ave,largest within 40 m,e81fccf3-85c9-4f36-84e1-8e128645b25b,2551.0,4.131771087646484,,,Microsoft ML Buildings
+D079,0034 - TVHC - 22331 Mission Blvd,largest within 40 m,4ed812ac-6f06-48dc-9cae-0a06fabb2541,15979.0,6.414011001586914,,,OpenStreetMap
+D080,0240 - TVHC - 16110 E. 14th St,largest within 40 m,c0b543f6-c734-4d16-aa8f-678768f4cdd6,23993.0,,5.0,,OpenStreetMap
+D081,0265 - Waianae CCHC - Nanakuli Clinic,largest within 40 m,a1f5832f-221d-4f25-a9a2-8706bf211585,2299.0,,,,OpenStreetMap
+D082,0277 - Wahiawa CHC - 302 California Ave,largest within 40 m,b28e71ee-9100-4e15-a26c-c1559473d03b,18360.0,7.160313129425049,,,OpenStreetMap
+D083,0286 - Petaluma HC - 1179 North McDowell,largest within 40 m,b783e4a2-466d-4452-bcd8-c9c53f5b69bb,158113.0,8.224016189575195,,,OpenStreetMap
+D084,0287 - OCH Sacramento - 3540 Kings Way,largest within 40 m,4700ea9e-d2cc-4c30-9a3e-9c9d17ed3e65,16303.0,9.77747917175293,,,OpenStreetMap
+D085,0288 - Molokai CHC - 30 Oki Pl,largest within 40 m,70ad4a1e-489d-4a31-9c05-847de7fc37a1,3794.0,,,,OpenStreetMap
+D086,0289 - HealthFirst MA - 387 Quarry St,largest within 40 m,7ec4fe9c-60d9-4db7-9b5c-8eac1e62f558,68337.0,8.121769905090332,,,OpenStreetMap
+D087,"0295 - HICHC - 16-192 Pili Mua St, Keaʻau",largest within 40 m,a8abced5-25ee-4d36-a6c2-11fe0e9c2c4d,8837.0,4.007524490356445,,,OpenStreetMap
+D088,"0296 - HICHC - 95-5583 Mamalahoa Hwy, Kaʻū",no building within 40 m,,,,,,
+D089,"0297 - HICHC - 450 Kilauea, Hilo",largest within 40 m,bd87a26d-0667-44fa-bac9-63621aa26642,2881.0,,,,OpenStreetMap
+D090,0300 - Lynn CHC - 269 Union,largest within 40 m,8bc39937-5a75-4472-a70c-46d04b46d566,51005.0,5.8957953453063965,,,OpenStreetMap
+D091,0301 - Lynn CHC - 273 Union,largest within 40 m,8bc39937-5a75-4472-a70c-46d04b46d566,51005.0,5.8957953453063965,,,OpenStreetMap
+D092,0305 - Migrant Health Center - Main Clinic 491 Calle Ramon,largest within 40 m,7e2418e8-df72-4364-b4f0-71503d4eb9d0,3866.0,,,,OpenStreetMap
+D093,0317 - Hana Health Front Lot - Main Clinic,no building within 40 m,,,,,,
+D094,0318 - Hana Health Front Lot - Kitchen + Hale Koʻula (Rehab),no building within 40 m,,,,,,
+D095,0330 - Migrant Health - Guanica Pharmacy,no building within 40 m,,,,,,
+D096,0331 - Migrant Health - Guanica Clinic,no building within 40 m,,,,,,
+D097,0332 - Migrant Health - San Sebastian,contains the point,4c67abec-f7e4-4a25-a2d0-e4bd7a9bde5f,1738.0,,,,OpenStreetMap
+D098,0333 - Southwest HS - 1311 N Mildred,largest within 40 m,21324309-c47f-4e81-bb26-ddcab4e0d821,1591.0,7.256774425506592,,,OpenStreetMap
+D099,0315 - Mendocino CHC - 1240 Airport Park,largest within 40 m,d189402a-9f83-4f0f-b8e5-bbf549a44294,3792.0,5.827744483947754,,,Microsoft ML Buildings
+D100,0365 - Orchard Community Church - 8180 Telephone,largest within 40 m,dfa83c8c-a027-46e3-abb5-ecc058a3541e,3564.0,5.687655925750732,,,Esri Community Maps
+D101,0345 - Community MC - 2349 N California St,largest within 40 m,c00ad915-e9f8-47ef-ace1-c40481cda69e,6903.0,3.3067357540130615,,,OpenStreetMap
+D102,0348 - Community MC - 201 N Stanislaus St,largest within 40 m,e8bfb733-f900-4b23-b539-a8ebfba4a646,20355.0,10.652535438537598,,,OpenStreetMap
+D103,0344 - Community MC - 1031 Waterloo Rd,largest within 40 m,9cf6cf98-3d8e-4f3a-83b9-2f28b7255705,3535.0,,,,OpenStreetMap
+D104,0346 - Community MC - 83 W March Lane,largest within 40 m,cc0df539-5445-4b6d-9ee8-eabe7d3eac45,16355.0,5.093519687652588,,,OpenStreetMap
+D105,0349 - Community MC - 2524 E Main St,largest within 40 m,72351ae7-abdc-45ce-8582-ef06081d36eb,9092.0,4.243952751159668,,,OpenStreetMap
+D106,0202 - SB Botanic Garden,no building within 40 m,,,,,,
+D107,0213 - Connecticut Insititute for Communities,largest within 40 m,118db641-0926-4578-9267-fa2aee20f699,11376.0,11.184065818786621,5.0,,OpenStreetMap
+D108,0363 - Kaiser - 5251 Viewridge,largest within 40 m,946be2b9-2315-41cb-93fa-f395c6ff9b85,9251.0,5.836299419403076,,,OpenStreetMap
+D109,0143 - Urban Health Plan - 345 Soundview Avenue,largest within 40 m,e357a5cb-ffb6-4862-b1a8-5a38852a86f4,11930.0,4.0,,,OpenStreetMap
+D110,0023 - Planned Parenthood - 2935 Bechelli Lane,largest within 40 m,0832a7fe-d7e3-4d4a-9765-6109faa8ad42,6322.0,5.175118446350098,,,OpenStreetMap
+D111,0025 - Planned Parenthood - 2108 Grant St,largest within 40 m,6e22bf42-88f7-4c00-8af9-8c1cfe256d83,20200.0,14.60361385345459,,,Microsoft ML Buildings
+D112,0027 - Planned Parenthood - 2185 Pacheco Street,largest within 40 m,6e22bf42-88f7-4c00-8af9-8c1cfe256d83,20201.0,14.60361385345459,,,Microsoft ML Buildings
+D113,0028 - Planned Parenthood - 935 Trancas Street,largest within 40 m,d6d9ddba-4243-4830-be30-62888cd57db4,45192.0,8.276152610778809,,,OpenStreetMap
+D114,0037 - Valley Health - 4711 W Ashlan Ave,no building within 40 m,,,,,,
+D115,0039 - Valley Health  - 21890 W Colorado Ave,largest within 40 m,e201bae9-5296-4b48-8699-a179d14e816c,26495.0,5.475224018096924,,,Microsoft ML Buildings
+D116,0047 - CHCBH- 350 Pine St,no building within 40 m,,,,,,
+D117,0053 - Chiricahua Call Center  - 1127 F Avenue,largest within 40 m,d01dc2d6-bc40-4df8-9808-48168f0a3e16,22112.0,5.112135410308838,,,OpenStreetMap
+D118,0055 - Family Health Centers Brewster Jay - 525 West Jay Ave,largest within 40 m,c3fa04cf-a7a0-4c3d-b113-ff68b041f191,3197.0,2.9034547805786133,,,OpenStreetMap
+D119,0056 - Wright Center Medical Group Jermyn - 5 Washington Ave,no building within 40 m,,,,,,
+D120,0058 - Great Mines Health Center- 1 Southtowne Dr,no building within 40 m,,,,,,
+D121,0071 - Caring Health - 473 Sumner,largest within 40 m,73d9e261-cb8f-49a7-a71c-efe85ef417bc,27724.0,4.696018218994141,,,OpenStreetMap
+D122,0075 - Greater Lawrence - 34 Haverhill St,largest within 40 m,5abe93a4-10b2-4935-8fef-f061ff9a1065,14110.0,9.349868774414062,,,OpenStreetMap
+D123,0076 -Holyoke Health Center - 230 Maple St,largest within 40 m,a710c16b-c8e6-4255-9467-b102b709a762,38017.0,13.660168647766113,,,OpenStreetMap
+D124,0078 - ACHS Woodsville - 79 Swiftwater Rd,largest within 40 m,8dcaf40c-a54f-414d-beb0-0c2eae3c2a1f,1062.0,,,,OpenStreetMap
+D125,0087 - Memorial Park Church - 880 Peebles Rd,largest within 40 m,3b9dcce1-ae8a-4353-aa85-9ebb0b93d62b,1704.0,4.609169006347656,,,OpenStreetMap
+D126,0092 - Community Health Connections - 326 Nichols,no building within 40 m,,,,,,
+D127,0093 - Community Medical Wellness Centers  - 1350 E. Anaheim St,largest within 40 m,e20c94f7-35aa-4b81-949d-87851d200143,12778.0,12.1,,,OpenStreetMap
+D128,0095 - Altura - 1500 W Tulare Ave,largest within 40 m,540d26f3-0fec-42a9-9571-e5838666993d,11957.0,4.978271484375,,,Microsoft ML Buildings
+D129,0096 - Altura - 16686 Rd 168,largest within 40 m,fe98219a-0859-4d82-9ddc-94f31de7c99a,5682.0,4.773647308349609,,,Microsoft ML Buildings
+D130,0097 - Community Medical Wellness Centers - 1360 E. Anaheim St,largest within 40 m,e20c94f7-35aa-4b81-949d-87851d200143,12778.0,12.1,,,OpenStreetMap
+D131,0101 - Venice Family Clinics - 742 W Gardena,largest within 40 m,28991ef1-19ce-4359-8e9d-731ee8086152,8782.0,6.6,,,OpenStreetMap
+D132,0101 - Venice Family Clinics - 604 Rose Ave,largest within 40 m,30d76e48-d276-4c47-b482-e13852b537df,16302.0,7.6,,,OpenStreetMap
+D133,0102 - NOAH Helps - 8705 E Mcdowell,largest within 40 m,29df169e-3e93-43fe-a42a-f176fee41613,9659.0,9.2,,,OpenStreetMap
+D134,0114 - Planned Parenthood of Central and Western New York - 114 University Avenue,largest within 40 m,46e5a7aa-9d1e-41c7-ba4a-1e487e989734,18984.0,6.2284255027771,,,OpenStreetMap
+D135,0115 - Optimus Healthcare - 305 Boston Avenue,contains the point,e89dfc58-78c4-4d4c-9a8a-3e196b7cc33a,13221.0,6.095312118530273,,,OpenStreetMap
+D136,0116 - Optimus Healthcare - 805 Atlantic St,largest within 40 m,b9078a65-613e-45c8-adc5-7ac039eb03cf,6590.0,8.32,,,OpenStreetMap
+D137,0118 - Shasta Community Health Center - 1035 Placer St,largest within 40 m,677e0ccb-d8bb-4fd7-9585-3bc0062fef6e,48697.0,5.867210388183594,,,OpenStreetMap
+D138,0121 - PP of Tennessee and North Mississippi - 2430 Poplar Ave,largest within 40 m,d5ffff6e-962b-43fb-a9c7-b7359ec35963,10883.0,4.788134574890137,,,OpenStreetMap
+D139,0123 - Chiricahua Bisbee - 108 Arizona Rd,largest within 40 m,3ae242b4-7f7f-4a48-b925-62d455a95125,5108.0,3.600308895111084,,,OpenStreetMap
+D140,0126 - Sunset Health - 1093 Jefferson St,no building within 40 m,,,,,,
+D141,0128 - Hana Health (Front Lot) - 4590 Hāna Highway Haiku,no building within 40 m,,,,,,
+D142,0128 - Hana Health (Back Plot) - 4590 Hāna Highway Haiku,no building within 40 m,,,,,,
+D143,0136 - Eastport Health Center - 160 Dublin St,largest within 40 m,673e9d71-3206-43ef-9086-0828c454d99e,1103.0,,,,OpenStreetMap
+D144,0137 - Waianae Coast Comprehensive Health Center,contains the point,27fccda1-ab67-482d-9da3-61e9ec5626e4,3123.0,4.3072733879089355,,,OpenStreetMap
+D145,0138 - Eastern Oklahoma MC - 105 Wall St,largest within 40 m,b0ea519e-d272-4560-baf5-fbc0b0e8bd30,117957.0,5.063868045806885,,,Microsoft ML Buildings
+D146,0145 - Esperanza Health Centers - Brighton Park North 4700 S. California Ave,largest within 40 m,2e56a300-826e-43ac-ad33-fd459a7fd3d8,68429.0,11.9,1.0,,OpenStreetMap
+D147,0146 - Esperanza Health Centers - Brighton Park South 4720 S California Ave,largest within 40 m,58ace16a-5538-465f-931a-b09b92a9f98c,22359.0,,,,OpenStreetMap
+D148,0148 - PPTNM Knoxville - 710 N Cherry St,largest within 40 m,ed648801-66be-49a3-8b78-2028789663b5,1779.0,2.8936307430267334,,,Microsoft ML Buildings
+D149,0149 - Turner Impact Capital - 404 Euclid Ave,largest within 40 m,0f87c96c-a268-463f-b329-960eea7e108f,3333.0,3.5110480785369873,,,Microsoft ML Buildings
+D150,0155- 1756 Continental - Shasta,largest within 40 m,677e0ccb-d8bb-4fd7-9585-3bc0062fef6e,48697.0,5.867210388183594,,,OpenStreetMap
+D151,0157 - Amador Community Health - 999 W Amador Ave,largest within 40 m,75d7e735-63cd-4e54-8473-ed00bc213a0c,8605.0,5.279644012451172,,,OpenStreetMap
+D152,0168 - Optimus Healthcare - 471 Barnum,largest within 40 m,f388b95f-a0b1-4c5f-b43f-d4af46b060b6,137211.0,9.565020561218262,,,OpenStreetMap
+D153,0169 - Optimus Healthcare - 64 Black Rock Ave,largest within 40 m,235507cf-846d-4de6-8603-f25ab59d68a4,28421.0,12.336273193359375,,,OpenStreetMap
+D154,0170 -Optimus Healthcare - 975 East Main St,largest within 40 m,5d26fdda-0f9f-4f65-91b8-f5bc82c6af0f,35255.0,4.0521111488342285,,,OpenStreetMap
+D155,0184 - Monroe Health Center - 200 Health Center Drive,no building within 40 m,,,,,,
+D156,0186 - Monroe Health Center - 2869 Seneca Trail,largest within 40 m,44475aa6-820f-42b0-b351-46954c6b9ac4,1538.0,3.098552942276001,,,Microsoft ML Buildings
+D157,0195 - Lanai CHC - 1349 Ha Pl,largest within 40 m,60d4aae6-7aa5-4f1a-958f-d2efed5f7805,4711.0,3.018512010574341,,,OpenStreetMap
+D158,0196 - Lanai CHC - 333 6th St,largest within 40 m,6e79bdeb-ada4-47c2-9bba-418543033e30,8456.0,,,,OpenStreetMap
+D159,0197 - Lanai CHC - 339 6th St,largest within 40 m,6e79bdeb-ada4-47c2-9bba-418543033e30,8456.0,,,,OpenStreetMap
+D160,0209 - 10641 San Fernando Road - MEND,largest within 40 m,c7a48918-4f64-40f5-b8b7-e2a48a272231,24566.0,12.9,,,OpenStreetMap
+D161,0228 - Tri-Area CH - 14558 Danville Pike,no building within 40 m,,,,,,
+D162,0229 - NorthLakes Community Clinic - 1051 West,largest within 40 m,348073ed-0c0a-40a6-a5d8-f88415bdf7d7,40937.0,5.84403657913208,,,Microsoft ML Buildings
+D163,0230 - Cornerstone Care - 7 Glassworks Rd,contains the point,4229540d-1563-4cf2-a638-c8e66d8ee142,2925.0,3.5805768966674805,,,Microsoft ML Buildings
+D164,0231 - Cornerstone Care - 501 W High St,largest within 40 m,2fc34670-0d8e-4a89-ae01-bb844e424d56,6835.0,4.596769332885742,,,OpenStreetMap
+D165,0232 - Cornerstone Care - 236 Elm Dr,largest within 40 m,b9a71b5d-2d06-4b75-8416-623efc514822,9605.0,4.605193138122559,,,OpenStreetMap
+D166,0241 - NorthLakes Community Clinic - 155 Memorial Drive,largest within 40 m,94653540-03c7-4a33-87d0-20d80c1bae3e,12221.0,3.569258213043213,,,OpenStreetMap
+D167,0242 - NorthLakes Community Clinic - 1435 Cleveland,largest within 40 m,16e38774-0390-4abd-b588-0a7fa6a6c801,6423.0,,,,OpenStreetMap
+D168,0243 - Cowley HC - 221 W 8th Ave,largest within 40 m,6a2727a9-fa26-4934-bd22-54b04179d551,4131.0,3.083282470703125,,,Microsoft ML Buildings
+D169,0244 - Cowley HC - 118 W 9th Ave,largest within 40 m,43cafdda-cd60-4be6-b1bd-34b99191311d,38271.0,5.524224758148193,,,OpenStreetMap
+D170,0245 - Cowley HC - 600 S B St,largest within 40 m,10f35e0e-49e0-4f66-9969-48305f0429a9,690.0,,,,OpenStreetMap
+D171,0246 - Partnership HC - 401 Railroad,largest within 40 m,ae4ce0ef-0186-45f5-973b-9b674801e61d,23383.0,7.148491859436035,,,OpenStreetMap
+D172,0247 - Partnership HC - 323 W Alder,largest within 40 m,a914cc11-0cae-4bdb-ad40-36ac68203183,9509.0,8.18690013885498,2.0,,OpenStreetMap
+D173,0248 - Partnership HC - 1150 Sherwood,largest within 40 m,cd523bdc-6baf-443b-a046-3ecd9e9f2502,2111.0,5.535118579864502,,,OpenStreetMap
+D174,0253 - Metro CHC - 7620 Meade,largest within 40 m,7986876c-f692-4114-8027-ddf5a947cb76,76224.0,7.795565605163574,,,OpenStreetMap
+D175,0255 - Primary Health Network - 63 Pitt,largest within 40 m,53b3ef08-9d4a-4c80-a04e-7b65026c6dff,24090.0,5.425806522369385,,,OpenStreetMap
+D176,0256 - Primary Health Network - 106 Derry Heights,contains the point,16295fae-8cb5-4717-8e39-8f7198a7e357,2731.0,3.6120636463165283,,,OpenStreetMap
+D177,0257 - Primary Health Network -176 Virginia,largest within 40 m,5a4de34c-c2f3-487d-a4f2-359e99c56562,14392.0,5.330072402954102,,,OpenStreetMap
+D178,0258 - Primary Health Network - 99 Autumn,largest within 40 m,aeaf1d59-6972-453f-a17f-c578332b1a3f,3224.0,4.664227485656738,,,Microsoft ML Buildings
+D179,0259 - St Johns CH - 6818 Avalon,largest within 40 m,d7d0e198-893d-485b-be81-97f7b9cb996f,51672.0,6.6,,,OpenStreetMap
+D180,0260 - Caring Health - 1049 Main,largest within 40 m,2274ee5d-39e0-4c5f-aedd-0333b442c12b,15824.0,7.029717922210693,,,OpenStreetMap
+D181,0261 - Lifelong MC - 2579 San Pablo,largest within 40 m,2aba8816-1b81-4bb8-92ca-59cbb49162f4,11386.0,11.395970344543457,,,OpenStreetMap
+D182,0262 - Lifelong MC - 2344 Sixth,largest within 40 m,a926c9cc-1022-418d-ba26-1b0c4bf71741,8577.0,4.058969974517822,,,OpenStreetMap
+D183,0264 - Lifelong MC - 1860 Alcatraz,contains the point,58a7c742-9b63-4bee-b51a-dbef21017a8e,4468.0,,,,OpenStreetMap
+D184,0284 - Harmony Healthcare LI - 400 Oak,largest within 40 m,cc024d8c-111b-492c-a9d0-dd66d3342c7a,2318.0,3.593653678894043,,,OpenStreetMap
+D185,0291 - Holyoke Health Center - 505 Front St,largest within 40 m,852ede49-b923-46aa-ae0e-30de5a5e5693,5959.0,5.973240375518799,,,OpenStreetMap
+D186,0298 - Anchorage Neighborhood HC - 4951 Business Park,no building within 40 m,,,,,,
+D187,0306 - Northeastern Rural HC - 1850 Spring Ridge,no building within 40 m,,,,,,
+D188,0311 - Skatetown Ice Arena,largest within 40 m,b4ebd777-38d6-46aa-a330-1e30d8196801,6610.0,,,,OpenStreetMap
+D189,0319 - Hana Health Front Lot - Employee House,no building within 40 m,,,,,,
+D190,0320 - Hana Health Front Lot - Old Admin + House,no building within 40 m,,,,,,
+D191,0322 - Venice Family Clinic - 2509 Pico,largest within 40 m,fa3dd621-1647-4a56-bd41-34165c2d1a23,26738.0,8.4,,,OpenStreetMap
+D192,0323 - Venice Family Clinic - 1091 S La Brea,largest within 40 m,e256a24c-848d-44d9-a616-34fc5c1868c9,19243.0,10.6,,,OpenStreetMap
+D193,0326 - Inland Behavioral Health - 1963 N E St,largest within 40 m,42e513c8-15f9-403e-98da-1a4fdbed6742,13783.0,4.643452167510986,,,Microsoft ML Buildings
+D194,0328 - Brockton Neighborhood HC - 63 Main St,largest within 40 m,2fb43eab-e2eb-4ca2-a1b5-8ed19cf0b7f6,18350.0,4.410805702209473,,,OpenStreetMap
+D195,0335 - Hana Health (Middle Plot) - 4590 Hāna Highway Haiku,no building within 40 m,,,,,,
+D196,0340 - Dorminy MC - 200 Perry House,contains the point,a7f510d0-c5c8-4345-8cff-084660e1530e,74502.0,4.655104160308838,,,OpenStreetMap
+D197,0341 - Pacific Gateway Center - 723C Umi,largest within 40 m,7dbe8341-974c-4633-853e-ea75ccb9df19,49411.0,5.857879638671875,,,OpenStreetMap
+D198,0000 - Mainline Health - Monticello,no building within 40 m,,,,,,
+D199,0000 - Mainline Health - Dermott,largest within 40 m,08417a56-69ac-4b2e-b6e3-552ab54f3867,3974.0,4.701171875,,,Microsoft ML Buildings
+D200,0000 - Mainline Health - Sheridan,no building within 40 m,,,,,,
+D201,0000 - Mainline Health - Warren,largest within 40 m,2c6c2e3f-ed18-4c47-a392-a955a3cb3271,8359.0,2.9013028144836426,,,OpenStreetMap
+D202,0000 - PP NorCal - Sonoma Ave,largest within 40 m,8b20ad1d-d742-4cf8-b1ed-2dc3fa9efd9c,3157.0,6.355935573577881,,,OpenStreetMap
+D203,0000 - PP NorCal - Timber Fall Ct,largest within 40 m,8ea1178a-1bfd-467d-81e4-c9983d691ca0,11973.0,6.411008834838867,,,OpenStreetMap
+D204,0000 - PP NorCal - Sacramento St,largest within 40 m,494424d2-a7bd-48b8-b9ac-5d53262d73af,5900.0,6.768691539764404,,,OpenStreetMap
+D205,0000 - PP NorCal - Hospital Dr,largest within 40 m,14abc195-0ded-4960-a369-013349c04dd7,3883.0,3.9361319541931152,1.0,,OpenStreetMap
+D206,0112 - PP Keystone - York,largest within 40 m,4603423d-695b-4bdf-b19f-25542d0cae2f,8888.0,5.27341365814209,,,OpenStreetMap
+D207,0144 - NeighborHealth - 20 Maverick Sq,largest within 40 m,bb9ba1a0-1da6-40c5-bfd0-2e50b9f7925d,12449.0,20.3,,,OpenStreetMap
+D208,0134 - Feeding NE Florida - 5245 Old Kings Rd,largest within 40 m,840d75cf-ab9b-4b2d-9f48-3d1e34874a20,102439.0,5.969137668609619,,,OpenStreetMap
+D209,0221 - Lakeshore Community Health Care - 1721 Saemann,largest within 40 m,07a4d1f9-5ca7-4fe6-b0c9-0d49612b549f,1311.0,4.5542893409729,,,OpenStreetMap
+D210,0075 - Greater Lawrence - Park St,largest within 40 m,f7bbb791-7e8d-4f28-9cf0-d34e4ca28628,16091.0,8.7,,,OpenStreetMap
+D211,0105 - La Maestra - 1242 Main St,largest within 40 m,59116619-7355-43da-b9f5-f43b49801f73,8119.0,5.6309895515441895,1.0,,OpenStreetMap
+D212,0205 - Optimus Healthcare - 1071 East Main Street,largest within 40 m,37174d83-d863-4ba9-87e7-748403bea086,41774.0,5.871309280395508,,,OpenStreetMap
+D213,0090 - CHC - 175 Connors St,largest within 40 m,38a85373-4b71-4181-99da-173352e8c76d,5380.0,9.146879196166992,,,OpenStreetMap
+D214,0279 - Community Health Clinic Inc - 100 Grant,largest within 40 m,5e4b548e-fc0c-4af0-b520-2673c9850f2a,41199.0,6.26951265335083,,,OpenStreetMap
+D215,0187 - UCFS Healthcare - 122 Plainfield Rd (Moosup),largest within 40 m,f6ece434-43e0-484e-b413-acfa14d1a9f4,1663.0,3.320192575454712,,,OpenStreetMap
+D216,Community Health Services in Hartford,largest within 40 m,a319fe7b-1d46-4fdb-b262-a9961af94f60,27405.0,8.202108383178711,,,OpenStreetMap
+D217,0369 - Kaiser - Orange Rehab - 4201 W Chapman,largest within 40 m,f36a2c9b-9838-4807-8c79-94e9447894b6,25758.0,4.0,,,OpenStreetMap
+D218,0368 - Kaiser - La Palma - 5 Centerpointe,largest within 40 m,2da0eede-61a6-4d06-be1c-90e60ee3ce45,9888.0,5.79,1.0,,OpenStreetMap
+D219,0177 - Clinica Colorado (Lafayette) - 1735 South Public Road,largest within 40 m,ef99bc6c-38de-4698-a513-290ca80a1c5c,42755.0,,2.0,,OpenStreetMap
+D220,0072 - 637 Washington St - Codman Square,largest within 40 m,c779e120-baf4-4dd0-8fa4-2c52ab7546ca,36348.0,22.0,12.0,,OpenStreetMap
+D221,0074 - Caring Health - 1235 Boston Road,contains the point,e6342bb8-c1cb-4af9-8d00-572258493ed4,9567.0,5.13889741897583,,,OpenStreetMap
+D222,0110 - Sun River Health - 501 North Ocean Ave,largest within 40 m,1db3554b-efb2-436c-aa86-f1fa1fc6d50d,10025.0,3.9330685138702393,,,OpenStreetMap
+D223,0324 - Inland Behavioral Health - 665 N D St,largest within 40 m,7bb36229-c41f-4be5-be6d-27deb069424f,27245.0,4.721247673034668,,,OpenStreetMap
+D224,0325 - Inland Behavioral Health - 1070 E Ramsay,largest within 40 m,90264a1f-a4a5-46b9-961b-183f762bc861,10479.0,7.407524585723877,,,Microsoft ML Buildings
+D225,0347 - Community MC - 747 Channel St,largest within 40 m,46f90bbe-d02b-42a7-aa66-aaf65c97320c,7226.0,6.891296863555908,,,OpenStreetMap
+D226,0294 - Alexander Valley HC - 321 S Cloverdale,no building within 40 m,,,,,,
+D227,0376 - Ampla Health - 1000 Sutter,largest within 40 m,1c80087c-9b78-40f3-aed8-ef9592ddc776,33443.0,6.448048114776611,,,OpenStreetMap
+D228,0379 - Ampla Health - 680 Cohasset,no building within 40 m,,,,,,
+D229,0377 - Ampla Health - 4941 Olivehurst,largest within 40 m,94945b03-ea66-4a15-9862-eca86fff0951,19343.0,5.704456329345703,,,Microsoft ML Buildings
+D230,0378 - Ampla Health - 2800 Lincoln,largest within 40 m,3fefe8ec-8b39-438d-a4ff-76bfafa60627,112038.0,6.56678581237793,,,OpenStreetMap
+D231,0364 - Venice FC - 11161 Crenshaw,largest within 40 m,5476c0f6-da22-4e3a-9828-bfcecf05021d,9065.0,5.2,,,OpenStreetMap
+D232,0380 - NEMS - 2311 Taraval,largest within 40 m,475cd2d2-ac2b-4451-aff2-ea3990ab0129,4770.0,6.0,,,OpenStreetMap
+D233,0383 - NEMS - 939 Story Rd,largest within 40 m,cfe667de-48d7-4d29-8a3d-7fa0b1edec3b,25839.0,6.662084579467773,2.0,,OpenStreetMap
+D234,0381 - NEMS - 1430 Taraval,largest within 40 m,26d22ace-b415-4ae1-bcdb-a5474421254b,5930.0,10.0,,,OpenStreetMap
+D235,0064 - Austin Blvd - Chiricahua Willcox,largest within 40 m,6606ceee-d00d-4625-a089-2fbd8e3f0120,3370.0,3.3066203594207764,,,OpenStreetMap
+D236,0104 - Kōkua Kalihi Valley (KKV) CFS - 659 Kalihi Street,largest within 40 m,65acd0f8-a429-427a-a00a-614eb31be715,2372.0,,,,OpenStreetMap
+D237,0218 - UCHC - 17388 W 3rd,largest within 40 m,0aced8d1-28bc-40bb-ad47-78a8b914da21,2620.0,2.500736713409424,,,OpenStreetMap
+D238,0007 - Migrant - Mayagüez Clinic 1,no building within 40 m,,,,,,
+D239,0012 - Migrant - Cabo Rojo,no building within 40 m,,,,,,
+D240,0006 - Migrant - Mayagüez Clinic 2,no building within 40 m,,,,,,
+D241,0010 - Migrant - Lajas Clinic,no building within 40 m,,,,,,
+D242,0010 - Migrant - Lajas Dental,no building within 40 m,,,,,,
+D243,0010 - Migrant - Lajas Laboratorio y Farmacia,no building within 40 m,,,,,,
+D244,0011 - Migrant - Las Marías,no building within 40 m,,,,,,
+D245,0014 - Migrant - Mayagüez La Salud,largest within 40 m,ff941d00-a9dd-4615-8875-44afdfcd5f43,3650.0,,,,OpenStreetMap
+D246,0015 - Migrant - Mayagüez Litoral,no building within 40 m,,,,,,
+D247,0016  - Migrant - Sabana Grande,no building within 40 m,,,,,,
+D248,0007 - Migrant - Mayagüez Betances Óptica,no building within 40 m,,,,,,
+D249,0007 - Migrant - Mayagüez Betances Radiología,no building within 40 m,,,,,,
+D250,0007 - Migrant - Mayagüez Betances MIS,no building within 40 m,,,,,,
+D251,0007 - Migrant - Mayagüez Betances RW,no building within 40 m,,,,,,
+D252,0007 - Migrant - Mayagüez Betances MAT,no building within 40 m,,,,,,
+D253,0007 - Migrant - Mayagüez Betances Ginecología,no building within 40 m,,,,,,
+D254,0018 - Migrant - Yauco,no building within 40 m,,,,,,
+D255,0007 - Migrant - Mayagüez Administración,largest within 40 m,7e2418e8-df72-4364-b4f0-71503d4eb9d0,3866.0,,,,OpenStreetMap
+D256,0008 - Migrant - Guanica,no building within 40 m,,,,,,
+D257,0008 - Migrant - Guánica Farmacia,no building within 40 m,,,,,,
+D258,0189 - UCFS Healthcare - 47 Town St (Norwich),largest within 40 m,d14f7a5f-b999-44e4-874e-852e6bde5002,11409.0,4.976049900054932,,,OpenStreetMap
+D259,0211 - UHC - Fowler-Sixth,largest within 40 m,68b46b0d-b4c8-41d1-8c5a-503323055117,11354.0,5.011244773864746,,,OpenStreetMap
+D260,0211 - UHC - Cesar Chavez NEW BUILD,no building within 40 m,,,,,,
+D261,0299 - Jackson Health - North Dade Health Center,largest within 40 m,0e19d7fd-7679-4f9f-97f0-57b667dfec15,2545.0,3.8,,,OpenStreetMap
+D262,0299 - Jackson Health - Rafael Penalver Clinic,largest within 40 m,cac96b02-b01d-4053-8acd-c3bf879e5ee4,14158.0,16.9,,,OpenStreetMap
+D263,0299 - Jackson Health - Prevention Education & Treatment Center,largest within 40 m,2c929e5b-6de9-42ff-8a48-5535219b813d,41282.0,,,,OpenStreetMap
+D264,0211 - UHC - Kerman-Madera,largest within 40 m,d2fc5c08-469d-4b43-a5c1-1ea42e7bb8e8,10056.0,7.511205196380615,,,Microsoft ML Buildings
+D265,0211 - UHC - Sanger-Jensen,no building within 40 m,,,,,,
+D266,0211 - UHC - Clovis-Shaw,largest within 40 m,831bbfc1-bcc7-41c6-856c-d082f73d940d,8570.0,5.043752670288086,,,OpenStreetMap
+D267,0299 - Jackson Health - Rosie Lee Wesley,largest within 40 m,8e9ffe19-0913-47d9-828d-78db9401c09e,38413.0,11.6,,,OpenStreetMap
+D268,0198 - Universal HC - Warner Gardens,largest within 40 m,c02b028f-de11-45d9-a596-3f70893b80a0,1771.0,3.974088191986084,,,OpenStreetMap
+D269,0198 - Universal HC - Christian Commuity Action Agency,largest within 40 m,849cfb0a-56f5-43eb-8c4b-30c9548384d6,13433.0,9.233349800109863,,,OpenStreetMap
+D270,0211 - UHC -Mendota-Barboza,largest within 40 m,bf143842-d4ac-4712-923c-d8454749f864,13721.0,,,,Microsoft ML Buildings
+D271,0299 - Camillus Health Concern - Camillus House 2nd Floor Clinic,largest within 40 m,ad48dc30-8ddf-4431-87db-2ad4918245b8,83902.0,42.3,,,OpenStreetMap
+D272,0188 - UCFS Healthcare  - 226 E Main St (Griswold),largest within 40 m,241f80c3-2ad1-47d6-b847-1190daf648eb,7898.0,,,,OpenStreetMap
+D273,0299 - Center for Haitian Studies,largest within 40 m,c504cddc-2f81-4699-b78f-caffce7d2c16,12662.0,4.57937479019165,,,OpenStreetMap
+D274,0198 - Universal HC - New Haven People's Center,largest within 40 m,af2b1ff4-ce51-49c6-b4d2-04760c8fe034,17373.0,,,,OpenStreetMap
+D275,0299 - Camillus Health Concern - Greer Building,largest within 40 m,870fdf5e-97b5-41e7-be2f-54d7a21a648a,13228.0,13.9,,,OpenStreetMap
+D276,0299 - Jackson Health - Jefferson Reaves Sr. Health Center,largest within 40 m,bde56964-17ba-47fe-9146-5ba10c3f4053,27775.0,8.5,,,OpenStreetMap
+D277,0211 - UHC - Fresno-North First NEW BUILD,largest within 40 m,374a6cae-6107-4c60-8b59-81f722a32789,1043.0,2.517652988433838,,,Microsoft ML Buildings
+D278,0198 - Universal HC - Katal Center Farmland,no building within 40 m,,,,,,
+D279,0211 - UHC - 4340 E Jensen Ave NEW BUILD,largest within 40 m,f8ed4982-e6d5-48fb-ae72-6c78e2db4a48,8721.0,9.20123291015625,,,Microsoft ML Buildings
+D280,0211 - UHC - Shileds/Marty NEW BUILD,largest within 40 m,3dc0cb3d-f4f3-407d-8034-87b21e992e26,5965.0,5.372262001037598,,,OpenStreetMap
+D281,0299 - Jessie Trice - Jefferson Reaves House Women’s Residential,largest within 40 m,38010586-b02d-4804-b61d-d66691e72e65,10293.0,11.6,,,OpenStreetMap
+D282,0299 - Jessie Trice - Barbara J. Jordan Health & Wellness Center,largest within 40 m,70159f61-0347-4044-8a39-95ef78244789,8533.0,7.7,,,OpenStreetMap
+D283,0299 - Miami Beach Community Health - Beverly Press Center,largest within 40 m,83043db2-6629-46f5-b57e-2e00bb52b17e,5985.0,7.4,,,OpenStreetMap
+D284,0198 - Universal HC - Bridgeport,largest within 40 m,149268a5-dd82-4621-9257-b56173870690,10829.0,5.937453746795654,,,OpenStreetMap
+D285,0299 - Jessie Trice - Dr. Fatima Zafar Center,largest within 40 m,58971ba1-aa4d-4e55-b79b-91bdadb5f40e,57000.0,26.9,,,OpenStreetMap
+D286,0100 - Fair Haven CHC - Pharmacy,largest within 40 m,81b7bbcf-cfcc-4d43-be27-9f0912ce4a71,5171.0,5.5882062911987305,,,OpenStreetMap
+D287,0076 - Holyoke Health Center - Rainbow,largest within 40 m,a710c16b-c8e6-4255-9467-b102b709a762,38017.0,13.660168647766113,,,OpenStreetMap
+D288,0076 - Holyoke Health Center - Steiger 2,largest within 40 m,a710c16b-c8e6-4255-9467-b102b709a762,38017.0,13.660168647766113,,,OpenStreetMap
+D289,0076 -Holyoke Health Center - City Clinic,largest within 40 m,f156fa89-cba6-4ee5-ada1-d0beb8638e3b,12422.0,,,,OpenStreetMap
+D290,0076 - Holyoke Health Center - Veterans Park Apt,largest within 40 m,f156fa89-cba6-4ee5-ada1-d0beb8638e3b,12422.0,,,,OpenStreetMap
+D291,0211 - UHC - PACE,largest within 40 m,fe2b5fd4-68a7-4941-843a-b7810e8a8166,17002.0,7.634210109710693,,,OpenStreetMap
+D292,0198 - Universal HC - Bible Way Church,largest within 40 m,22b14777-e908-419b-8be1-d9e667afd129,29965.0,6.050056457519531,,,OpenStreetMap
+D293,0076 - Holyoke Health Center - Steiger 1,largest within 40 m,a710c16b-c8e6-4255-9467-b102b709a762,38017.0,13.660168647766113,,,OpenStreetMap
+D294,0076 - Holyoke Health Center - Mass Surgical,largest within 40 m,a710c16b-c8e6-4255-9467-b102b709a762,38017.0,13.660168647766113,,,OpenStreetMap
+D295,0076 - Holyoke Health Center -Solutions Bldg,largest within 40 m,a710c16b-c8e6-4255-9467-b102b709a762,38017.0,13.660168647766113,,,OpenStreetMap
+D296,0216 - Ritter Center - 800 A St,largest within 40 m,ff611266-1484-4dab-968f-da921cda039b,14847.0,6.490670204162598,,,OpenStreetMap
+D297,0367 - Kaiser - El Cajon - 250 S Travelodge,no building within 40 m,,,,,,
