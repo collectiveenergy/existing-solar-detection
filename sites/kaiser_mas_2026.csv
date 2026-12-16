@@ -1,0 +1,36 @@
+site_id,site_name,address,state
+K01,Capitol Hill Medical Center,"700 2nd St NE, Washington, DC 20002",DC
+K02,Northwest DC Medical Office Building,"2301 M St NW, Washington, DC 20037",DC
+K03,Abingdon Medical Center,"3400 Box Hill Corporate Center Dr, Abingdon, MD 21009",MD
+K04,Annapolis Medical Center,"888 Bestgate Rd, Annapolis, MD 21401",MD
+K05,Baltimore Harbor Medical Center,"815 E Pratt St, Baltimore, MD 21202",MD
+K06,Bowie Fairwood Medical Center,"5400 Hillmeade Rd, Bowie, MD 20720",MD
+K07,Camp Springs Medical Center,"6104 Old Branch Ave, Temple Hills, MD 20748",MD
+K08,Columbia Gateway Medical Center,"7070 Samuel Morse Dr, Columbia, MD 21046",MD
+K09,Frederick Medical Center,"7190 Crestwood Blvd, Frederick, MD 21703",MD
+K10,Gaithersburg Medical Center,"655 Watkins Mill Rd, Gaithersburg, MD 20879",MD
+K11,Kensington Medical Center,"10810 Connecticut Ave, Kensington, MD 20895",MD
+K12,Largo Medical Center,"1221 Mercantile Ln, Upper Marlboro, MD 20774",MD
+K13,Lutherville-Timonium Medical Center,"2391 Greenspring Dr, Lutherville Timonium, MD 21093",MD
+K14,Marlow Heights Medical Center,"5100 Auth Way, Suitland, MD 20746",MD
+K15,North Arundel Medical Center,"7670 Quarterfield Rd, Glen Burnie, MD 21061",MD
+K16,Shady Grove Medical Center,"1396 Piccard Dr, Rockville, MD 20850",MD
+K17,Silver Spring Medical Center,"12201 Plum Orchard Dr, Silver Spring, MD 20904",MD
+K18,South Baltimore County Medical Center,"1701 Twin Springs Rd, Halethorpe, MD 21227",MD
+K19,Well by Kaiser Permanente at Friendship Heights,"5402 Wisconsin Ave, Chevy Chase, MD 20815",MD
+K20,West Hyattsville Medical Center,"5620 Ager Rd, Hyattsville, MD 20782",MD
+K21,White Marsh Medical Center,"4920 Campbell Blvd, Nottingham, MD 21236",MD
+K22,Woodlawn Medical Center,"7141 Security Blvd, Windsor Mill, MD 21244",MD
+K23,Alexandria Medical Center,"3000 Potomac Ave, Alexandria, VA 22301",VA
+K24,Ashburn Medical Center,"43480 Yukon Dr, Ashburn, VA 20147",VA
+K25,Burke Medical Center,"5999 Burke Commons Rd, Burke, VA 22015",VA
+K26,Caton Hill Medical Center,"13285 Minnieville Rd, Woodbridge, VA 22192",VA
+K27,Colonial Forge Medical Center,"125 Hospital Center Blvd, Stafford, VA 22554",VA
+K28,Fair Oaks Medical Center,"12255 Fair Lakes Pkwy, Fairfax, VA 22033",VA
+K29,Falls Church Medical Center,"201 N Washington St, Falls Church, VA 22046",VA
+K30,Fredericksburg Medical Center,"1201 Hospital Dr, Fredericksburg, VA 22401",VA
+K31,Haymarket Crossroads Medical Center,"15050 Heathcote Blvd, Haymarket, VA 20169",VA
+K32,Manassas Medical Center,"10701 Rosemary Dr, Manassas, VA 20109",VA
+K33,Reston Medical Center,"1890 Metro Center Dr, Reston, VA 20190",VA
+K34,Springfield Medical Center,"6501 Loisdale Ct, Springfield, VA 22150",VA
+K35,Tysons Corner Medical Center,"8008 Westpark Dr, McLean, VA 22102",VA
