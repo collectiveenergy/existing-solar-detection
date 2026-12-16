@@ -1,0 +1,36 @@
+site_id,site_name,building_rule,building_id,footprint_sqft,height_m,num_floors,num_floors_underground,footprint_source
+K01,Capitol Hill Medical Center,largest within 40 m,c1cb76bd-c508-4914-806c-98974b21864a,111629.0,42.46,10.0,,OpenStreetMap
+K02,Northwest DC Medical Office Building,largest within 40 m,3dcacb2c-cd81-4271-92dc-e0e6571eed58,128917.0,21.66185760498047,10.0,,OpenStreetMap
+K03,Abingdon Medical Center,largest within 40 m,a32bb56a-d344-4c36-a0e7-744e700d4184,14603.0,,,,OpenStreetMap
+K04,Annapolis Medical Center,largest within 40 m,25859142-3da2-4232-ab51-4afd90128ccf,18700.0,7.348077774047852,,,OpenStreetMap
+K05,Baltimore Harbor Medical Center,largest within 40 m,f3444836-ea8e-40a7-8ea4-f4a4bb9b00a5,7569.0,,,,OpenStreetMap
+K06,Bowie Fairwood Medical Center,largest within 40 m,f7d9299b-8884-45da-8d33-4ca0a890a7bf,8740.0,12.8,,,OpenStreetMap
+K07,Camp Springs Medical Center,largest within 40 m,ab0efdbe-ee3e-4f03-b9b3-3104e5c7a44b,2153.0,5.69952450622,,,OpenStreetMap
+K08,Columbia Gateway Medical Center,largest within 40 m,3c8adb7d-6ee2-4b84-be22-c915e401b6d7,32337.0,8.142486572265625,2.0,,OpenStreetMap
+K09,Frederick Medical Center,no building within 40 m,,,,,,
+K10,Gaithersburg Medical Center,no building within 40 m,,,,,,
+K11,Kensington Medical Center,contains the point,74459c9b-72e8-43bb-8944-6f202838ee45,19946.0,10.71205997467041,,,OpenStreetMap
+K12,Largo Medical Center,no building within 40 m,,,,,,
+K13,Lutherville-Timonium Medical Center,largest within 40 m,82541652-7d50-4acb-b920-e636b3cea8fb,30632.0,5.189897060394287,,,OpenStreetMap
+K14,Marlow Heights Medical Center,no building within 40 m,,,,,,
+K15,North Arundel Medical Center,no building within 40 m,,,,,,
+K16,Shady Grove Medical Center,no building within 40 m,,,,,,
+K17,Silver Spring Medical Center,no building within 40 m,,,,,,
+K18,South Baltimore County Medical Center,largest within 40 m,266c9666-cba1-41e0-ae40-1c1fe625b4d8,41773.0,,,,OpenStreetMap
+K19,Well by Kaiser Permanente at Friendship Heights,largest within 40 m,4e3dcb51-ace8-40c4-af0b-df973d9fd337,40957.0,24.769245147705078,,,OpenStreetMap
+K20,West Hyattsville Medical Center,largest within 40 m,613694ec-6c76-4b0d-a303-11114d12715a,1228.0,4.004547595977783,1.0,,OpenStreetMap
+K21,White Marsh Medical Center,no building within 40 m,,,,,,
+K22,Woodlawn Medical Center,no building within 40 m,,,,,,
+K23,Alexandria Medical Center,largest within 40 m,056cfe87-99e4-49fc-adb4-72a7ef593304,38129.0,,7.0,,OpenStreetMap
+K24,Ashburn Medical Center,largest within 40 m,8bd2f4a5-295c-46c3-b591-fcc89584c946,32111.0,,,,OpenStreetMap
+K25,Burke Medical Center,largest within 40 m,df057929-e3c4-4bea-b15b-bec367d06c03,1014.0,2.390758752822876,,,Microsoft ML Buildings
+K26,Caton Hill Medical Center,no building within 40 m,,,,,,
+K27,Colonial Forge Medical Center,no building within 40 m,,,,,,
+K28,Fair Oaks Medical Center,largest within 40 m,0879d8cd-b8a5-499b-b5d2-c6e5dcaab969,41250.0,2.5167899131774902,,,OpenStreetMap
+K29,Falls Church Medical Center,largest within 40 m,41c917dc-1423-44cb-bf77-6ca8f065ad31,31410.0,9.345033645629883,,,OpenStreetMap
+K30,Fredericksburg Medical Center,largest within 40 m,9eb7c355-48a3-4f6a-bdb2-e877e57a33db,10232.0,6.787344455718994,,,OpenStreetMap
+K31,Haymarket Crossroads Medical Center,no building within 40 m,,,,,,
+K32,Manassas Medical Center,largest within 40 m,509dbf3e-1273-42f8-af97-ba376ccfdc7b,13044.0,4.056898593902588,1.0,,OpenStreetMap
+K33,Reston Medical Center,largest within 40 m,6280e5ff-0dbb-4304-8b0d-4b0c7ba5a417,33051.0,5.330178737640381,,,OpenStreetMap
+K34,Springfield Medical Center,no building within 40 m,,,,,,
+K35,Tysons Corner Medical Center,largest within 40 m,3249a03e-b530-4d07-8e9f-5080a5cf9eea,24537.0,15.22396183013916,6.0,,OpenStreetMap
