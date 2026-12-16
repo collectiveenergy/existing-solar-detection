@@ -7,11 +7,11 @@ import io, re, sys, gzip
 import pandas as pd, requests
 
 SETS = {
-    "dc": "https://opendata.dc.gov/api/download/v1/items/961d83512e8b44c893d866081840b2bf/csv?layers=45",
-    "montgomery_2024": "https://data.montgomerycountymd.gov/api/views/g6nn-rgwc/rows.csv?accessType=DOWNLOAD",
-    "montgomery_2023": "https://data.montgomerycountymd.gov/api/views/ensr-8pr2/rows.csv?accessType=DOWNLOAD",
-    "montgomery_2022": "https://data.montgomerycountymd.gov/api/views/a2za-msqw/rows.csv?accessType=DOWNLOAD",
-    "nyc": "https://data.cityofnewyork.us/api/views/5zyy-y8am/rows.csv?accessType=DOWNLOAD",
+    "dc": "arcgis:https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Environment_Energy_WebMercator/FeatureServer/45",
+    "montgomery_2024": "https://data.montgomerycountymd.gov/resource/g6nn-rgwc.csv?$limit=100000",
+    "montgomery_2023": "https://data.montgomerycountymd.gov/resource/ensr-8pr2.csv?$limit=100000",
+    "montgomery_2022": "https://data.montgomerycountymd.gov/resource/a2za-msqw.csv?$limit=100000",
+    "nyc": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv?$limit=300000",
 }
 PAT = {
     "name": [r"^property ?name$", r"property.?name", r"building.?name", r"^name$"],
@@ -40,8 +40,20 @@ def pick(cols, pats, bad=()):
 S = requests.Session(); S.headers["User-Agent"] = "collective-energy-benchmark-check"
 for name, url in SETS.items():
     try:
-        r = S.get(url, timeout=600); r.raise_for_status()
-        d = pd.read_csv(io.BytesIO(r.content), low_memory=False)
+        if url.startswith("arcgis:"):
+            base = url[7:]; rows, off = [], 0
+            while True:
+                j = S.get(base + "/query", params=dict(where="1=1", outFields="*", returnGeometry="false", f="json",
+                          resultOffset=off, resultRecordCount=2000), timeout=300).json()
+                f = j.get("features", [])
+                rows += [x["attributes"] for x in f]
+                if not f or not j.get("exceededTransferLimit"): break
+                off += len(f)
+            d = pd.DataFrame(rows)
+        else:
+            r = S.get(url, timeout=900); r.raise_for_status()
+            d = pd.read_csv(io.BytesIO(r.content), low_memory=False)
+        print(name, "columns:", list(d.columns)[:80])
     except Exception as e:
         print(name, "FAILED", e); continue
     cols = list(d.columns)
