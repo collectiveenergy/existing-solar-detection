@@ -3,7 +3,7 @@
     python fetch_bench.py
 Writes data/bench/<name>.csv.gz with: name, address, city, zip, year, gfa_sqft, elec_kwh, property_type, lat, lon.
 """
-import io, re, sys, gzip
+import io, os, re, sys, gzip
 import pandas as pd, requests
 
 SETS = {
@@ -37,6 +37,7 @@ def pick(cols, pats, bad=()):
     return None
 
 
+os.makedirs("data/bench", exist_ok=True)
 S = requests.Session(); S.headers["User-Agent"] = "collective-energy-benchmark-check"
 for name, url in SETS.items():
     try:
@@ -57,7 +58,7 @@ for name, url in SETS.items():
     except Exception as e:
         print(name, "FAILED", e); continue
     cols = list(d.columns)
-    m = {k: pick(cols, v, bad=("weather", "normalized", "intensity", "eui", "per ")) for k, v in PAT.items()}
+    m = {k: pick(cols, v, bad=("weather", "normalized", "intensity", "eui", "per ", "renewable", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "_jan", "_feb")) for k, v in PAT.items()}
     print(name, len(d), "rows;", {k: v for k, v in m.items()})
     o = pd.DataFrame({k: (d[v] if v else None) for k, v in m.items()})
     for c in ("gfa", "elec_kwh", "elec_kbtu", "lat", "lon"):
