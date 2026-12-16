@@ -14,11 +14,11 @@ for s in ["INSTALL httpfs", "LOAD httpfs", "SET s3_region='us-west-2'"]:
     con.execute(s)
 q = f"""SELECT id, names.primary AS name, basic_category AS category,
           addresses[1].freeform AS address, addresses[1].locality AS city, addresses[1].region AS state,
-          addresses[1].postcode AS zip, ST_Y(ST_GeomFromWKB(geometry)) AS lat, ST_X(ST_GeomFromWKB(geometry)) AS lon
+          addresses[1].postcode AS zip, (bbox.ymin+bbox.ymax)/2 AS lat, (bbox.xmin+bbox.xmax)/2 AS lon
         FROM read_parquet('s3://overturemaps-us-west-2/release/{rel}/theme=places/type=place/*', hive_partitioning=1)
         WHERE bbox.xmin BETWEEN {x0} AND {x1} AND bbox.ymin BETWEEN {y0} AND {y1}
           AND lower(names.primary) LIKE '%{pat}%'"""
-con.execute("INSTALL spatial"); con.execute("LOAD spatial")
+
 d = con.execute(q).df()
 log(f"{len(d)} places")
 d.insert(0, "site_id", ["KP%03d" % i for i in range(len(d))])
