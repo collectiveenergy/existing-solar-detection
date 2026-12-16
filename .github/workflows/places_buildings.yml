@@ -1,0 +1,27 @@
+# Overture places by name -> Overture building -> utility territory. Public repo: Actions minutes are free.
+name: Places, buildings and utilities
+on:
+  workflow_dispatch:
+    inputs:
+      pattern: {description: "name pattern", default: "kaiser permanente"}
+      bbox: {description: "xmin ymin xmax ymax", default: "-79.9 36.5 -74.9 39.8"}
+      name: {description: "output name", default: "kaiser_midatlantic"}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests duckdb pandas "shapely>=2.0"
+      - run: |
+          python -u overture_places.py "${{ inputs.pattern }}" ${{ inputs.bbox }} "sites/${{ inputs.name }}.csv"
+          python -u building_floors.py "sites/${{ inputs.name }}.csv" "results/${{ inputs.name }}_buildings.csv"
+          python -u utility_lookup.py "sites/${{ inputs.name }}.csv" "results/${{ inputs.name }}_utilities.csv"
+      - if: always()
+        run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add sites/ results/ && git commit -m "Places, buildings, utilities" && git pull --rebase && git push || true
