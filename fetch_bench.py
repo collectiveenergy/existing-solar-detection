@@ -19,9 +19,9 @@ PAT = {
     "city": [r"^city$", r"city"],
     "zip": [r"postal", r"zip"],
     "year": [r"calendar.?year", r"report.?year", r"data.?year", r"reporting.?year", r"year.?ending", r"^year$"],
-    "gfa": [r"property gfa.*self", r"reported.?building.?gross", r"building.?gross.?floor", r"gross.?floor.?area", r"\bgfa\b", r"floor.?area"],
-    "elec_kwh": [r"electricity.?use.*grid.*kwh", r"electricity.*\(kwh\)", r"electricity.?use.*kwh", r"elec.*kwh", r"electricity.*kwh"],
-    "elec_kbtu": [r"electricity.?use.*grid.*kbtu", r"electricity.*\(kbtu\)", r"electricity.?use.*kbtu", r"electricity.*kbtu"],
+    "gfa": [r"reported_property_gross", r"property_gfa_self", r"property_gfa", r"property gfa.*self", r"reported.?building.?gross", r"building.?gross.?floor", r"gross.?floor.?area", r"\bgfa\b", r"floor.?area"],
+    "elec_kwh": [r"electricity_use_grid_purchase_1$", r"electricity.?use.*grid.*kwh", r"electricity.*\(kwh\)", r"electricity.?use.*kwh", r"elec.*kwh", r"electricity.*kwh"],
+    "elec_kbtu": [r"electricity_use_grid_purchase$", r"electricity.?use.*grid.*kbtu", r"electricity.*\(kbtu\)", r"electricity.?use.*kbtu", r"electricity.*kbtu"],
     "property_type": [r"primary.?property.?type.*self", r"largest.?property.?use.?type$", r"primary.?property.?type", r"property.?type"],
     "lat": [r"^latitude$", r"latitude", r"^y$"],
     "lon": [r"^longitude$", r"longitude", r"^x$"],
@@ -44,8 +44,12 @@ for name, url in SETS.items():
         if url.startswith("arcgis:"):
             base = url[7:]; rows, off = [], 0
             while True:
-                j = S.get(base + "/query", params=dict(where="1=1", outFields="*", returnGeometry="false", f="json",
-                          resultOffset=off, resultRecordCount=2000), timeout=300).json()
+                for k in range(5):
+                    try:
+                        j = S.get(base + "/query", params=dict(where="1=1", outFields="*", returnGeometry="false", f="json",
+                                  resultOffset=off, resultRecordCount=1000), timeout=300).json(); break
+                    except Exception:
+                        import time; time.sleep(10 * (k + 1))
                 f = j.get("features", [])
                 rows += [x["attributes"] for x in f]
                 if not f or not j.get("exceededTransferLimit"): break
@@ -54,11 +58,11 @@ for name, url in SETS.items():
         else:
             r = S.get(url, timeout=900); r.raise_for_status()
             d = pd.read_csv(io.BytesIO(r.content), low_memory=False)
-        print(name, "columns:", list(d.columns)[:80])
+        print(name, "columns:", list(d.columns))
     except Exception as e:
         print(name, "FAILED", e); continue
     cols = list(d.columns)
-    m = {k: pick(cols, v, bad=("weather", "normalized", "intensity", "eui", "per ", "renewable", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "_jan", "_feb")) for k, v in PAT.items()}
+    m = {k: pick(cols, v, bad=("weather", "normalized", "intensity", "eui", "per ", "alert", "renewable", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "_jan", "_feb")) for k, v in PAT.items()}
     print(name, len(d), "rows;", {k: v for k, v in m.items()})
     o = pd.DataFrame({k: (d[v] if v else None) for k, v in m.items()})
     for c in ("gfa", "elec_kwh", "elec_kbtu", "lat", "lon"):
