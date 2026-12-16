@@ -12,7 +12,7 @@ rel = latest_release()
 con = duckdb.connect()
 for s in ["INSTALL httpfs", "LOAD httpfs", "SET s3_region='us-west-2'"]:
     con.execute(s)
-q = f"""SELECT id, names.primary AS name, categories.primary AS category,
+q = f"""SELECT id, names.primary AS name, basic_category AS category,
           addresses[1].freeform AS address, addresses[1].locality AS city, addresses[1].region AS state,
           addresses[1].postcode AS zip, ST_Y(ST_GeomFromWKB(geometry)) AS lat, ST_X(ST_GeomFromWKB(geometry)) AS lon
         FROM read_parquet('s3://overturemaps-us-west-2/release/{rel}/theme=places/type=place/*', hive_partitioning=1)
