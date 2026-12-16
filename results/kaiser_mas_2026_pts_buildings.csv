@@ -1,0 +1,36 @@
+site_id,site_name,building_rule,building_id,footprint_sqft,height_m,num_floors,num_floors_underground,footprint_source
+K01,Capitol Hill Medical Center,contains the point,a6e56172-4b36-48a9-bec8-829469b5cfdd,56905,36.24,10.0,,OpenStreetMap
+K02,Northwest DC Medical Office Building,contains the point,3dcacb2c-cd81-4271-92dc-e0e6571eed58,128917,21.66185760498047,10.0,,OpenStreetMap
+K03,Abingdon Medical Center,contains the point,a32bb56a-d344-4c36-a0e7-744e700d4184,14603,,,,OpenStreetMap
+K04,Annapolis Medical Center,contains the point,c6e02902-ca4c-4bae-9d62-4f8c43a04f0a,30750,9.003357887268066,4.0,,OpenStreetMap
+K05,Baltimore Harbor Medical Center,contains the point,46545247-ad94-4d7e-b3f5-57976c525591,30809,9.718603134155273,7.0,,OpenStreetMap
+K06,Bowie Fairwood Medical Center,contains the point,2c4e873a-8415-4dbc-b06b-ee5abf42c686,23056,9.14,,,OpenStreetMap
+K07,Camp Springs Medical Center,contains the point,92cf0ebf-b2e3-40d1-8143-197d1c7a01be,39329,9.68,,,OpenStreetMap
+K08,Columbia Gateway Medical Center,contains the point,f1828427-dab1-4cf5-ba32-2333cf5dd7b8,32336,9.323127746582031,2.0,,OpenStreetMap
+K09,Frederick Medical Center,largest within 40 m,19b0d19a-7eff-4dca-ab57-ea650fea4718,27026,,,,OpenStreetMap
+K10,Gaithersburg Medical Center,contains the point,1b2d10ed-e953-4396-9085-6b5a83756f48,34092,18.114282608032227,,,OpenStreetMap
+K11,Kensington Medical Center,contains the point,8543eace-5473-4841-96bf-63ecfc35399c,26534,10.906557083129883,,,OpenStreetMap
+K12,Largo Medical Center,contains the point,70e478e6-f17b-4f16-bf84-47553df4d8bf,42547,,,,OpenStreetMap
+K13,Lutherville-Timonium Medical Center,largest within 40 m,ef45c03e-dc3b-4f4b-ab3a-e3088bdcb9f3,61514,5.797497272491455,5.0,,OpenStreetMap
+K14,Marlow Heights Medical Center,contains the point,f4c33c71-65ee-4bc6-a55f-992788b473fd,21219,7.72006827603,,,OpenStreetMap
+K15,North Arundel Medical Center,contains the point,3692699f-992d-4356-8106-5e1bbf48ab1b,8887,9.8076753616333,,,OpenStreetMap
+K16,Shady Grove Medical Center,contains the point,b8ebec18-1daa-4e6e-9f4c-af99db951d91,27777,6.4815354347229,,,OpenStreetMap
+K17,Silver Spring Medical Center,contains the point,0ecbf97f-e5e6-44a2-b910-fb37969add96,28099,7.337638854980469,,,OpenStreetMap
+K18,South Baltimore County Medical Center,largest within 40 m,bd495751-031c-47ad-b278-b87f261005d2,35036,,,,OpenStreetMap
+K19,Well by Kaiser Permanente at Friendship Heights,contains the point,a347b0d2-3dd1-4dcf-90a7-3b123f1d5bbe,26893,43.5864,11.0,,OpenStreetMap
+K20,West Hyattsville Medical Center,contains the point,e55d4d00-2205-4b38-a41b-ba115f6bba90,18833,,,,OpenStreetMap
+K21,White Marsh Medical Center,contains the point,e5fcc264-e359-4476-bc09-a288d97029a9,16254,6.6568522453308105,,,OpenStreetMap
+K22,Woodlawn Medical Center,contains the point,087940d0-d66a-4f65-a769-de02ab786023,32813,7.969812870025635,,,OpenStreetMap
+K23,Alexandria Medical Center,contains the point,056cfe87-99e4-49fc-adb4-72a7ef593304,38129,,7.0,,OpenStreetMap
+K24,Ashburn Medical Center,contains the point,8bd2f4a5-295c-46c3-b591-fcc89584c946,32112,,,,OpenStreetMap
+K25,Burke Medical Center,contains the point,662933b4-728b-4096-99a0-259c3211dda8,19357,14.0930757522583,,,OpenStreetMap
+K26,Caton Hill Medical Center,contains the point,fe4c6c6f-7362-4698-af1b-411938db6b01,72781,11.187873840332031,,,OpenStreetMap
+K27,Colonial Forge Medical Center,contains the point,443350e9-d930-4b8b-aee5-4c3d0047c43d,105310,11.0,,,OpenStreetMap
+K28,Fair Oaks Medical Center,contains the point,feb6566b-58ea-4dc5-8b15-3d182bf861c8,20758,12.235613822937012,,,OpenStreetMap
+K29,Falls Church Medical Center,largest within 40 m,345597ec-d8dc-4add-9b30-5315e516b992,51712,6.74893045425415,4.0,,OpenStreetMap
+K30,Fredericksburg Medical Center,contains the point,9eb7c355-48a3-4f6a-bdb2-e877e57a33db,10232,6.787344455718994,,,OpenStreetMap
+K31,Haymarket Crossroads Medical Center,contains the point,5f8e435a-521c-4fa4-b33d-e48c5981bc39,25114,6.17171049118042,,,OpenStreetMap
+K32,Manassas Medical Center,contains the point,097f3bb2-90e0-4df2-ba00-64c3e358e6d1,37297,4.96289587020874,2.0,,OpenStreetMap
+K33,Reston Medical Center,contains the point,63efd821-0443-4daa-9cbe-cd06217070a5,5476,,,,OpenStreetMap
+K34,Springfield Medical Center,contains the point,ac469f7b-9ea9-485d-ab55-6c9185cd991d,20152,11.106578826904297,,,OpenStreetMap
+K35,Tysons Corner Medical Center,contains the point,ab2d5744-2335-4502-a7f0-69ced370b304,43648,,5.0,,OpenStreetMap
