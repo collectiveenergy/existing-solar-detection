@@ -17,7 +17,7 @@ from shapely.ops import unary_union
 bs.CHIPS = "results/chips/space_multi"
 MIN_SHARE = 0.10
 OWNER_RX = re.compile(r"own|taxpayer|^name$|name1|deeded|grantee", re.I)
-NOT_OWNER = re.compile(r"addr|street|city|state|zip|subdiv|file|layer|date|type|code|mail|care", re.I)
+NOT_OWNER = re.compile(r"addr|street|city|state|zip|subdiv|file|layer|date|type|code|mail|care|town|twp|township|municip|district", re.I)
 
 _bld, _park = bs.overture()
 bs.overture = lambda: (_bld, _park)
@@ -37,7 +37,23 @@ def site_building(lon, lat):
     return None, "no building found"
 
 
-def owner_of(attrs):
+_cook = {}
+def cook_owner(attrs):
+    """Cook County's parcel layer has no owner: look up the taxpayer name by PIN in the Assessor's open data."""
+    pin = next((re.sub(r"\D", "", str(v)) for k, v in attrs.items() if re.search(r"pin", k, re.I) and v), "")
+    if len(pin) < 10:
+        return ""
+    pin = pin.ljust(14, "0")[:14]
+    if pin not in _cook:
+        j = bs.get("https://datacatalog.cookcountyil.gov/resource/3723-97qp.json", f=None, pin=pin, **{"$order": "year DESC", "$limit": 1})
+        r = j[0] if isinstance(j, list) and j else {}
+        _cook[pin] = (r.get("owner_address_name") or r.get("mail_address_name") or "").strip()
+    return _cook[pin]
+
+
+def owner_of(attrs, layer=""):
+    if "cookcountyil" in layer:
+        return cook_owner(attrs)
     vals = [str(v).strip() for k, v in attrs.items() if OWNER_RX.search(k) and not NOT_OWNER.search(k) and v not in (None, "", " ")]
     return " / ".join(dict.fromkeys(vals))[:120]
 
@@ -76,7 +92,7 @@ def find_parcel(s):
         share = g.intersection(b).area / b.area
         if share <= 0.001:
             continue
-        own = owner_of(f.get("attributes") or {})
+        own = owner_of(f.get("attributes") or {}, layer)
         is_site = g.intersection(g0).area > 0.9 * min(g.area, g0.area)
         parcels.append((g, share, own, is_site))
     site_owner = next((o for g, s_, o, me in parcels if me and o), "")
