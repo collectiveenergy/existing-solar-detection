@@ -1,0 +1,70 @@
+site_id,site_name,address,lat,lon,state,county
+BPS-H80-011924,HealthSource Hillsboro,"1108 Northview Dr, Hillsboro, OH",39.219746,-83.606643,OH,Highland County
+BPS-H80-036995,OSU Total Health Care Center Outpatient Care East,"543 Taylor Ave FL 2, Columbus, OH",39.978699,-82.963094,OH,Franklin County
+H80CS00324,University of Illinois,"809 S Marshfield Ave, Chicago, IL",41.871153,-87.667175,IL,Cook County
+BPS-H80-008682,ROGERSVILLE MEDICAL COMPLEX,"4307 Highway 66 S, Rogersville, TN",36.396415,-83.015918,TN,Hawkins County
+BPS-LAL-035591,Bowen Center- Fort Wayne,"201 E Rudisill Blvd, Fort Wayne, IN",41.051006,-85.135233,IN,Allen County
+BPS-H80-010759,"Southeast Inc., Long Street","16 W Long St, Columbus, OH",39.965111,-83.001683,OH,Franklin County
+BPS-H80-041522,"Southeast, Inc. - Vista Village Health Center Site","3869 Soldier St, Columbus, OH",39.965111,-83.001683,OH,Franklin County
+BPS-H80-012805,Erie Waukegan Health Center,"2323 Grand Ave, Waukegan, IL",42.36952,-87.861363,IL,Lake County
+BPS-H80-013573,University of Illinois Mile Square Health Center - IMD,"1220 S Wood St, Chicago, IL",41.86638,-87.672054,IL,Cook County
+BPS-H80-012353,Ahoskie Comprehensive Care,"120 Health Center Dr, Ahoskie, NC",36.296118,-76.991935,NC,Hertford County
+H80CS00476,Will County Community Health Center,"501 Ella Ave, Joliet, IL",41.505292,-88.06775,IL,Will County
+BPS-H80-010106,"Kuumba Community Health and Wellness Center, Inc. d/b/a New Horizons Healthcare","3716 Melrose Ave NW, Roanoke, VA",37.293937,-79.99806,VA,Roanoke City
+BPS-LAL-036758,Haymarket Center,"108 N Sangamon St, Chicago, IL",41.88339,-87.651202,IL,Cook County
+BPS-H80-013596,Meridian Health Services Corp,"3620 W White River Blvd, Muncie, IN",40.186907,-85.42857,IN,Delaware County
+BPS-H80-017071,Hopewell Health Centers - Logan,"30381 Chieftain Dr, Logan, OH",39.554434,-82.455115,OH,Hocking County
+BPS-H80-021954,One Stop Family Medical Center,"120 N 3rd St, Ironton, OH",38.535865,-82.686437,OH,Lawrence County
+H80CS00840,East Tennessee State University,"1276 Gilbreath Dr, Johnson City, TN",36.302395,-82.369853,TN,Washington County
+BPS-H80-031298,Open Door Pediatrics and Family Medicine,"2600 W White River Blvd, Muncie, IN",40.187022,-85.417606,IN,Delaware County
+BPS-H80-039644,OSU Total Health Care Center Rardin,"2231 N High St, Columbus, OH",40.007808,-83.010204,OH,Franklin County
+BPS-H80-001454,Erie Humboldt Park Health Center,"2750 W North Ave, Chicago, IL",41.910456,-87.69667,IL,Cook County
+BPS-H80-000626,Crusader Clinic on West State Street,"1200 W State St, Rockford, IL",42.275312,-89.107518,IL,Winnebago County
+BPS-H80-008113,LCHC Health & Fitness - 3750,"3750 W Ogden Ave, Chicago, IL",41.853349,-87.71932,IL,Cook County
+BPS-H80-010143,Loudoun Community Health Center dba HealthWorks for Northern Virginia,"163 Fort Evans Rd NE, Leesburg, VA",39.10914,-77.541396,VA,Loudoun County
+BPS-H80-005187,Erie West Town Health Center,"1701 W Superior St, Chicago, IL",41.894858,-87.670067,IL,Cook County
+BPS-H80-038666,Amherst County Community Health Center,"109 Clearview Rd, Madison Heights, VA",37.468471,-79.120198,VA,Amherst County
+BPS-H80-036655,Friend Health - 6250,"6250 S Cottage Grove Ave, Chicago, IL",41.780751,-87.606274,IL,Cook County
+BPS-H80-001280,Belvidere Medical Building,"2400 Belvidere Rd, Waukegan, IL",42.351645,-87.862486,IL,Lake County
+BPS-H80-033871,Howard Brown Health Halsted,"3501 N Halsted St, Chicago, IL",41.94558,-87.64919,IL,Cook County
+BPS-H80-033876,Westside Health Center,"303 Ohio Ave, Charleston, WV",38.360991,-81.645893,WV,Kanawha County
+BPS-H80-005641,Komed Holman Health Center,"4259 S Berkeley Ave, Chicago, IL",41.81717,-87.600209,IL,Cook County
+BPS-H80-013054,Rockbridge Area Health Center,"25 Northridge Ln, Lexington, VA",37.803702,-79.405044,VA,Rockbridge County
+BPS-LAL-035951,Bowen Center- Goshen Road,"2100 Goshen Rd, Fort Wayne, IN",41.108617,-85.169279,IN,Allen County
+BPS-H80-040016,Neighborhood Health Oxford,"3501 Warsaw St, Fort Wayne, IN",41.052643,-85.130025,IN,Allen County
+BPS-H80-001154,ALIVIO MEDICAL CENTER,"966 W 21st St, Chicago, IL",41.854219,-87.650945,IL,Cook County
+BPS-H80-021163,Muskingum Valley Health Centers,"2725 Pinkerton Ln, Zanesville, OH",39.895051,-82.049652,OH,Muskingum County
+BPS-H80-003889,MUSKINGUM VALLEY HEALTH CENTERS,"716 Adair Ave, Zanesville, OH",39.952981,-82.012698,OH,Muskingum County
+BPS-H80-001557,WILL COUNTY COMMUNITY HEALTH CENTER,"1106 Neal Ave, Joliet, IL",41.50409,-88.067981,IL,Will County
+BPS-H80-018300,Tri-Area Community Health Center at Ferrum,"180 Ferrum Mountain Rd, Ferrum, VA",36.927015,-80.018062,VA,Franklin County
+BPS-H80-003332,Winfield Moody Health Center,"1276 N Clybourn Ave, Chicago, IL",41.905252,-87.642272,IL,Cook County
+BPS-H80-027148,Muskingum Valley Health Centers,"440 Browns Ln, Coshocton, OH",40.260023,-81.864543,OH,Coshocton County
+BPS-H80-002407,"CHICAGO FAMILY HEALTH CENTER, INC.","9119 S Exchange Ave, Chicago, IL",41.729299,-87.552178,IL,Cook County
+BPS-H80-042499,Portsmouth Clinic,"901 Washington St, Portsmouth, OH",38.737677,-82.998791,OH,Scioto County
+BPS-H80-033469,PCC Austin Family Health Center,"5461 W Lake St, Chicago, IL",41.887332,-87.762368,IL,Cook County
+BPS-H80-003231,"BLUE RIDGE MEDICAL CENTER, INC.","4038 Thomas Nelson Hwy, Arrington, VA",37.706805,-78.933957,VA,Nelson County
+BPS-H80-007741,Children's Reception Center,"5001 S Michigan Ave, Chicago, IL",41.803616,-87.622328,IL,Cook County
+BPS-H80-012753,Chicago Family Health Center- Pullman,"570 E 115th St, Chicago, IL",41.685701,-87.608738,IL,Cook County
+H80CS33660,"OHIO STATE UNIVERSITY, THE","1960 Kenny Rd, Columbus, OH",39.999455,-83.033751,OH,Franklin County
+BPS-H80-030177,LCHC at 3745,"3745 W Ogden Ave, Chicago, IL",41.852792,-87.71909,IL,Cook County
+BPS-H80-005295,ACCESS Blue Island Family Health Center,"13000 South Maple Avenue, Blue Island, IL",41.656864,-87.685277,IL,Cook County
+BPS-H80-030280,Galion Family Health,"126 Harding Way E, Galion, OH",40.734038,-82.788324,OH,Crawford County
+BPS-H80-012065,Johnson City Community Health Center,"2151 Century Ln, Johnson City, TN",36.308029,-82.389766,TN,Washington County
+BPS-H80-001848,"BLAND COUNTY MEDICAL CLINIC, INC.","12301 Grapefield Rd, Bastian, VA",37.177461,-81.143866,VA,Bland County
+BPS-H80-040041,Meridian Health Services Corp,"2020 McKinnie Ave, Fort Wayne, IN",41.046292,-85.109796,IN,Allen County
+BPS-H80-010462,"Clinch River Health Services, Inc.","17285 Veterans Memorial Hwy, Dungannon, VA",36.817592,-82.494638,VA,Scott County
+BPS-H80-011298,Lower Lights Christian Health Center,"1160 W Broad St, Columbus, OH",39.958818,-83.031755,OH,Franklin County
+BPS-H80-000899,VNA Health Center - Aurora Highland,"400 N Highland Ave, Aurora, IL",41.765895,-88.329785,IL,Kane County
+BPS-H80-013545,North/Kostner Health Center,"1520 North Kostner Avenue, Chicago, IL",41.908395,-87.736732,IL,Cook County
+BPS-H80-042403,IWS Family Health Logan Square,"3600 W Fullerton Ave, Chicago, IL",41.924745,-87.71728,IL,Cook County
+BPS-H80-007792,48th Street Physicians,"4714 Marshall Ave, Newport News, VA",36.998077,-76.424077,VA,Newport News City
+BPS-H80-004665,HAWKINS MEDICAL CENTER,"4966 Highway 11W, Rogersville, TN",36.460766,-82.941443,TN,Hawkins County
+BPS-H80-000661,COMMUNITY ACTION COMMITTEE,"941 Market St, Piketon, OH",39.066295,-82.983147,OH,Pike County
+BPS-H80-038619,East Cary Health Center,"24 E Cary St, Richmond, VA",37.542017,-77.444426,VA,Richmond City
+BPS-H80-003497,Tri-Area Community Health Center at Laurel Fork,"14558 Danville Pike, Laurel Fork, VA",36.717147,-80.508209,VA,Carroll County
+BPS-H80-031060,Bluestone Primary Care,"106 Thorn St, Princeton, WV",37.370194,-81.082917,WV,Mercer County
+BPS-H80-013325,Meridian Health Services,"240 N Tillotson Ave, Muncie, IN",40.194676,-85.417221,IN,Delaware County
+BPS-H80-027306,Esperanza Brighton Park,"4700 S California Ave, Chicago, IL",41.808031,-87.694743,IL,Cook County
+BPS-H80-031425,PATHS Community Dental Center - Danville,"501 Rison St, Ste 110, Danville, VA",36.57860496,-79.40142378,VA,Danville City
+BPS-H80-010640,HealthLinc Mishawaka,"420 W 4th St, Mishawaka, IN",41.6597142,-86.18546354,IN,St. Joseph County
+BPS-H80-007929,PATHS Community Medical Center - Danville,"705 Main St, Danville, VA",36.58579554,-79.3951583,VA,Danville City

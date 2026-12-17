@@ -8,6 +8,9 @@ on:
       out:
         description: output CSV
         default: results/voltus_pjm_space.csv
+      script:
+        description: battery_space.py, or battery_space_multi.py to merge neighboring parcels the building covers
+        default: battery_space.py
 permissions:
   contents: write
 jobs:
@@ -19,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests duckdb pandas "shapely>=2.1" pyproj rasterio pystac-client planetary-computer matplotlib "numpy<2.2"
-      - run: python -u battery_space.py "${{ inputs.sites }}" "${{ inputs.out }}"
+      - run: python -u "${{ inputs.script }}" "${{ inputs.sites }}" "${{ inputs.out }}"
       - if: always()
         run: |
           git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
