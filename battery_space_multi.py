@@ -67,7 +67,7 @@ def find_parcel(s):
     g0, how, layer, tried = _find(s)
     sid = s["site_id"]
     rec = dict(building_how="", building_sqft="", share_in_site_parcel="", parcels_touched=0, parcels_merged=0,
-               owners="", merge_note="")
+               owners="", merge_note="", site_owner="")
     info[sid] = rec
     if g0 is None:
         return g0, how, layer, tried
@@ -96,21 +96,29 @@ def find_parcel(s):
         is_site = g.intersection(g0).area > 0.9 * min(g.area, g0.area)
         parcels.append((g, share, own, is_site))
     site_owner = next((o for g, s_, o, me in parcels if me and o), "")
+    if not site_owner:     # the building may not sit on the address parcel: ask the layer for that parcel's owner
+        jj = bs.get(f"{layer}/query", geometry=f"{lon},{lat}", geometryType="esriGeometryPoint", inSR=4326,
+                    spatialRel="esriSpatialRelIntersects", returnGeometry="false", outFields="*")
+        for f in jj.get("features") or []:
+            site_owner = owner_of(f.get("attributes") or {}, layer)
+            if site_owner:
+                break
     merged, notes = [g0], []
     for g, share, own, me in parcels:
         use = False
-        if not me and share >= MIN_SHARE:
-            if own and site_owner:
-                use = normown(own) == normown(site_owner)
-                if not use:
-                    notes.append(f"{share:.0%} of the building is on a parcel owned by {own}")
-            else:
+        if not me and own and site_owner:
+            use = normown(own) == normown(site_owner)
+            if not use and share >= MIN_SHARE:
+                notes.append(f"{share:.0%} of the building is on a parcel owned by {own}")
+        elif not me and share >= MIN_SHARE:
+            if True:
                 use = True
                 notes.append(f"{share:.0%} of the building is on a neighboring parcel; owner not listed in the parcel layer, merged as if the same")
         if use:
             merged.append(g)
         plist.append(dict(site_id=sid, site_parcel="yes" if me else "", share_of_building=round(share, 2),
                           owner=own, parcel_sqft=round(g.area * k), merged="yes" if (me or use) else ""))
+    rec["site_owner"] = site_owner
     rec.update(parcels_touched=len(parcels), parcels_merged=len(merged) - 1, owners=" | ".join(dict.fromkeys(o for _, _, o, _ in parcels if o)),
                merge_note="; ".join(notes))
     bs.log(f"  {sid}: building {rec['building_sqft']} sqft, {rec['share_in_site_parcel']:.0%} on site parcel, "
