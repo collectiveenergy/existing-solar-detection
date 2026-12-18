@@ -386,7 +386,7 @@ def main(src, out):
             PK = unary_union([M(a) for a in (areas or [])] + [M(l).buffer(SERVICE_HALF_M) for l in (lines or [])]) if (areas or lines) else Polygon()
             PK = PK.intersection(P).difference(B)
             tp = time.time()
-            gr, gdate, photo = naip_green(parcel)
+            gr, gdate, photo = naip_green(unary_union([parcel] + bl) if bl else parcel)   # photo covers whole buildings too
             tn = time.time()
             G = M(gr).intersection(P).difference(B).difference(PK) if gr is not None else None
             base = P.buffer(-CLEAR_M).difference(B.buffer(CLEAR_M)) if not B.is_empty else P.buffer(-CLEAR_M)
