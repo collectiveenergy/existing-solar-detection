@@ -1,0 +1,4 @@
+Scored sites: 0 (0 with solar, 0 without); not scored: 1 without a result, 412 unlabeled
+roof only (has_solar): found 0 of 0 solar sites (recall 0%); 0 false alarms among 0 no-solar sites; precision 0%
+roof or nearby (has_solar or solar_nearby): found 0 of 0 solar sites (recall 0%); 0 false alarms among 0 no-solar sites; precision 0%
+outline may be a carport (not counted as has_solar): 0 sites
