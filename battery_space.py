@@ -311,7 +311,7 @@ def largest_piece(g):
     return max(parts, key=lambda p: p.area) if parts else Polygon()
 
 
-def draw(path, sid, name, parcel, blds, park, green, usable, park_use, open_use, photo=None, parcel_ll=None, date=""):
+def draw(path, sid, name, parcel, blds, park, green, usable, park_use, open_use, photo=None, parcel_ll=None, date="", blds_ll=None):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -325,8 +325,14 @@ def draw(path, sid, name, parcel, blds, park, green, usable, park_use, open_use,
             if p.geom_type == "Polygon":
                 x, y = p.exterior.xy
                 axp.plot(x, y, color="yellow", lw=1.8)
+        if blds_ll is not None and not blds_ll.is_empty:
+            br = shapely.transform(blds_ll, lambda c: np.column_stack(to_r(c[:, 0], c[:, 1])))
+            for p in getattr(br, "geoms", [br]):
+                if p.geom_type == "Polygon":
+                    x, y = p.exterior.xy
+                    axp.plot(x, y, color="#ff3b30", lw=1.1)
         axp.set_aspect("equal"); axp.axis("off")
-        axp.set_title(f"USDA NAIP aerial photo ({date}), parcel in yellow", fontsize=7)
+        axp.set_title(f"USDA NAIP aerial photo ({date}): parcel in yellow, buildings in red", fontsize=7)
     else:
         fig, ax = plt.subplots(figsize=(5, 5), dpi=110)
     def fill(g, **kw):
@@ -335,15 +341,15 @@ def draw(path, sid, name, parcel, blds, park, green, usable, park_use, open_use,
                 continue
             x, y = p.exterior.xy
             ax.fill(x, y, **kw)
-    fill(parcel, facecolor="none", edgecolor="black", lw=1.5)
     fill(blds, facecolor="#999999", edgecolor="#555555", lw=0.5)
     fill(park, facecolor="#cfc8e8", edgecolor="none")
     fill(green, facecolor="#cde8c4", edgecolor="none")
     fill(park_use, facecolor="#7a6bc4", edgecolor="none", alpha=0.8)
     fill(usable, facecolor="#2e8b3e", edgecolor="none", alpha=0.85)
     fill(open_use, facecolor="none", edgecolor="#1b5e20", lw=1.2, linestyle="--")
+    fill(parcel, facecolor="none", edgecolor="#f2c200", lw=2.2)
     ax.set_aspect("equal"); ax.axis("off")
-    ax.set_title(f"{name[:48]}\nparcel black, buildings grey, parking lilac, green ground light green;\n"
+    ax.set_title(f"{name[:48]}\nparcel yellow, buildings grey, parking lilac, green ground light green;\n"
                  f"largest usable piece: dark green = unpaved, dashed = any surface outside parking, purple = in parking", fontsize=6)
     fig.savefig(path, bbox_inches="tight"); plt.close(fig)
 
@@ -400,7 +406,8 @@ def main(src, out):
                 to_ll = Transformer.from_crs(f"+proj=aeqd +lat_0={lat} +lon_0={lon} +datum=WGS84 +units=m", "EPSG:4326", always_xy=True)
                 draw(f"{CHIPS}/{s['site_id']}.png", s["site_id"], s["site_name"], P, B, PK,
                      G if G is not None else Polygon(), u_green if u_green is not None else Polygon(), u_park, u_open,
-                     photo=photo, parcel_ll=parcel, date=gdate if gr is not None else "")
+                     photo=photo, parcel_ll=parcel, date=gdate if gr is not None else "",
+                     blds_ll=unary_union(bl) if bl else None)
             except Exception as e:
                 log(f"  picture failed: {e}")
             if len(tried) > 1:
