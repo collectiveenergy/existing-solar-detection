@@ -1,0 +1,242 @@
+{
+ "all": {
+  "name": "IE_AGOLupdate2026_01",
+  "geometryType": "esriGeometryPolygon",
+  "count": 3263,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "OBJECTID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "GEOID",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2026",
+    "IE2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2025",
+    "IE2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2026",
+    "adj_2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2025",
+    "adj_2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ]
+  ]
+ },
+ "adj2025": {
+  "name": "IE_AGOLupdate2026_01",
+  "geometryType": "esriGeometryPolygon",
+  "count": 977,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "OBJECTID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "GEOID",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2026",
+    "IE2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2025",
+    "IE2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2026",
+    "adj_2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2025",
+    "adj_2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ]
+  ]
+ },
+ "adj2026": {
+  "name": "IE_AGOLupdate2026_01",
+  "geometryType": "esriGeometryPolygon",
+  "count": 998,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "OBJECTID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "GEOID",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2026",
+    "IE2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2025",
+    "IE2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2026",
+    "adj_2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2025",
+    "adj_2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ]
+  ]
+ },
+ "iec2025": {
+  "name": "IE_AGOLupdate2026_01",
+  "geometryType": "esriGeometryPolygon",
+  "count": 1129,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "OBJECTID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "GEOID",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2026",
+    "IE2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2025",
+    "IE2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2026",
+    "adj_2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2025",
+    "adj_2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ]
+  ]
+ },
+ "iec2026": {
+  "name": "IE_AGOLupdate2026_01",
+  "geometryType": "esriGeometryPolygon",
+  "count": 1122,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "OBJECTID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "GEOID",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2026",
+    "IE2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "IE2025",
+    "IE2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2026",
+    "adj_2026",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj_2025",
+    "adj_2025",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ]
+  ]
+ }
+}
