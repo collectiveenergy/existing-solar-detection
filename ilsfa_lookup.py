@@ -30,7 +30,7 @@ LAYERS = {
 
 
 def lyr(svc):
-    return f"{BASE}/{svc}" if "/FeatureServer/" in svc else lyr(svc)
+    return f"{BASE}/{svc}" if "/FeatureServer/" in svc else f"{BASE}/{svc}/FeatureServer/0"
 S = requests.Session()
 
 
