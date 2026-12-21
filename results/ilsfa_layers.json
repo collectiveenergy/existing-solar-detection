@@ -238,5 +238,508 @@
     "esriFieldTypeDouble"
    ]
   ]
+ },
+ "ejc_all": {
+  "name": "ILSFA_EJC_all20260320",
+  "geometryType": "esriGeometryPolygon",
+  "count": 9898,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "FID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "Block Group ID",
+    "esriFieldTypeString"
+   ],
+   [
+    "EJC2023",
+    "Designated EJC 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2023",
+    "Adjacent 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "EJC2026",
+    "Designated EJC 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2026",
+    "Adjacent 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD",
+    "Self-Designated EJC",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adjSD",
+    "adjSD",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD_geog",
+    "SD EJC Geography",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_Date",
+    "SD Date Added",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_py",
+    "SD Program Year",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj2026_sd",
+    "adj2026_sd",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "everEJCany",
+    "everEJCany",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "County",
+    "County",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Censusyr",
+    "Censusyr",
+    "esriFieldTypeSmallInteger"
+   ]
+  ]
+ },
+ "ejc_adj2023": {
+  "name": "ILSFA_EJC_all20260320",
+  "geometryType": "esriGeometryPolygon",
+  "count": 1827,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "FID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "Block Group ID",
+    "esriFieldTypeString"
+   ],
+   [
+    "EJC2023",
+    "Designated EJC 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2023",
+    "Adjacent 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "EJC2026",
+    "Designated EJC 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2026",
+    "Adjacent 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD",
+    "Self-Designated EJC",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adjSD",
+    "adjSD",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD_geog",
+    "SD EJC Geography",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_Date",
+    "SD Date Added",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_py",
+    "SD Program Year",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj2026_sd",
+    "adj2026_sd",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "everEJCany",
+    "everEJCany",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "County",
+    "County",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ]
+  ]
+ },
+ "ejc_adj2026_sd": {
+  "name": "ILSFA_EJC_all20260320",
+  "geometryType": "esriGeometryPolygon",
+  "count": 2149,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "FID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "Block Group ID",
+    "esriFieldTypeString"
+   ],
+   [
+    "EJC2023",
+    "Designated EJC 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2023",
+    "Adjacent 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "EJC2026",
+    "Designated EJC 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2026",
+    "Adjacent 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD",
+    "Self-Designated EJC",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adjSD",
+    "adjSD",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD_geog",
+    "SD EJC Geography",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_Date",
+    "SD Date Added",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_py",
+    "SD Program Year",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj2026_sd",
+    "adj2026_sd",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "everEJCany",
+    "everEJCany",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "County",
+    "County",
+    "esriFieldTypeString"
+   ],
+   [
+    "Shape__Area",
+    "Shape__Area",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "Shape__Length",
+    "Shape__Length",
+    "esriFieldTypeDouble"
+   ]
+  ]
+ },
+ "ejc_2023": {
+  "name": "ILSFA_EJC_all20260320",
+  "geometryType": "esriGeometryPolygon",
+  "count": 2475,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "FID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "Block Group ID",
+    "esriFieldTypeString"
+   ],
+   [
+    "EJC2023",
+    "Designated EJC 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2023",
+    "Adjacent 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "EJC2026",
+    "Designated EJC 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2026",
+    "Adjacent 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD",
+    "Self-Designated EJC",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adjSD",
+    "adjSD",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD_geog",
+    "SD EJC Geography",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_Date",
+    "SD Date Added",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_py",
+    "SD Program Year",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj2026_sd",
+    "adj2026_sd",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "everEJCany",
+    "everEJCany",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "County",
+    "County",
+    "esriFieldTypeString"
+   ]
+  ]
+ },
+ "ejc_2026": {
+  "name": "ILSFA_EJC_all20260320",
+  "geometryType": "esriGeometryPolygon",
+  "count": 2474,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "FID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "Block Group ID",
+    "esriFieldTypeString"
+   ],
+   [
+    "EJC2023",
+    "Designated EJC 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2023",
+    "Adjacent 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "EJC2026",
+    "Designated EJC 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2026",
+    "Adjacent 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD",
+    "Self-Designated EJC",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adjSD",
+    "adjSD",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD_geog",
+    "SD EJC Geography",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_Date",
+    "SD Date Added",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_py",
+    "SD Program Year",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj2026_sd",
+    "adj2026_sd",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "everEJCany",
+    "everEJCany",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "County",
+    "County",
+    "esriFieldTypeString"
+   ]
+  ]
+ },
+ "ejc_self": {
+  "name": "ILSFA_EJC_all20260320",
+  "geometryType": "esriGeometryPolygon",
+  "count": 276,
+  "description": "",
+  "fields": [
+   [
+    "OBJECTID",
+    "FID",
+    "esriFieldTypeOID"
+   ],
+   [
+    "GEOID",
+    "Block Group ID",
+    "esriFieldTypeString"
+   ],
+   [
+    "EJC2023",
+    "Designated EJC 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2023",
+    "Adjacent 2023",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "EJC2026",
+    "Designated EJC 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adj2026",
+    "Adjacent 2026",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD",
+    "Self-Designated EJC",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "adjSD",
+    "adjSD",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "SD_geog",
+    "SD EJC Geography",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_Date",
+    "SD Date Added",
+    "esriFieldTypeString"
+   ],
+   [
+    "SD_py",
+    "SD Program Year",
+    "esriFieldTypeString"
+   ],
+   [
+    "adj2026_sd",
+    "adj2026_sd",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "everEJCany",
+    "everEJCany",
+    "esriFieldTypeDouble"
+   ],
+   [
+    "County",
+    "County",
+    "esriFieldTypeString"
+   ]
+  ]
  }
 }
