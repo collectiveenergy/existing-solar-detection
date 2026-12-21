@@ -20,7 +20,17 @@ LAYERS = {
     "adj2026": "IE_2026update_adj2026",
     "iec2025": "IE_2026update_iec2025_01",
     "iec2026": "IE_2026update_iec202601",
+    "ejc_all": "ILSFA_EJC_all20260320/FeatureServer/5",
+    "ejc_adj2023": "Adjacent_EJCs_2023/FeatureServer/5",
+    "ejc_adj2026_sd": "Adjacent_2026_EJC_and_SD_EJC/FeatureServer/5",
+    "ejc_2023": "Designated_EJC_2023/FeatureServer/5",
+    "ejc_2026": "Designated_EJC_2026/FeatureServer/5",
+    "ejc_self": "Self-Designated_EJCs/FeatureServer/5",
 }
+
+
+def lyr(svc):
+    return f"{BASE}/{svc}" if "/FeatureServer/" in svc else lyr(svc)
 S = requests.Session()
 
 
@@ -44,8 +54,8 @@ def main(sites_path, out_path):
     sites = pd.read_csv(sites_path)
     meta = {}
     for k, svc in LAYERS.items():
-        m = get(f"{BASE}/{svc}/FeatureServer/0", {"f": "json"})
-        cnt = get(f"{BASE}/{svc}/FeatureServer/0/query",
+        m = get(lyr(svc), {"f": "json"})
+        cnt = get(f"{lyr(svc)}/query",
                   {"where": "1=1", "returnCountOnly": "true", "f": "json"})
         meta[k] = {"name": m.get("name"), "geometryType": m.get("geometryType"),
                    "count": cnt.get("count"), "description": m.get("description"),
@@ -57,7 +67,7 @@ def main(sites_path, out_path):
     for _, s in sites.iterrows():
         row = {"site_id": s.site_id, "lat": s.lat, "lon": s.lon}
         for k, svc in LAYERS.items():
-            j = get(f"{BASE}/{svc}/FeatureServer/0/query", {
+            j = get(f"{lyr(svc)}/query", {
                 "geometry": f"{s.lon},{s.lat}", "geometryType": "esriGeometryPoint",
                 "inSR": 4326, "spatialRel": "esriSpatialRelIntersects",
                 "outFields": "*", "returnGeometry": "false", "f": "json"})
